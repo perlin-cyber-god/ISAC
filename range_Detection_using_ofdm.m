@@ -130,3 +130,48 @@ fprintf("Actual range               = %.4f m\n", ...
 
 fprintf("Range estimation error     = %.4f m\n", ...
         abs(estimated_range-R_target));
+
+%% ============================================================
+% EXPERIMENT A:
+% EFFECT OF SUBCARRIER SPACING ON MAXIMUM UNAMBIGUOUS RANGE
+% =============================================================
+
+c = 3e8;
+
+N = 64;
+
+delta_f_values = [0.5 1 2 4 8] * 1e6;
+
+Rmax_values = zeros(size(delta_f_values));
+
+for i = 1:length(delta_f_values)
+
+    delta_f_temp = delta_f_values(i);
+
+    Rmax_values(i) = c / (2 * delta_f_temp);
+
+end
+
+fprintf('\n');
+fprintf('==============================================\n');
+fprintf('EFFECT OF SUBCARRIER SPACING\n');
+fprintf('==============================================\n');
+
+for i = 1:length(delta_f_values)
+
+    fprintf('Delta_f = %5.2f MHz   Rmax = %8.2f m\n', ...
+        delta_f_values(i)/1e6, ...
+        Rmax_values(i));
+
+end
+
+figure;
+
+plot(delta_f_values/1e6, Rmax_values, 'o-', ...
+    'LineWidth', 1.5);
+
+grid on;
+
+xlabel('Subcarrier spacing \Delta f (MHz)');
+ylabel('Maximum unambiguous range (m)');
+title('Maximum Unambiguous Range vs Subcarrier Spacing');

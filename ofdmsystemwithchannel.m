@@ -78,7 +78,7 @@ y_cp = conv(x_cp,h);
 % ADD AWGN
 % =============================================================
 
-SNR_dB = 20;
+SNR_dB = 50;
 
 signal_power = mean(abs(y_cp).^2);
 

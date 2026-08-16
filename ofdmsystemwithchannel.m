@@ -74,13 +74,26 @@ disp(cp.');
 % =============================================================
 
 y_cp = conv(x_cp,h);
+%% ============================================================
+% ADD AWGN
+% =============================================================
+
+SNR_dB = 20;
+
+signal_power = mean(abs(y_cp).^2);
+
+noise_power = signal_power / 10^(SNR_dB/10);
+
+noise = sqrt(noise_power/2) * ...
+    (randn(size(y_cp)) + 1j*randn(size(y_cp)));
+
+r_cp = y_cp + noise;
 
 %% ============================================================
 % 7. REMOVE CYCLIC PREFIX
 % =============================================================
 
-y_useful = y_cp(Ncp+1:Ncp+N);
-
+y_useful = r_cp(Ncp+1:Ncp+N);
 % Force column vector
 y_useful = y_useful(:);
 
@@ -129,7 +142,12 @@ disp(H_est.');
 % =============================================================
 
 H_actual = fft(h,N);
+channel_error = H_est - H_actual;
 
+MSE = mean(abs(channel_error).^2);
+
+fprintf("SNR = %.1f dB\n", SNR_dB);
+fprintf("Channel estimation MSE = %.6e\n", MSE);
 H_actual = H_actual(:);
 
 disp(" ");
@@ -236,3 +254,20 @@ legend('Actual H[k]', ...
        'Estimated H[k]');
 
 title('Channel Phase Response');
+
+figure;
+
+stem(0:N-1,abs(H_actual),'filled');
+hold on;
+
+stem(0:N-1,abs(H_est),'x');
+
+grid on;
+
+xlabel('Subcarrier k');
+ylabel('|H[k]|');
+
+legend('Actual H[k]','Estimated H[k]');
+
+title(['Channel Estimation at SNR = ', ...
+    num2str(SNR_dB), ' dB']);

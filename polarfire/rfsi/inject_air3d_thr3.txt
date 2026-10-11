@@ -1,0 +1,11 @@
+file: captures/scan_air3d_118-137MHz_g40.2.npz | THR 3.0 WB 9 | trials per level 30 | sweeps 300 slices 12
+baseline clusters in the recording (no injection): 9
+
+level dB  detected   rate  all 3 sweeps  mean max excess dB  extra clusters
+       6     0/30      0%       0/30                    nan               0
+       9     4/30     13%       4/30                    3.6               0
+      12    30/30    100%      30/30                    4.2               0
+      15    30/30    100%      30/30                    6.0               0
+      18    30/30    100%      30/30                    8.7               0
+      21    30/30    100%      30/30                   11.2               0
+      24    30/30    100%      30/30                   14.3               0

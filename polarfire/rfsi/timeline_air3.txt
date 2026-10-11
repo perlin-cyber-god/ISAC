@@ -1,0 +1,40 @@
+300 sweeps x 12 slices, sweep 2.07 s = 10.3 min, gain 40.2, recorded 2026-10-11 11:51:39
+
+(a) floor per slice (median of the 200 kHz block medians):
+ centre  floor dB  sigma dB  drift dB  max dev  sweeps>1dB
+  118.9    -39.21     0.045     -0.09     0.29           0
+  120.5    -39.07     0.037     -0.02     0.19           0
+  122.1    -39.01     0.042     -0.03     0.25           0
+  123.7    -39.10     0.055     -0.08     0.29           0
+  125.3    -39.24     0.058     -0.15     0.41           0
+  126.9    -39.18     0.048     -0.05     0.29           0
+  128.5    -38.89     0.084     +0.11     0.30           0
+  130.1    -38.68     0.084     +0.14     0.49           0
+  131.7    -38.63     0.069     +0.03     0.51           0
+  133.3    -38.45     0.093     -0.25     0.71           0
+  134.9    -38.04     0.121     -0.68     1.26          21
+  136.5    -37.45     0.191     -1.10     1.46          51
+
+(b) 200 kHz floor blocks >= 2 dB above their own median: 0 block-visits in 0 sweeps
+
+(c) highest rms visits:
+  sweep 216 slice  131.7 MHz rms 0.448 (median rms of this slice 0.011)
+  sweep 255 slice  125.3 MHz rms 0.059 (median rms of this slice 0.011)
+  sweep 261 slice  125.3 MHz rms 0.051 (median rms of this slice 0.011)
+  sweep 252 slice  125.3 MHz rms 0.050 (median rms of this slice 0.011)
+  sweep 251 slice  125.3 MHz rms 0.049 (median rms of this slice 0.011)
+  sweep 260 slice  125.3 MHz rms 0.047 (median rms of this slice 0.011)
+  sweep 255 slice  123.7 MHz rms 0.043 (median rms of this slice 0.011)
+  sweep 252 slice  123.7 MHz rms 0.041 (median rms of this slice 0.011)
+
+(d) 126.650 MHz carrier above its local floor, per sweep: percentiles 5/25/50/75/95 = 0.0 / 19.0 / 20.3 / 21.2 / 21.8 dB; sweeps > 6 dB: 268/300
+    median per 10 sweeps (~21 s): 9 21 21 19 19 9 21 21 21 20 20 21 21 21 19 19 9 21 21 21 19 19 11 22 21 20 19 10 21 21
+
+(e) channel runs (hit = 9 kHz channel power >= 4 dB over its median over sweeps; sweep = 2.07 s):
+   125.899 MHz hit  36/300 (12 %) | runs 22, median 2, max 3 sweeps | gap<=1 merged: 18 runs, longest 6 sweeps = 12 s | longest quiet gap 86 sweeps | hits per third [3, 3, 30]
+   132.356 MHz hit  81/300 (27 %) | runs 43, median 2, max 4 sweeps | gap<=1 merged: 39 runs, longest 5 sweeps = 10 s | longest quiet gap 32 sweeps | hits per third [30, 27, 24]
+   124.746 MHz hit  27/300 (9 %) | runs 9, median 3, max 7 sweeps | gap<=1 merged: 6 runs, longest 7 sweeps = 14 s | longest quiet gap 107 sweeps | hits per third [12, 6, 9]
+   133.650 MHz hit  19/300 (6 %) | runs 9, median 2, max 3 sweeps | gap<=1 merged: 8 runs, longest 3 sweeps = 6 s | longest quiet gap 66 sweeps | hits per third [8, 2, 9]
+   131.726 MHz hit   8/300 (3 %) | runs 8, median 1, max 1 sweeps | gap<=1 merged: 8 runs, longest 1 sweeps = 2 s | longest quiet gap 125 sweeps | hits per third [3, 0, 5]
+   131.824 MHz hit   4/300 (1 %) | runs 4, median 1, max 1 sweeps | gap<=1 merged: 4 runs, longest 1 sweeps = 2 s | longest quiet gap 261 sweeps | hits per third [2, 0, 2]
+   123.903 MHz hit   6/300 (2 %) | runs 3, median 1, max 4 sweeps | gap<=1 merged: 3 runs, longest 4 sweeps = 8 s | longest quiet gap 160 sweeps | hits per third [2, 0, 4]

@@ -1,0 +1,68 @@
+CPU Features: SSE2+ SSE4.1+ AVX+ FMA+
+gr-osmosdr 0.2.0.0 (0.2.0) gnuradio 3.10.12.0
+built-in source types: file fcd rtl rtl_tcp miri hackrf bladerf rfspace airspy airspyhf soapy redpitaya freesrp xtrx 
+Using device #0 Realtek RTL2838UHIDIR SN: 00000001
+Using 15 buffers of size 16384.
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+[R82XX] PLL not locked!
+args: numchan=1 rtl=0,buflen=16384,buffers=15 | actual gain: 40.2 | slices 12 | minutes 3.0
+Allocating 15 zero-copy buffers
+sweep    0 | queue 0 | proc median 6 ms | events 0 | tracks 0 | warming up
+  sweep   19 NEW track   126.655 MHz +  3.2 dB width 1 kHz 
+  sweep   19 NEW track   131.725 MHz +  6.4 dB width 9 kHz 
+  sweep   20 NEW track   132.356 MHz + 18.5 dB width 10 kHz 
+  sweep   24 NEW track   132.356 MHz + 18.2 dB width 10 kHz 
+  sweep   25 NEW track   131.725 MHz + 19.5 dB width 15 kHz 
+  sweep   28 NEW track   131.725 MHz + 12.8 dB width 13 kHz 
+  sweep   29 NEW track   123.898 MHz + 13.0 dB width 10 kHz 
+  sweep   29 NEW track   132.356 MHz + 17.9 dB width 10 kHz 
+sweep   30 | queue 0 | proc median 5 ms | events 13 | tracks 8 | detecting
+  sweep   34 NEW track   123.898 MHz + 12.9 dB width 10 kHz 
+  sweep   34 NEW track   132.355 MHz + 19.7 dB width 11 kHz 
+  sweep   35 NEW track   125.908 MHz + 30.3 dB width 13 kHz 
+  sweep   35 NEW track   131.725 MHz + 14.7 dB width 13 kHz 
+  sweep   41 NEW track   125.908 MHz + 31.1 dB width 13 kHz 
+  sweep   41 NEW track   132.355 MHz + 19.8 dB width 11 kHz 
+  sweep   42 NEW track   125.898 MHz +  8.9 dB width 10 kHz 
+  sweep   45 NEW track   125.897 MHz +  3.2 dB width 8 kHz 
+  sweep   46 NEW track   125.903 MHz +  3.7 dB width 9 kHz 
+  sweep   48 NEW track   131.725 MHz +  9.1 dB width 11 kHz 
+  sweep   54 NEW track   131.726 MHz + 18.6 dB width 15 kHz 
+  sweep   57 NEW track   125.908 MHz + 31.2 dB width 12 kHz 
+  sweep   60 NEW track   125.898 MHz + 16.8 dB width 10 kHz 
+sweep   60 | queue 0 | proc median 5 ms | events 34 | tracks 21 | detecting
+  sweep   61 NEW track   125.908 MHz + 31.4 dB width 13 kHz 
+  sweep   61 NEW track   127.522 MHz +  7.9 dB width 9 kHz 
+  sweep   63 NEW track   125.898 MHz +  4.9 dB width 9 kHz 
+  sweep   65 NEW track   125.908 MHz + 31.2 dB width 12 kHz 
+  sweep   67 NEW track   125.899 MHz +  6.5 dB width 9 kHz 
+  sweep   69 NEW track   127.527 MHz +  3.4 dB width 9 kHz 
+  sweep   72 NEW track   126.655 MHz +  3.4 dB width 1 kHz 
+  sweep   72 NEW track   132.246 MHz + 12.3 dB width 10 kHz 
+  sweep   75 NEW track   132.355 MHz + 18.6 dB width 10 kHz 
+  sweep   76 NEW track   131.726 MHz + 16.3 dB width 14 kHz 
+  sweep   76 NEW track   132.246 MHz + 12.2 dB width 10 kHz 
+  sweep   77 NEW track   126.655 MHz +  4.4 dB width 1 kHz 
+  sweep   79 NEW track   132.356 MHz + 12.8 dB width 10 kHz 
+  sweep   82 NEW track   132.355 MHz + 17.4 dB width 10 kHz 
+  sweep   83 NEW track   136.974 MHz +  5.5 dB width 11 kHz 
+  sweep   86 NEW track   132.356 MHz + 17.3 dB width 10 kHz 
+  sweep   87 NEW track   121.097 MHz + 16.1 dB width 11 kHz 
+
+RUN 1 done: 89 sweeps, mean sweep 2.04 s, processing mean 24 ms (max 192), max queue backlog 0, short visits 0
+invalid (clipped) visits: 0 | max rms: 0.025 | alias-tagged observations: 0
+
+channels (5 kHz bins): tracks / total hit-sweeps / max excess dB
+    132.355 MHz    9 tracks    16 hits  + 20.1 dB
+    131.725 MHz    7 tracks     9 hits  + 21.7 dB
+    125.910 MHz    5 tracks     9 hits  + 32.1 dB
+    125.900 MHz    4 tracks     5 hits  + 16.8 dB
+    132.245 MHz    2 tracks     4 hits  + 12.3 dB
+    126.655 MHz    3 tracks     4 hits  +  4.4 dB
+    127.525 MHz    2 tracks     3 hits  +  7.9 dB
+    123.900 MHz    2 tracks     3 hits  + 13.5 dB
+    125.905 MHz    1 tracks     2 hits  + 31.1 dB
+    136.975 MHz    1 tracks     1 hits  +  5.5 dB
+    125.895 MHz    1 tracks     1 hits  +  3.2 dB
+    121.095 MHz    1 tracks     1 hits  + 16.1 dB

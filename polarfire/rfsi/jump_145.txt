@@ -1,0 +1,43 @@
+CPU Features: SSE2+ SSE4.1+ AVX+ FMA+
+Using avx for xtrxdsp_iq16_sc32
+Using avx for xtrxdsp_iq8_ic16
+Using avx for xtrxdsp_iq16_ic16i
+Using avx for xtrxdsp_iq8_ic8i
+Using avx for xtrxdsp_sc32i_iq16
+Using avx for xtrxdsp_iq8_sc32
+Using avx for xtrxdsp_iq8_sc32i
+Using avx for xtrxdsp_iq16_sc32i
+Using avx for xtrxdsp_sc32_iq16
+Using avx for xtrxdsp_ic16i_iq16
+gr-osmosdr 0.2.0.0 (0.2.0) gnuradio 3.10.12.0
+built-in source types: file fcd rtl rtl_tcp miri hackrf bladerf rfspace airspy airspyhf soapy redpitaya freesrp xtrx 
+Using device #0 Realtek RTL2838UHIDIR SN: 00000001
+Using 15 buffers of size 16384.
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+[R82XX] PLL not locked!
+Allocating 15 zero-copy buffers
+args: numchan=1 rtl=0,buflen=16384,buffers=15 | A = 98.0 MHz, B = 145.0 MHz, retunes: 20
+start level at A: 34.5 dB
+ 0 A->B call  30.0 ms | stale   25.6 ms | total   55.6 ms | contrast  -46.8 dB | mid frames 1 | centre ok
+ 1 B->A call  29.9 ms | stale   27.3 ms | total   57.2 ms | contrast  +46.8 dB | mid frames 1 | centre ok
+ 2 A->B call  30.1 ms | stale   20.5 ms | total   50.6 ms | contrast  -46.9 dB | mid frames 1 | centre ok
+ 3 B->A call  30.2 ms | stale   22.2 ms | total   52.4 ms | contrast  +46.8 dB | mid frames 1 | centre ok
+ 4 A->B call  30.6 ms | stale   22.2 ms | total   52.8 ms | contrast  -47.0 dB | mid frames 0 | centre ok
+ 5 B->A call  30.1 ms | stale   27.3 ms | total   57.4 ms | contrast  +46.9 dB | mid frames 1 | centre ok
+ 6 A->B call  30.1 ms | stale   22.2 ms | total   52.3 ms | contrast  -46.8 dB | mid frames 1 | centre ok
+ 7 B->A call  29.9 ms | stale   25.6 ms | total   55.5 ms | contrast  +46.7 dB | mid frames 1 | centre ok
+ 8 A->B call  29.9 ms | stale   25.6 ms | total   55.5 ms | contrast  -46.7 dB | mid frames 1 | centre ok
+ 9 B->A call  30.2 ms | stale   23.9 ms | total   54.1 ms | contrast  +46.8 dB | mid frames 1 | centre ok
+10 A->B call  30.0 ms | stale   23.9 ms | total   53.9 ms | contrast  -46.8 dB | mid frames 0 | centre ok
+11 B->A call  29.9 ms | stale   23.9 ms | total   53.8 ms | contrast  +46.7 dB | mid frames 2 | centre ok
+12 A->B call  30.3 ms | stale   22.2 ms | total   52.5 ms | contrast  -46.8 dB | mid frames 1 | centre ok
+13 B->A call  30.8 ms | stale   27.3 ms | total   58.2 ms | contrast  +46.7 dB | mid frames 1 | centre ok
+14 A->B call  33.8 ms | stale   22.2 ms | total   56.0 ms | contrast  -46.8 dB | mid frames 0 | centre ok
+15 B->A call  30.0 ms | stale   29.0 ms | total   59.0 ms | contrast  +46.8 dB | mid frames 1 | centre ok
+16 A->B call  30.1 ms | stale   23.9 ms | total   54.0 ms | contrast  -46.8 dB | mid frames 0 | centre ok
+17 B->A call  30.3 ms | stale   29.0 ms | total   59.3 ms | contrast  +46.8 dB | mid frames 2 | centre ok
+18 A->B call  30.1 ms | stale   25.6 ms | total   55.7 ms | contrast  -46.8 dB | mid frames 0 | centre ok
+19 B->A call  30.3 ms | stale   29.0 ms | total   59.3 ms | contrast  +46.8 dB | mid frames 2 | centre ok
+A->B: call median 30.1 (max 33.8) ms | stale median 23.0 (max 25.6) ms | total median 54.0 (max 56.0) ms | n/a 0
+B->A: call median 30.1 (max 30.8) ms | stale median 27.3 (max 29.0) ms | total median 57.3 (max 59.3) ms | n/a 0

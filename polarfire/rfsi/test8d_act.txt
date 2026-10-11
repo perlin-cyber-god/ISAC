@@ -1,0 +1,44 @@
+CPU Features: SSE2+ SSE4.1+ AVX+ FMA+
+gr-osmosdr 0.2.0.0 (0.2.0) gnuradio 3.10.12.0
+built-in source types: file fcd rtl rtl_tcp miri hackrf bladerf rfspace airspy airspyhf soapy redpitaya freesrp xtrx 
+Using device #0 Realtek RTL2838UHIDIR SN: 00000001
+Using 15 buffers of size 16384.
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+[R82XX] PLL not locked!
+args: numchan=1 rtl=0,buflen=16384,buffers=15 | actual gain: 40.2 | slices 12 | minutes 1.0 | mode act | G 32.0
+Allocating 15 zero-copy buffers
+t    30 s | visits 176 | mean visit 171 ms | tracks 0 | warming up
+  visit   236 NEW track   132.349 MHz + 34.3 dB width 14 kHz 
+  visit   246 NEW track   124.750 MHz +  6.8 dB width 9 kHz 
+  visit   265 NEW track   124.746 MHz +  3.1 dB width 8 kHz 
+  visit   300 NEW track   131.826 MHz +  3.9 dB width 9 kHz 
+  visit   311 NEW track   124.745 MHz +  5.2 dB width 11 kHz 
+  visit   314 NEW track   126.654 MHz +  9.3 dB width 10 kHz 
+  visit   318 NEW track   132.349 MHz + 35.5 dB width 14 kHz 
+  visit   327 NEW track   131.726 MHz +  3.3 dB width 6 kHz 
+t    60 s | visits 349 | mean visit 172 ms | tracks 8 | detecting
+
+RUN 1 (act, G=32.0): 349 visits in 60 s | visit time mean 172 ms, median 172, max 183 | processing median 0.2 ms, max 8 | visits with retune 100 % | short visits 0 | clipped visits 0 | max rms 0.051
+per slice: centre MHz, visits, revisit gap median / p95 / max (s):
+   118.9    25    2.06 /  3.95 /  5.18
+   120.5    25    2.06 /  3.92 /  5.19
+   122.1    25    2.06 /  4.34 /  5.19
+   123.7    25    2.06 /  4.36 /  5.20
+   125.3    55    0.53 /  2.07 /  2.43
+   126.9    31    2.05 /  3.37 /  4.69
+   128.5    25    2.06 /  4.50 /  5.21
+   130.1    25    2.06 /  4.50 /  5.22
+   131.7    41    1.31 /  2.07 /  2.07
+   133.3    24    2.06 /  3.62 /  4.51
+   134.9    24    2.06 /  3.63 /  4.86
+   136.5    24    2.06 /  3.76 /  5.21
+tracks 8 (8.0 per min), mean visits per track 4.88, share with >= 2 visits 50 %
+
+channels (5 kHz bins): tracks / total visits-with-hit / max excess dB
+    124.755 MHz    1 tracks    21 hits  + 35.9 dB
+    126.655 MHz    1 tracks     8 hits  +  9.4 dB
+    132.350 MHz    2 tracks     6 hits  + 35.5 dB
+    124.745 MHz    2 tracks     2 hits  +  5.2 dB
+    131.825 MHz    1 tracks     1 hits  +  3.9 dB
+    131.725 MHz    1 tracks     1 hits  +  3.3 dB

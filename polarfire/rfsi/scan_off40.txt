@@ -1,0 +1,39 @@
+CPU Features: SSE2+ SSE4.1+ AVX+ FMA+
+gr-osmosdr 0.2.0.0 (0.2.0) gnuradio 3.10.12.0
+built-in source types: file fcd rtl rtl_tcp miri hackrf bladerf rfspace airspy airspyhf soapy redpitaya freesrp xtrx 
+Using device #0 Realtek RTL2838UHIDIR SN: 00000001
+Using 15 buffers of size 16384.
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+[R82XX] PLL not locked!
+Allocating 15 zero-copy buffers
+args: numchan=1 rtl=0,buflen=16384,buffers=15 | band 118.0 - 137.0 MHz | gain 40.2 | slices 12 | sweeps 20
+actual gain: 40.2
+visit time: median 172 ms, max 205 ms; short visits 0
+saved captures/scan_off40_118-137MHz_g40.2.npz (3.4 MB)
+
+slices 12, centres 118.9 .. 136.5 MHz, sweeps 20; sweep time median 2.07 s (max 2.11) -> 9.2 MHz/s
+clip per slice, max over sweeps (%): 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+rms range 0.008-0.009
+
+overlap check (median over sweeps, mean power in the 200 kHz overlap, slice k vs k+1):
+ join MHz    k dB  k+1 dB   diff
+   119.70  -40.97  -40.84  -0.13
+   121.30  -41.03  -40.86  -0.17
+   122.90  -41.06  -40.92  -0.14
+   124.50  -41.09  -40.94  -0.15
+   126.10  -41.11  -40.94  -0.17
+   127.70  -41.13  -40.98  -0.15
+   129.30  -41.18  -41.00  -0.18
+   130.90  -41.17  -41.03  -0.14
+   132.50  -41.23  -41.03  -0.19
+   134.10  -41.22  -41.06  -0.17
+   135.70  -41.22  -41.07  -0.15
+overlap diff: median -0.15 dB, max |diff| 0.19 dB
+DC excess dB per slice: +0.4 +0.4 +0.2 +0.2 +0.3 +0.3 +0.3 +0.2 +0.6 +0.5 +0.1 +0.2
+
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -41.0 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+
+ACTIVITY (a bin is 'hit' in a sweep if it is >= 6 dB above its own median over sweeps, 9 kHz smoothing): 0 clusters
+  clusters NOT within 250 kHz of a steady peak: 0 of 0
+stage-1 peaks per sweep: min 0 max 0

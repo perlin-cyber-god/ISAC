@@ -1,0 +1,32 @@
+TABLE A: per run (tracks rebuilt from obs8 with the scanner2 rule; per-minute counts give the standard error)
+ run  mode  visits  tracks     per min wobble-only looks/trk >=2 looks top-2 slice time
+   9    rr    3448     126  13.6+-1.7           5      2.44       57%              17%
+  10   act    3455     124  11.9+-1.5          11      7.09       74%              46%
+  11    rr    3450     147  14.7+-1.3          11      2.35       57%              17%
+
+TABLE B: tracks / hit visits / median duration of tracks with >= 2 looks (s), per channel group (merged within +-12 kHz)
+   group               run 9 rr             run 10 act              run 11 rr
+ 123.900          1/   1/   nan          3/   9/  1.56          5/   5/   nan
+ 124.750          3/  26/  8.39         19/ 199/  5.13         22/  63/  6.22
+ 125.903         35/  81/  3.17         32/ 321/  3.82         35/  63/  2.11
+ 126.655         11/  48/ 10.40         11/  69/  3.99         15/  56/ 10.42
+ 127.523          0/   0/   nan          3/   5/  1.57          2/   5/  8.36
+ 131.725         17/  25/  4.19         17/  57/  4.25         22/  53/  4.20
+ 131.824          4/   4/   nan          8/   8/   nan          3/   3/   nan
+ 132.250          1/   1/   nan          1/  11/  9.43          9/  19/  4.21
+ 132.352         35/  84/  4.14         27/ 191/  3.47         30/  73/  4.12
+ 133.650         19/  38/  3.13          3/   9/  4.45          3/   4/  2.09
+ 136.975          0/   0/   nan          0/   0/   nan          1/   1/   nan
+   other          0/   0/   nan          0/   0/   nan          0/   0/   nan
+
+TABLE C: paired thinning (visits cut down to >= 2.0 s spacing per slice, a round-robin cadence), tracks from the SAME run
+ run  mode  tracks all visits  tracks thinned  difference  kept visits
+   9    rr                126             126          +0   3448/3448
+  10   act                124             120          +4   2169/3455
+  11    rr                147             147          +0   3450/3450
+
+TABLE D: durations first-hit to last-hit of tracks with >= 2 looks, strong channels (s): median / p90 / max
+ 132.352 run 9 rr:  4.14/ 8.37/16.63 (n=25)   run 10 act:  3.47/ 7.06/22.42 (n=26)   run 11 rr:  4.12/10.50/12.64 (n=22)
+ 125.903 run 9 rr:  3.17/10.46/12.53 (n=20)   run 10 act:  3.82/14.96/33.51 (n=30)   run 11 rr:  2.11/ 6.24/ 6.34 (n=19)
+ 124.750 run 9 rr:  8.39/28.42/33.43 (n=3)   run 10 act:  5.13/27.32/30.33 (n=14)   run 11 rr:  6.22/11.65/14.77 (n=15)
+ 131.725 run 9 rr:  4.19/15.88/18.80 (n=3)   run 10 act:  4.25/17.16/33.25 (n=10)   run 11 rr:  4.20/14.08/27.17 (n=14)

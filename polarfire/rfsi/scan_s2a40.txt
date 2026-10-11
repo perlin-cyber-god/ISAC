@@ -1,0 +1,43 @@
+CPU Features: SSE2+ SSE4.1+ AVX+ FMA+
+gr-osmosdr 0.2.0.0 (0.2.0) gnuradio 3.10.12.0
+built-in source types: file fcd rtl rtl_tcp miri hackrf bladerf rfspace airspy airspyhf soapy redpitaya freesrp xtrx 
+Using device #0 Realtek RTL2838UHIDIR SN: 00000001
+Using 15 buffers of size 16384.
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+[R82XX] PLL not locked!
+Allocating 15 zero-copy buffers
+args: numchan=1 rtl=0,buflen=16384,buffers=15 | band 118.0 - 137.0 MHz | gain 40.2 | slices 12 | sweeps 20
+actual gain: 40.2
+visit time: median 172 ms, max 180 ms; short visits 0
+saved captures/scan_s2a40_118-137MHz_g40.2.npz (3.4 MB)
+
+slices 12, centres 118.9 .. 136.5 MHz, sweeps 20; sweep time median 2.06 s (max 2.08) -> 9.2 MHz/s
+clip per slice, max over sweeps (%): 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+rms range 0.011-0.024
+
+overlap check (median over sweeps, mean power in the 200 kHz overlap, slice k vs k+1):
+ join MHz    k dB  k+1 dB   diff
+   119.70  -38.25  -38.26   0.01
+   121.30  -38.42  -38.32  -0.09
+   122.90  -38.57  -38.51  -0.05
+   124.50  -38.55  -38.50  -0.05
+   126.10  -38.43  -38.39  -0.05
+   127.70  -38.40  -38.39  -0.01
+   129.30  -38.58  -38.53  -0.05
+   130.90  -38.68  -38.65  -0.03
+   132.50  -38.67  -38.64  -0.03
+   134.10  -37.90  -37.84  -0.06
+   135.70  -36.80  -36.78  -0.02
+overlap diff: median -0.05 dB, max |diff| 0.09 dB
+DC excess dB per slice: +0.1 +0.4 +0.2 +0.4 +0.2 +0.5 +0.2 +0.3 +0.4 +1.1 +1.5 +1.8
+
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -38.4 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+   126.651 MHz    9.3 dB above floor
+
+ACTIVITY (a bin is 'hit' in a sweep if it is >= 6 dB above its own median over sweeps, 9 kHz smoothing): 3 clusters
+    125.906 MHz  max + 30.0 dB  hit in  4/20 sweeps (sweeps 16-19)
+    132.352 MHz  max + 19.2 dB  hit in  5/20 sweeps (sweeps 9,12-13,18-19)
+    123.902 MHz  max + 16.3 dB  hit in  1/20 sweeps (sweeps 0)
+  clusters NOT within 250 kHz of a steady peak: 3 of 3
+stage-1 peaks per sweep: min 0 max 3

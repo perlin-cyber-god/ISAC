@@ -1,0 +1,47 @@
+=== gain 28.0
+actual gain: 28.0
+clip per slice, max over sweeps (%): 0.000 0.000
+rms range 0.007-0.010
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -43.2 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+    125.903 MHz  max + 15.5 dB  hit in  4/40 sweeps (sweeps 35-36,38-39)
+    126.647 MHz  max + 12.3 dB  hit in 10/40 sweeps (sweeps 0-9)
+=== gain 36.4
+actual gain: 36.4
+clip per slice, max over sweeps (%): 0.000 0.000
+rms range 0.009-0.016
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -41.0 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+   126.650 MHz   11.3 dB above floor
+    125.909 MHz  max + 27.2 dB  hit in 32/40 sweeps (sweeps 1-13,19-25,27-32,34-39)
+=== gain 40.2
+actual gain: 40.2
+clip per slice, max over sweeps (%): 0.000 0.000
+rms range 0.013-0.027
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -38.4 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+   126.650 MHz   12.8 dB above floor
+    125.906 MHz  max + 30.0 dB  hit in 15/40 sweeps (sweeps 25-39)
+=== gain 43.4
+actual gain: 43.4
+clip per slice, max over sweeps (%): 0.000 0.000
+rms range 0.016-0.036
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -37.0 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+   126.650 MHz   13.8 dB above floor
+    125.907 MHz  max + 30.6 dB  hit in 27/40 sweeps (sweeps 0-4,8,13-27,32-37)
+=== gain 44.5
+actual gain: 44.5
+clip per slice, max over sweeps (%): 0.000 0.000
+rms range 0.015-0.022
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -35.9 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+   126.650 MHz   12.3 dB above floor
+=== gain 48.0
+actual gain: 48.0
+clip per slice, max over sweeps (%): 0.000 0.000
+rms range 0.020-0.023
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -34.8 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+   126.650 MHz   12.9 dB above floor
+=== gain 49.6
+actual gain: 49.6
+clip per slice, max over sweeps (%): 0.000 0.000
+rms range 0.020-0.056
+STAGE-1 PEAKS (median over sweeps = steady signals): floor -34.9 dB; prominence >= 10 dB, 61 kHz smoothing, >= 150 kHz apart
+   126.650 MHz   14.0 dB above floor
+    125.906 MHz  max + 33.0 dB  hit in 13/40 sweeps (sweeps 6-11,33-39)

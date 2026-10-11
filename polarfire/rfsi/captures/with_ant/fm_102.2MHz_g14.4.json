@@ -1,0 +1,9 @@
+{
+  "frontend": "gr-osmosdr",
+  "sample_rate": 2400000.0,
+  "center_hz": 102200000.0,
+  "gain_db": 14.4,
+  "n": 4800000,
+  "wall_time_s": 2.7351481914520264,
+  "start_unix": 1791628591.215581
+}

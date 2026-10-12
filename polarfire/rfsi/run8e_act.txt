@@ -1,0 +1,2855 @@
+CPU Features: SSE2+ SSE4.1+ AVX+ FMA+
+gr-osmosdr 0.2.0.0 (0.2.0) gnuradio 3.10.12.0
+built-in source types: file fcd rtl rtl_tcp miri hackrf bladerf rfspace airspy airspyhf soapy redpitaya freesrp xtrx 
+Using device #0 Realtek RTL2838UHIDIR SN: 00000001
+Using 15 buffers of size 16384.
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+[R82XX] PLL not locked!
+args: numchan=1 rtl=0,buflen=16384,buffers=15 | actual gain: 40.2 | slices 12 | minutes 60.0 | mode act | G 32.0
+Allocating 15 zero-copy buffers
+t    30 s | visits 177 | mean visit 170 ms | tracks 0 | warming up
+  visit   232 NEW track   124.751 MHz + 33.4 dB width 17 kHz 
+  visit   233 NEW track   126.654 MHz + 13.1 dB width 10 kHz 
+  visit   268 NEW track   132.351 MHz + 35.1 dB width 13 kHz 
+  visit   289 NEW track   124.752 MHz + 33.1 dB width 15 kHz 
+  visit   326 NEW track   124.751 MHz + 33.1 dB width 15 kHz 
+  visit   345 NEW track   125.909 MHz + 33.3 dB width 16 kHz 
+t    60 s | visits 353 | mean visit 170 ms | tracks 6 | detecting
+  visit   356 NEW track   124.752 MHz + 30.4 dB width 11 kHz 
+  visit   384 NEW track   124.743 MHz +  3.4 dB width 1 kHz narrow
+  visit   440 NEW track   124.745 MHz + 21.4 dB width 15 kHz 
+  visit   449 NEW track   124.755 MHz + 12.4 dB width 3 kHz 
+  visit   462 NEW track   125.910 MHz + 32.8 dB width 11 kHz 
+  visit   482 NEW track   124.745 MHz + 10.9 dB width 16 kHz 
+  visit   510 NEW track   124.754 MHz +  5.4 dB width 10 kHz 
+t    90 s | visits 526 | mean visit 171 ms | tracks 13 | detecting
+  visit   526 NEW track   125.905 MHz + 32.9 dB width 14 kHz 
+  visit   534 NEW track   124.745 MHz + 20.9 dB width 13 kHz 
+  visit   559 NEW track   132.251 MHz +  3.6 dB width 9 kHz 
+  visit   562 NEW track   125.896 MHz + 15.1 dB width 10 kHz 
+  visit   565 NEW track   131.725 MHz + 16.1 dB width 13 kHz 
+  visit   586 NEW track   125.907 MHz + 21.5 dB width 18 kHz 
+  visit   610 NEW track   132.249 MHz +  3.4 dB width 9 kHz 
+  visit   631 NEW track   124.745 MHz + 18.5 dB width 16 kHz 
+t   120 s | visits 699 | mean visit 172 ms | tracks 21 | detecting
+  visit   726 NEW track   124.745 MHz + 17.9 dB width 15 kHz 
+  visit   757 NEW track   125.904 MHz + 33.1 dB width 18 kHz 
+  visit   760 NEW track   125.910 MHz + 33.7 dB width 21 kHz 
+  visit   775 NEW track   132.355 MHz + 34.3 dB width 13 kHz 
+  visit   813 NEW track   125.899 MHz + 22.5 dB width 11 kHz 
+  visit   817 NEW track   131.726 MHz + 14.8 dB width 13 kHz 
+  visit   834 NEW track   124.745 MHz + 19.5 dB width 16 kHz 
+t   150 s | visits 872 | mean visit 172 ms | tracks 28 | detecting
+  visit   880 NEW track   125.908 MHz + 32.7 dB width 16 kHz 
+  visit   892 NEW track   124.745 MHz + 22.6 dB width 16 kHz 
+  visit   911 NEW track   125.898 MHz + 24.4 dB width 13 kHz 
+  visit   934 NEW track   131.726 MHz +  7.2 dB width 10 kHz 
+  visit  1026 NEW track   124.749 MHz +  7.5 dB width 11 kHz 
+t   180 s | visits 1044 | mean visit 172 ms | tracks 33 | detecting
+  visit  1052 NEW track   124.755 MHz + 12.4 dB width 15 kHz 
+  visit  1095 NEW track   126.655 MHz +  3.5 dB width 1 kHz narrow
+  visit  1115 NEW track   124.745 MHz + 12.0 dB width 13 kHz 
+  visit  1168 NEW track   124.745 MHz +  5.4 dB width 10 kHz 
+  visit  1182 NEW track   124.755 MHz +  9.7 dB width 13 kHz 
+t   210 s | visits 1217 | mean visit 173 ms | tracks 38 | detecting
+  visit  1229 NEW track   124.745 MHz + 11.9 dB width 16 kHz 
+  visit  1249 NEW track   124.755 MHz + 12.7 dB width 13 kHz 
+  visit  1366 NEW track   124.745 MHz + 19.2 dB width 17 kHz 
+t   240 s | visits 1391 | mean visit 172 ms | tracks 41 | detecting
+  visit  1399 NEW track   125.907 MHz + 32.9 dB width 11 kHz 
+  visit  1439 NEW track   125.898 MHz +  5.9 dB width 9 kHz 
+  visit  1467 NEW track   124.750 MHz + 33.0 dB width 16 kHz 
+  visit  1492 NEW track   126.654 MHz + 13.3 dB width 10 kHz 
+  visit  1496 NEW track   132.356 MHz + 34.8 dB width 16 kHz 
+  visit  1541 NEW track   132.346 MHz +  4.4 dB width 9 kHz 
+t   270 s | visits 1563 | mean visit 173 ms | tracks 47 | detecting
+  visit  1570 NEW track   124.745 MHz + 21.2 dB width 15 kHz 
+  visit  1577 NEW track   132.346 MHz +  4.4 dB width 9 kHz 
+  visit  1616 NEW track   124.745 MHz + 19.7 dB width 14 kHz 
+  visit  1629 NEW track   125.908 MHz + 33.0 dB width 16 kHz 
+  visit  1630 NEW track   132.348 MHz +  3.0 dB width 8 kHz 
+  visit  1646 NEW track   124.755 MHz +  8.9 dB width 2 kHz narrow
+  visit  1675 NEW track   132.356 MHz + 34.1 dB width 14 kHz 
+  visit  1690 NEW track   125.907 MHz + 32.5 dB width 11 kHz 
+  visit  1701 NEW track   126.655 MHz +  4.4 dB width 1 kHz narrow
+  visit  1709 NEW track   125.897 MHz + 25.2 dB width 11 kHz 
+t   300 s | visits 1736 | mean visit 173 ms | tracks 57 | detecting
+  visit  1737 NEW track   132.356 MHz + 35.2 dB width 11 kHz 
+  visit  1741 NEW track   125.907 MHz + 33.7 dB width 16 kHz 
+  visit  1792 NEW track   124.745 MHz + 19.1 dB width 10 kHz 
+  visit  1811 NEW track   132.356 MHz + 30.9 dB width 10 kHz 
+  visit  1847 NEW track   125.897 MHz + 10.4 dB width 7 kHz 
+  visit  1859 NEW track   124.745 MHz + 19.3 dB width 10 kHz 
+  visit  1881 NEW track   127.522 MHz +  9.0 dB width 10 kHz 
+  visit  1886 NEW track   132.346 MHz +  9.8 dB width 3 kHz 
+t   330 s | visits 1910 | mean visit 173 ms | tracks 65 | detecting
+  visit  1942 NEW track   124.755 MHz + 10.6 dB width 13 kHz 
+  visit  1957 NEW track   127.522 MHz +  9.3 dB width 10 kHz 
+  visit  1960 NEW track   132.354 MHz + 18.8 dB width 16 kHz 
+  visit  1982 NEW track   132.346 MHz +  9.2 dB width 3 kHz 
+  visit  2039 NEW track   125.899 MHz +  3.1 dB width 8 kHz 
+  visit  2071 NEW track   124.749 MHz + 23.1 dB width 13 kHz 
+t   360 s | visits 2084 | mean visit 173 ms | tracks 71 | detecting
+  visit  2122 NEW track   126.654 MHz + 11.8 dB width 10 kHz 
+  visit  2132 NEW track   132.349 MHz + 34.6 dB width 13 kHz 
+  visit  2172 NEW track   124.745 MHz +  9.3 dB width 11 kHz 
+  visit  2212 NEW track   132.350 MHz + 35.1 dB width 11 kHz 
+  visit  2236 NEW track   133.652 MHz +  8.7 dB width 9 kHz 
+t   390 s | visits 2258 | mean visit 173 ms | tracks 76 | detecting
+  visit  2322 NEW track   124.744 MHz + 10.4 dB width 16 kHz 
+  visit  2334 NEW track   124.755 MHz + 11.4 dB width 15 kHz 
+  visit  2341 NEW track   132.350 MHz + 34.2 dB width 16 kHz 
+  visit  2342 NEW track   126.655 MHz +  3.7 dB width 1 kHz narrow
+  visit  2376 NEW track   131.726 MHz + 34.9 dB width 15 kHz 
+  visit  2383 NEW track   124.755 MHz + 14.0 dB width 15 kHz 
+  visit  2394 NEW track   124.745 MHz +  8.3 dB width 10 kHz 
+t   420 s | visits 2431 | mean visit 173 ms | tracks 83 | detecting
+  visit  2596 NEW track   131.824 MHz +  8.7 dB width 11 kHz 
+t   450 s | visits 2604 | mean visit 173 ms | tracks 84 | detecting
+  visit  2655 NEW track   131.724 MHz + 16.5 dB width 15 kHz 
+  visit  2658 NEW track   124.748 MHz + 32.6 dB width 14 kHz 
+  visit  2678 NEW track   131.824 MHz +  9.2 dB width 11 kHz 
+  visit  2692 NEW track   131.725 MHz + 22.1 dB width 15 kHz 
+  visit  2737 NEW track   125.908 MHz + 29.5 dB width 11 kHz 
+  visit  2747 NEW track   132.349 MHz + 25.9 dB width 10 kHz 
+  visit  2751 NEW track   131.726 MHz + 16.3 dB width 15 kHz 
+  visit  2756 NEW track   124.755 MHz +  3.1 dB width 1 kHz narrow
+t   480 s | visits 2776 | mean visit 173 ms | tracks 92 | detecting
+  visit  2776 NEW track   131.824 MHz +  9.3 dB width 11 kHz 
+  visit  2786 NEW track   124.745 MHz + 15.0 dB width 10 kHz 
+  visit  2818 NEW track   124.755 MHz + 18.4 dB width 15 kHz 
+  visit  2826 NEW track   132.350 MHz + 35.5 dB width 16 kHz 
+  visit  2848 NEW track   125.910 MHz + 32.8 dB width 11 kHz 
+  visit  2871 NEW track   131.825 MHz +  8.4 dB width 10 kHz 
+  visit  2913 NEW track   124.745 MHz + 17.1 dB width 16 kHz 
+  visit  2948 NEW track   125.904 MHz + 32.5 dB width 11 kHz 
+t   510 s | visits 2949 | mean visit 173 ms | tracks 100 | detecting
+  visit  2958 NEW track   124.755 MHz +  3.1 dB width 1 kHz narrow
+  visit  3002 NEW track   125.898 MHz + 14.2 dB width 7 kHz 
+  visit  3024 NEW track   132.248 MHz +  9.1 dB width 9 kHz 
+  visit  3030 NEW track   125.908 MHz + 33.2 dB width 16 kHz 
+  visit  3051 NEW track   124.744 MHz +  9.9 dB width 16 kHz 
+  visit  3057 NEW track   125.901 MHz +  9.1 dB width 3 kHz 
+  visit  3093 NEW track   125.902 MHz +  3.5 dB width 1 kHz narrow
+  visit  3093 NEW track   125.913 MHz + 13.9 dB width 3 kHz 
+  visit  3113 NEW track   131.726 MHz + 10.6 dB width 13 kHz 
+  visit  3119 NEW track   124.752 MHz + 19.9 dB width 10 kHz 
+t   540 s | visits 3122 | mean visit 173 ms | tracks 110 | detecting
+  visit  3127 NEW track   125.909 MHz + 32.8 dB width 10 kHz 
+  visit  3132 NEW track   124.746 MHz +  3.3 dB width 8 kHz 
+  visit  3151 NEW track   124.752 MHz + 32.0 dB width 13 kHz 
+  visit  3153 NEW track   133.648 MHz + 18.6 dB width 10 kHz 
+  visit  3195 NEW track   133.651 MHz + 18.8 dB width 10 kHz 
+  visit  3196 NEW track   125.909 MHz + 33.0 dB width 14 kHz 
+  visit  3245 NEW track   133.650 MHz + 15.8 dB width 10 kHz 
+  visit  3269 NEW track   133.646 MHz + 15.3 dB width 10 kHz 
+  visit  3287 NEW track   125.907 MHz + 33.7 dB width 16 kHz 
+t   570 s | visits 3296 | mean visit 173 ms | tracks 119 | detecting
+  visit  3334 NEW track   125.898 MHz + 11.5 dB width 10 kHz 
+  visit  3368 NEW track   125.908 MHz + 32.9 dB width 16 kHz 
+  visit  3409 NEW track   126.654 MHz + 12.1 dB width 10 kHz 
+  visit  3427 NEW track   132.352 MHz + 34.7 dB width 17 kHz 
+  visit  3443 NEW track   131.726 MHz + 13.3 dB width 13 kHz 
+t   600 s | visits 3469 | mean visit 173 ms | tracks 124 | detecting
+  visit  3474 NEW track   125.898 MHz + 12.6 dB width 10 kHz 
+  visit  3499 NEW track   125.909 MHz + 32.9 dB width 14 kHz 
+  visit  3561 NEW track   125.898 MHz + 14.3 dB width 11 kHz 
+  visit  3636 NEW track   125.909 MHz + 32.7 dB width 11 kHz 
+t   630 s | visits 3643 | mean visit 173 ms | tracks 128 | detecting
+  visit  3704 NEW track   125.899 MHz + 10.9 dB width 10 kHz 
+  visit  3755 NEW track   125.899 MHz +  6.2 dB width 6 kHz 
+  visit  3786 NEW track   125.909 MHz + 33.8 dB width 16 kHz 
+t   660 s | visits 3816 | mean visit 173 ms | tracks 131 | detecting
+  visit  3850 NEW track   131.726 MHz + 15.3 dB width 13 kHz 
+  visit  3851 NEW track   124.752 MHz + 26.3 dB width 10 kHz 
+  visit  3878 NEW track   132.347 MHz + 13.4 dB width 10 kHz 
+  visit  3965 NEW track   124.755 MHz +  9.5 dB width 11 kHz 
+t   690 s | visits 3988 | mean visit 173 ms | tracks 135 | detecting
+  visit  4124 NEW track   124.751 MHz + 32.7 dB width 15 kHz 
+  visit  4145 NEW track   132.349 MHz + 35.5 dB width 11 kHz 
+t   720 s | visits 4161 | mean visit 173 ms | tracks 137 | detecting
+  visit  4193 NEW track   131.729 MHz + 11.9 dB width 15 kHz 
+  visit  4199 NEW track   132.349 MHz + 35.2 dB width 11 kHz 
+  visit  4204 NEW track   133.652 MHz + 16.0 dB width 10 kHz 
+  visit  4207 NEW track   125.902 MHz +  5.4 dB width 10 kHz 
+  visit  4232 NEW track   124.752 MHz + 29.0 dB width 11 kHz 
+  visit  4232 NEW track   125.910 MHz + 33.0 dB width 11 kHz 
+  visit  4254 NEW track   125.898 MHz +  5.9 dB width 10 kHz 
+t   750 s | visits 4334 | mean visit 173 ms | tracks 144 | detecting
+  visit  4391 NEW track   124.750 MHz + 33.0 dB width 17 kHz 
+  visit  4412 NEW track   131.725 MHz + 11.8 dB width 13 kHz 
+  visit  4417 NEW track   132.349 MHz + 35.0 dB width 11 kHz 
+  visit  4468 NEW track   131.726 MHz + 16.2 dB width 15 kHz 
+t   780 s | visits 4507 | mean visit 173 ms | tracks 148 | detecting
+  visit  4527 NEW track   124.745 MHz +  7.2 dB width 14 kHz 
+  visit  4557 NEW track   125.906 MHz + 32.8 dB width 11 kHz 
+  visit  4587 NEW track   132.349 MHz + 35.1 dB width 11 kHz 
+  visit  4604 NEW track   125.899 MHz + 15.3 dB width 10 kHz 
+  visit  4629 NEW track   125.908 MHz + 33.5 dB width 16 kHz 
+  visit  4675 NEW track   131.722 MHz +  8.2 dB width 15 kHz 
+t   810 s | visits 4679 | mean visit 173 ms | tracks 154 | detecting
+  visit  4693 NEW track   126.654 MHz +  6.6 dB width 10 kHz 
+  visit  4701 NEW track   132.252 MHz + 13.6 dB width 10 kHz 
+  visit  4704 NEW track   125.897 MHz +  9.5 dB width 10 kHz 
+  visit  4738 NEW track   131.722 MHz +  5.6 dB width 13 kHz 
+  visit  4742 NEW track   131.729 MHz +  9.6 dB width 15 kHz 
+  visit  4755 NEW track   132.253 MHz + 14.8 dB width 10 kHz 
+  visit  4759 NEW track   123.896 MHz +  6.6 dB width 9 kHz 
+  visit  4804 NEW track   123.903 MHz +  6.6 dB width 9 kHz 
+t   840 s | visits 4852 | mean visit 173 ms | tracks 162 | detecting
+  visit  4852 NEW track   131.725 MHz + 13.1 dB width 13 kHz 
+  visit  4899 NEW track   125.909 MHz + 33.1 dB width 14 kHz 
+  visit  4923 NEW track   125.896 MHz + 12.2 dB width 10 kHz 
+  visit  4967 NEW track   125.896 MHz +  3.7 dB width 8 kHz 
+  visit  4993 NEW track   132.353 MHz + 36.0 dB width 17 kHz 
+t   870 s | visits 5024 | mean visit 173 ms | tracks 167 | detecting
+  visit  5061 NEW track   131.731 MHz +  8.5 dB width 15 kHz 
+  visit  5109 NEW track   125.908 MHz + 33.7 dB width 16 kHz 
+  visit  5142 NEW track   132.351 MHz + 34.3 dB width 13 kHz 
+  visit  5154 NEW track   125.909 MHz + 33.4 dB width 16 kHz 
+  visit  5160 NEW track   131.724 MHz +  7.7 dB width 13 kHz 
+  visit  5168 NEW track   133.652 MHz +  7.1 dB width 10 kHz 
+t   900 s | visits 5196 | mean visit 173 ms | tracks 173 | detecting
+  visit  5237 NEW track   131.725 MHz + 12.5 dB width 13 kHz 
+  visit  5268 NEW track   124.749 MHz + 32.9 dB width 16 kHz 
+  visit  5283 NEW track   131.726 MHz + 14.9 dB width 13 kHz 
+  visit  5306 NEW track   132.351 MHz + 34.4 dB width 15 kHz 
+  visit  5326 NEW track   124.752 MHz + 33.2 dB width 15 kHz 
+  visit  5327 NEW track   126.655 MHz +  3.0 dB width 1 kHz narrow
+  visit  5330 NEW track   125.909 MHz + 33.0 dB width 11 kHz 
+  visit  5358 NEW track   124.752 MHz + 32.7 dB width 16 kHz 
+  visit  5358 NEW track   125.899 MHz + 17.2 dB width 11 kHz 
+t   930 s | visits 5369 | mean visit 173 ms | tracks 182 | detecting
+  visit  5400 NEW track   124.753 MHz + 20.2 dB width 10 kHz 
+  visit  5480 NEW track   132.350 MHz + 33.7 dB width 13 kHz 
+  visit  5529 NEW track   132.356 MHz + 34.8 dB width 12 kHz 
+t   960 s | visits 5542 | mean visit 173 ms | tracks 185 | detecting
+  visit  5629 NEW track   132.351 MHz + 34.2 dB width 16 kHz 
+  visit  5679 NEW track   124.750 MHz + 25.4 dB width 10 kHz 
+  visit  5681 NEW track   132.355 MHz + 27.9 dB width 10 kHz 
+t   990 s | visits 5714 | mean visit 173 ms | tracks 188 | detecting
+  visit  5724 NEW track   132.349 MHz + 34.9 dB width 11 kHz 
+  visit  5739 NEW track   131.724 MHz + 16.0 dB width 14 kHz 
+t  1020 s | visits 5885 | mean visit 173 ms | tracks 190 | detecting
+  visit  5907 NEW track   131.725 MHz +  5.8 dB width 9 kHz 
+  visit  5961 NEW track   126.654 MHz + 12.6 dB width 10 kHz 
+  visit  5967 NEW track   124.750 MHz + 32.6 dB width 16 kHz 
+  visit  6009 NEW track   125.909 MHz + 32.5 dB width 11 kHz 
+  visit  6024 NEW track   126.655 MHz +  3.3 dB width 1 kHz narrow
+  visit  6045 NEW track   125.898 MHz +  5.1 dB width 9 kHz 
+  visit  6054 NEW track   131.725 MHz + 12.4 dB width 13 kHz 
+t  1050 s | visits 6057 | mean visit 173 ms | tracks 197 | detecting
+  visit  6085 NEW track   126.655 MHz +  3.3 dB width 1 kHz narrow
+  visit  6120 NEW track   124.751 MHz + 32.5 dB width 16 kHz 
+  visit  6132 NEW track   125.901 MHz +  3.8 dB width 1 kHz narrow
+t  1080 s | visits 6230 | mean visit 173 ms | tracks 200 | detecting
+  visit  6263 NEW track   131.722 MHz + 14.0 dB width 15 kHz 
+  visit  6307 NEW track   131.724 MHz + 12.0 dB width 15 kHz 
+  visit  6351 NEW track   131.727 MHz +  3.3 dB width 9 kHz 
+t  1110 s | visits 6403 | mean visit 173 ms | tracks 203 | detecting
+  visit  6485 NEW track   131.724 MHz + 23.2 dB width 15 kHz 
+  visit  6500 NEW track   124.750 MHz + 35.2 dB width 11 kHz 
+t  1140 s | visits 6577 | mean visit 173 ms | tracks 205 | detecting
+  visit  6587 NEW track   124.746 MHz + 35.6 dB width 14 kHz 
+  visit  6594 NEW track   131.726 MHz + 22.2 dB width 15 kHz 
+  visit  6605 NEW track   124.754 MHz + 30.0 dB width 11 kHz 
+  visit  6645 NEW track   125.907 MHz + 33.1 dB width 12 kHz 
+  visit  6677 NEW track   125.899 MHz + 24.1 dB width 11 kHz 
+t  1170 s | visits 6751 | mean visit 173 ms | tracks 210 | detecting
+  visit  6758 NEW track   132.350 MHz + 35.2 dB width 11 kHz 
+  visit  6790 NEW track   124.750 MHz + 32.5 dB width 10 kHz 
+  visit  6889 NEW track   132.346 MHz + 25.3 dB width 4 kHz 
+  visit  6908 NEW track   124.754 MHz + 19.2 dB width 10 kHz 
+  visit  6920 NEW track   131.724 MHz +  4.2 dB width 9 kHz 
+t  1200 s | visits 6925 | mean visit 173 ms | tracks 215 | detecting
+  visit  6929 NEW track   132.356 MHz + 32.8 dB width 15 kHz 
+  visit  6952 NEW track   124.745 MHz +  8.4 dB width 10 kHz 
+  visit  7020 NEW track   131.724 MHz + 19.4 dB width 15 kHz 
+  visit  7023 NEW track   132.348 MHz + 13.7 dB width 10 kHz 
+  visit  7056 NEW track   132.356 MHz + 33.6 dB width 11 kHz 
+  visit  7060 NEW track   124.745 MHz + 11.3 dB width 12 kHz 
+  visit  7060 NEW track   125.906 MHz + 33.6 dB width 16 kHz 
+  visit  7064 NEW track   124.755 MHz + 14.3 dB width 16 kHz 
+  visit  7091 NEW track   132.346 MHz +  6.6 dB width 2 kHz narrow
+t  1230 s | visits 7099 | mean visit 173 ms | tracks 224 | detecting
+  visit  7108 NEW track   124.749 MHz + 24.3 dB width 16 kHz 
+  visit  7128 NEW track   132.356 MHz + 35.0 dB width 15 kHz 
+  visit  7134 NEW track   131.726 MHz + 10.1 dB width 13 kHz 
+  visit  7168 NEW track   124.749 MHz + 31.9 dB width 13 kHz 
+  visit  7254 NEW track   126.654 MHz + 13.2 dB width 10 kHz 
+  visit  7266 NEW track   131.725 MHz + 10.9 dB width 12 kHz 
+t  1260 s | visits 7271 | mean visit 173 ms | tracks 230 | detecting
+  visit  7275 NEW track   124.750 MHz + 32.4 dB width 15 kHz 
+  visit  7377 NEW track   126.655 MHz +  5.7 dB width 1 kHz narrow
+  visit  7398 NEW track   132.349 MHz + 30.6 dB width 10 kHz 
+t  1290 s | visits 7444 | mean visit 173 ms | tracks 233 | detecting
+  visit  7560 NEW track   132.349 MHz + 34.7 dB width 11 kHz 
+  visit  7583 NEW track   131.724 MHz + 11.8 dB width 14 kHz 
+t  1320 s | visits 7618 | mean visit 173 ms | tracks 235 | detecting
+t  1350 s | visits 7790 | mean visit 173 ms | tracks 235 | detecting
+  visit  7833 NEW track   132.350 MHz + 35.1 dB width 16 kHz 
+t  1380 s | visits 7962 | mean visit 173 ms | tracks 236 | detecting
+  visit  8031 NEW track   126.655 MHz +  3.5 dB width 1 kHz narrow
+  visit  8069 NEW track   132.348 MHz + 11.5 dB width 10 kHz 
+  visit  8115 NEW track   126.655 MHz +  3.9 dB width 1 kHz narrow
+t  1410 s | visits 8133 | mean visit 173 ms | tracks 239 | detecting
+  visit  8169 NEW track   132.350 MHz + 34.6 dB width 15 kHz 
+  visit  8194 NEW track   132.356 MHz + 34.2 dB width 13 kHz 
+t  1440 s | visits 8306 | mean visit 173 ms | tracks 241 | detecting
+  visit  8321 NEW track   132.347 MHz +  4.8 dB width 9 kHz 
+  visit  8376 NEW track   132.349 MHz + 34.0 dB width 12 kHz 
+  visit  8427 NEW track   131.724 MHz + 23.0 dB width 15 kHz 
+  visit  8466 NEW track   125.908 MHz + 33.6 dB width 16 kHz 
+t  1470 s | visits 8478 | mean visit 173 ms | tracks 245 | detecting
+  visit  8479 NEW track   131.726 MHz +  4.2 dB width 9 kHz 
+  visit  8483 NEW track   132.349 MHz + 34.1 dB width 14 kHz 
+  visit  8531 NEW track   132.349 MHz + 34.4 dB width 15 kHz 
+  visit  8543 NEW track   131.726 MHz + 23.1 dB width 15 kHz 
+  visit  8580 NEW track   126.655 MHz +  3.9 dB width 1 kHz narrow
+  visit  8598 NEW track   131.726 MHz + 23.4 dB width 15 kHz 
+  visit  8620 NEW track   132.349 MHz + 35.2 dB width 11 kHz 
+  visit  8638 NEW track   126.655 MHz +  3.6 dB width 1 kHz narrow
+t  1500 s | visits 8651 | mean visit 173 ms | tracks 253 | detecting
+  visit  8655 NEW track   131.726 MHz + 22.6 dB width 15 kHz 
+  visit  8772 NEW track   126.655 MHz +  3.4 dB width 1 kHz narrow
+  visit  8800 NEW track   132.349 MHz + 35.1 dB width 11 kHz 
+t  1530 s | visits 8822 | mean visit 173 ms | tracks 256 | detecting
+  visit  8937 NEW track   132.350 MHz + 35.2 dB width 16 kHz 
+  visit  8955 NEW track   132.355 MHz + 35.0 dB width 13 kHz 
+  visit  8968 NEW track   125.905 MHz + 33.1 dB width 11 kHz 
+  visit  8988 NEW track   125.898 MHz +  8.0 dB width 9 kHz 
+t  1560 s | visits 8995 | mean visit 173 ms | tracks 260 | detecting
+  visit  9163 NEW track   132.351 MHz + 35.5 dB width 17 kHz 
+t  1590 s | visits 9167 | mean visit 173 ms | tracks 261 | detecting
+  visit  9246 NEW track   131.726 MHz +  3.8 dB width 8 kHz 
+  visit  9265 NEW track   132.349 MHz + 35.0 dB width 16 kHz 
+  visit  9303 NEW track   126.655 MHz +  4.7 dB width 1 kHz narrow
+  visit  9307 NEW track   132.352 MHz + 35.1 dB width 19 kHz 
+t  1620 s | visits 9340 | mean visit 173 ms | tracks 265 | detecting
+  visit  9381 NEW track   125.908 MHz + 15.5 dB width 10 kHz 
+  visit  9388 NEW track   126.655 MHz +  4.2 dB width 1 kHz narrow
+  visit  9424 NEW track   125.907 MHz + 33.0 dB width 13 kHz 
+  visit  9448 NEW track   131.724 MHz +  3.2 dB width 4 kHz 
+  visit  9465 NEW track   125.909 MHz + 32.6 dB width 11 kHz 
+  visit  9466 NEW track   132.353 MHz + 35.6 dB width 16 kHz 
+  visit  9486 NEW track   135.349 MHz +  5.6 dB width 1791 kHz wide
+  visit  9487 NEW track   125.000 MHz +  4.6 dB width 10 kHz 
+  visit  9489 NEW track   136.950 MHz +  6.0 dB width 1396 kHz wide
+  visit  9492 NEW track   118.249 MHz +  7.0 dB width 1791 kHz wide
+  visit  9493 NEW track   124.926 MHz +  3.2 dB width 9 kHz 
+  visit  9494 NEW track   119.700 MHz +  5.9 dB width 1791 kHz wide
+  visit  9496 NEW track   124.932 MHz +  3.4 dB width 8 kHz 
+  visit  9497 NEW track   121.417 MHz +  4.6 dB width 1250 kHz wide
+  visit  9497 NEW track   122.559 MHz +  3.8 dB width 120 kHz wide
+  visit  9497 NEW track   122.595 MHz +  3.4 dB width 33 kHz wide
+  visit  9497 NEW track   122.662 MHz +  3.7 dB width 143 kHz wide
+  visit  9497 NEW track   122.791 MHz +  3.6 dB width 36 kHz wide
+  visit  9497 NEW track   122.832 MHz +  3.4 dB width 31 kHz wide
+  visit  9497 NEW track   122.882 MHz +  3.9 dB width 30 kHz 
+  visit  9497 NEW track   122.952 MHz +  3.4 dB width 50 kHz wide
+  visit  9497 NEW track   122.980 MHz +  3.5 dB width 9 kHz 
+  visit  9497 NEW track   122.995 MHz +  3.4 dB width 7 kHz 
+  visit  9499 NEW track   134.937 MHz +  5.7 dB width 1791 kHz wide
+  visit  9501 NEW track   128.101 MHz +  3.1 dB width 2 kHz narrow
+  visit  9501 NEW track   128.485 MHz +  3.0 dB width 4 kHz 
+  visit  9501 NEW track   128.633 MHz +  3.0 dB width 1 kHz narrow
+  visit  9501 NEW track   128.746 MHz +  3.2 dB width 10 kHz 
+  visit  9501 NEW track   129.020 MHz +  3.2 dB width 6 kHz 
+  visit  9501 NEW track   129.159 MHz +  3.1 dB width 3 kHz 
+  visit  9501 NEW track   129.175 MHz +  3.2 dB width 6 kHz 
+  visit  9501 NEW track   129.194 MHz +  3.2 dB width 8 kHz 
+  visit  9501 NEW track   129.236 MHz +  3.1 dB width 7 kHz 
+  visit  9501 NEW track   129.293 MHz +  3.1 dB width 8 kHz 
+  visit  9501 NEW track   129.320 MHz +  3.2 dB width 6 kHz 
+  visit  9501 NEW track   129.364 MHz +  3.1 dB width 8 kHz 
+  visit  9502 NEW track   132.562 MHz +  5.2 dB width 1791 kHz wide
+  visit  9506 NEW track   130.805 MHz +  3.1 dB width 1 kHz narrow
+  visit  9506 NEW track   130.972 MHz +  4.0 dB width 273 kHz wide
+  visit  9506 NEW track   132.289 MHz +  4.6 dB width 1503 kHz wide
+  visit  9507 NEW track   129.286 MHz +  3.0 dB width 1 kHz narrow
+  visit  9507 NEW track   129.570 MHz +  3.2 dB width 9 kHz 
+  visit  9507 NEW track   129.772 MHz +  3.2 dB width 4 kHz 
+  visit  9507 NEW track   129.861 MHz +  3.0 dB width 3 kHz 
+  visit  9507 NEW track   129.929 MHz +  3.2 dB width 6 kHz 
+  visit  9507 NEW track   129.991 MHz +  3.2 dB width 5 kHz 
+  visit  9507 NEW track   130.016 MHz +  3.1 dB width 14 kHz 
+  visit  9507 NEW track   130.083 MHz +  3.1 dB width 2 kHz narrow
+  visit  9507 NEW track   130.184 MHz +  3.2 dB width 7 kHz 
+  visit  9507 NEW track   130.208 MHz +  3.1 dB width 3 kHz 
+  visit  9507 NEW track   130.248 MHz +  3.4 dB width 10 kHz 
+  visit  9507 NEW track   130.278 MHz +  3.6 dB width 10 kHz 
+  visit  9507 NEW track   130.304 MHz +  3.3 dB width 7 kHz 
+  visit  9507 NEW track   130.344 MHz +  3.1 dB width 6 kHz 
+  visit  9507 NEW track   130.372 MHz +  3.3 dB width 8 kHz 
+  visit  9507 NEW track   130.406 MHz +  3.1 dB width 6 kHz 
+  visit  9507 NEW track   130.440 MHz +  3.3 dB width 19 kHz 
+  visit  9507 NEW track   130.470 MHz +  3.3 dB width 15 kHz 
+  visit  9507 NEW track   130.503 MHz +  3.2 dB width 8 kHz 
+  visit  9507 NEW track   130.516 MHz +  3.2 dB width 7 kHz 
+  visit  9507 NEW track   130.535 MHz +  3.3 dB width 12 kHz 
+  visit  9507 NEW track   130.561 MHz +  3.2 dB width 14 kHz 
+  visit  9507 NEW track   130.600 MHz +  3.2 dB width 5 kHz 
+  visit  9507 NEW track   130.625 MHz +  3.4 dB width 16 kHz 
+  visit  9507 NEW track   130.640 MHz +  3.1 dB width 1 kHz narrow
+  visit  9507 NEW track   130.662 MHz +  3.3 dB width 10 kHz 
+  visit  9507 NEW track   130.690 MHz +  3.3 dB width 15 kHz 
+  visit  9507 NEW track   130.710 MHz +  3.0 dB width 1 kHz narrow
+  visit  9507 NEW track   130.724 MHz +  3.1 dB width 9 kHz 
+  visit  9507 NEW track   130.753 MHz +  3.3 dB width 11 kHz 
+  visit  9507 NEW track   130.776 MHz +  3.0 dB width 4 kHz 
+  visit  9507 NEW track   130.822 MHz +  3.6 dB width 23 kHz 
+  visit  9507 NEW track   130.853 MHz +  3.2 dB width 7 kHz 
+  visit  9507 NEW track   130.887 MHz +  3.7 dB width 20 kHz 
+  visit  9507 NEW track   130.917 MHz +  3.1 dB width 1 kHz narrow
+  visit  9507 NEW track   130.950 MHz +  3.4 dB width 12 kHz 
+  visit  9507 NEW track   130.989 MHz +  3.0 dB width 1 kHz narrow
+  visit  9508 NEW track   118.336 MHz +  7.3 dB width 1791 kHz wide
+  visit  9509 NEW track   125.897 MHz +  3.2 dB width 6 kHz 
+  visit  9510 NEW track   126.542 MHz +  3.0 dB width 1 kHz narrow
+  visit  9510 NEW track   126.573 MHz +  3.1 dB width 3 kHz 
+  visit  9510 NEW track   126.645 MHz +  3.5 dB width 3 kHz 
+  visit  9510 NEW track   126.655 MHz +  3.4 dB width 1 kHz narrow
+  visit  9510 NEW track   126.851 MHz +  3.0 dB width 1 kHz narrow
+  visit  9510 NEW track   126.961 MHz +  3.3 dB width 8 kHz 
+  visit  9510 NEW track   126.979 MHz +  3.1 dB width 8 kHz 
+  visit  9510 NEW track   127.149 MHz +  3.2 dB width 7 kHz 
+  visit  9510 NEW track   127.234 MHz +  3.3 dB width 9 kHz 
+  visit  9510 NEW track   127.249 MHz +  3.1 dB width 3 kHz 
+  visit  9510 NEW track   127.320 MHz +  3.2 dB width 8 kHz 
+  visit  9510 NEW track   127.396 MHz +  3.3 dB width 7 kHz 
+  visit  9510 NEW track   127.471 MHz +  3.3 dB width 8 kHz 
+  visit  9510 NEW track   127.491 MHz +  3.0 dB width 1 kHz narrow
+  visit  9510 NEW track   127.507 MHz +  3.0 dB width 2 kHz narrow
+  visit  9510 NEW track   127.533 MHz +  3.6 dB width 14 kHz 
+  visit  9510 NEW track   127.555 MHz +  3.1 dB width 8 kHz 
+  visit  9510 NEW track   127.605 MHz +  3.1 dB width 1 kHz narrow
+  visit  9510 NEW track   127.642 MHz +  3.3 dB width 10 kHz 
+  visit  9510 NEW track   127.674 MHz +  3.2 dB width 5 kHz 
+  visit  9510 NEW track   127.688 MHz +  3.1 dB width 4 kHz 
+  visit  9510 NEW track   127.703 MHz +  3.2 dB width 3 kHz 
+  visit  9510 NEW track   127.718 MHz +  3.2 dB width 4 kHz 
+  visit  9510 NEW track   127.749 MHz +  3.2 dB width 6 kHz 
+  visit  9510 NEW track   127.764 MHz +  3.1 dB width 9 kHz 
+  visit  9510 NEW track   127.782 MHz +  3.2 dB width 7 kHz 
+  visit  9511 NEW track   130.871 MHz +  4.2 dB width 107 kHz wide
+  visit  9511 NEW track   132.503 MHz +  5.1 dB width 1677 kHz wide
+  visit  9512 NEW track   135.561 MHz +  5.4 dB width 1791 kHz wide
+t  1650 s | visits 9513 | mean visit 173 ms | tracks 373 | detecting
+  visit  9513 NEW track   124.579 MHz +  3.1 dB width 1 kHz narrow
+  visit  9513 NEW track   124.789 MHz +  3.0 dB width 1 kHz narrow
+  visit  9513 NEW track   124.868 MHz +  3.0 dB width 1 kHz narrow
+  visit  9513 NEW track   125.057 MHz +  3.1 dB width 1 kHz narrow
+  visit  9513 NEW track   125.671 MHz +  3.0 dB width 1 kHz narrow
+  visit  9513 NEW track   125.799 MHz +  3.0 dB width 1 kHz narrow
+  visit  9513 NEW track   125.832 MHz +  3.1 dB width 2 kHz narrow
+  visit  9513 NEW track   125.958 MHz +  3.1 dB width 1 kHz narrow
+  visit  9513 NEW track   126.103 MHz +  3.1 dB width 3 kHz 
+  visit  9513 NEW track   126.181 MHz +  3.3 dB width 10 kHz 
+  visit  9514 NEW track   133.238 MHz +  4.7 dB width 1791 kHz wide
+  visit  9515 NEW track   119.766 MHz +  5.9 dB width 1791 kHz wide
+  visit  9516 NEW track   132.346 MHz + 20.4 dB width 1791 kHz wide
+  visit  9517 NEW track   136.711 MHz +  6.0 dB width 1396 kHz wide
+  visit  9518 NEW track   125.661 MHz +  3.0 dB width 1 kHz narrow
+  visit  9518 NEW track   125.918 MHz +  3.1 dB width 2 kHz narrow
+  visit  9518 NEW track   126.121 MHz +  3.0 dB width 3 kHz 
+  visit  9519 NEW track   121.382 MHz +  4.3 dB width 1017 kHz wide
+  visit  9519 NEW track   122.274 MHz +  3.6 dB width 79 kHz wide
+  visit  9519 NEW track   122.328 MHz +  3.8 dB width 30 kHz 
+  visit  9519 NEW track   122.351 MHz +  3.1 dB width 2 kHz narrow
+  visit  9519 NEW track   122.411 MHz +  3.7 dB width 107 kHz wide
+  visit  9519 NEW track   122.494 MHz +  3.8 dB width 28 kHz 
+  visit  9519 NEW track   122.699 MHz +  3.6 dB width 36 kHz wide
+  visit  9519 NEW track   122.728 MHz +  3.7 dB width 43 kHz wide
+  visit  9519 NEW track   122.782 MHz +  3.6 dB width 33 kHz wide
+  visit  9519 NEW track   122.813 MHz +  3.3 dB width 11 kHz 
+  visit  9519 NEW track   122.853 MHz +  3.4 dB width 13 kHz 
+  visit  9519 NEW track   122.907 MHz +  3.7 dB width 58 kHz wide
+  visit  9519 NEW track   122.940 MHz +  3.3 dB width 12 kHz 
+  visit  9519 NEW track   122.974 MHz +  3.5 dB width 38 kHz wide
+  visit  9520 NEW track   130.830 MHz +  3.8 dB width 46 kHz wide
+  visit  9520 NEW track   130.878 MHz +  3.8 dB width 26 kHz 
+  visit  9521 NEW track   118.402 MHz +  6.3 dB width 1791 kHz wide
+  visit  9522 NEW track   135.784 MHz +  5.5 dB width 1791 kHz wide
+  visit  9524 NEW track   128.657 MHz +  3.1 dB width 1 kHz narrow
+  visit  9524 NEW track   128.878 MHz +  3.1 dB width 2 kHz narrow
+  visit  9524 NEW track   129.301 MHz +  3.2 dB width 11 kHz 
+  visit  9525 NEW track   130.925 MHz +  3.8 dB width 165 kHz wide
+  visit  9527 NEW track   136.509 MHz +  5.7 dB width 1396 kHz wide
+  visit  9529 NEW track   119.825 MHz +  5.8 dB width 1791 kHz wide
+  visit  9530 NEW track   130.939 MHz +  3.7 dB width 48 kHz wide
+  visit  9530 NEW track   131.001 MHz +  3.6 dB width 43 kHz wide
+  visit  9530 NEW track   131.067 MHz +  3.7 dB width 50 kHz wide
+  visit  9530 NEW track   131.132 MHz +  3.6 dB width 21 kHz 
+  visit  9530 NEW track   131.164 MHz +  3.8 dB width 20 kHz 
+  visit  9530 NEW track   131.193 MHz +  3.8 dB width 57 kHz wide
+  visit  9530 NEW track   131.261 MHz +  3.9 dB width 19 kHz 
+  visit  9530 NEW track   131.290 MHz +  3.6 dB width 26 kHz 
+  visit  9530 NEW track   131.423 MHz +  3.9 dB width 119 kHz wide
+  visit  9531 NEW track   129.701 MHz +  3.1 dB width 2 kHz narrow
+  visit  9531 NEW track   130.003 MHz +  3.1 dB width 4 kHz 
+  visit  9531 NEW track   130.132 MHz +  3.0 dB width 1 kHz narrow
+  visit  9531 NEW track   130.424 MHz +  3.0 dB width 1 kHz narrow
+  visit  9531 NEW track   130.546 MHz +  3.1 dB width 6 kHz 
+  visit  9531 NEW track   130.568 MHz +  3.0 dB width 1 kHz narrow
+  visit  9531 NEW track   130.607 MHz +  3.1 dB width 12 kHz 
+  visit  9531 NEW track   130.646 MHz +  3.0 dB width 1 kHz narrow
+  visit  9531 NEW track   130.681 MHz +  3.1 dB width 4 kHz 
+  visit  9531 NEW track   130.803 MHz +  3.2 dB width 4 kHz 
+  visit  9531 NEW track   130.847 MHz +  3.2 dB width 8 kHz 
+  visit  9531 NEW track   130.863 MHz +  3.2 dB width 12 kHz 
+  visit  9531 NEW track   130.909 MHz +  3.5 dB width 25 kHz 
+  visit  9531 NEW track   130.960 MHz +  3.4 dB width 23 kHz 
+  visit  9532 NEW track   135.520 MHz +  5.2 dB width 1791 kHz wide
+  visit  9534 NEW track   118.696 MHz +  6.6 dB width 1791 kHz wide
+  visit  9535 NEW track   122.806 MHz +  3.1 dB width 2 kHz narrow
+  visit  9535 NEW track   122.846 MHz +  3.1 dB width 3 kHz 
+  visit  9535 NEW track   122.876 MHz +  3.7 dB width 29 kHz 
+  visit  9535 NEW track   122.899 MHz +  3.4 dB width 14 kHz 
+  visit  9535 NEW track   122.916 MHz +  3.0 dB width 7 kHz 
+  visit  9535 NEW track   122.932 MHz +  3.4 dB width 27 kHz 
+  visit  9535 NEW track   122.960 MHz +  3.1 dB width 7 kHz 
+  visit  9535 NEW track   122.995 MHz +  3.3 dB width 9 kHz 
+  visit  9535 NEW track   123.020 MHz +  3.4 dB width 16 kHz 
+  visit  9535 NEW track   123.077 MHz +  3.6 dB width 23 kHz 
+  visit  9535 NEW track   123.110 MHz +  3.1 dB width 11 kHz 
+  visit  9535 NEW track   123.125 MHz +  3.1 dB width 2 kHz narrow
+  visit  9535 NEW track   123.155 MHz +  3.1 dB width 3 kHz 
+  visit  9535 NEW track   123.173 MHz +  3.0 dB width 2 kHz narrow
+  visit  9535 NEW track   123.214 MHz +  3.4 dB width 12 kHz 
+  visit  9535 NEW track   123.227 MHz +  3.1 dB width 3 kHz 
+  visit  9535 NEW track   123.260 MHz +  3.2 dB width 9 kHz 
+  visit  9535 NEW track   123.347 MHz +  3.2 dB width 8 kHz 
+  visit  9535 NEW track   123.371 MHz +  3.1 dB width 7 kHz 
+  visit  9535 NEW track   123.453 MHz +  3.0 dB width 1 kHz narrow
+  visit  9535 NEW track   123.481 MHz +  3.2 dB width 14 kHz 
+  visit  9535 NEW track   123.537 MHz +  3.1 dB width 1 kHz narrow
+  visit  9535 NEW track   123.545 MHz +  3.0 dB width 4 kHz 
+  visit  9535 NEW track   123.573 MHz +  3.3 dB width 10 kHz 
+  visit  9535 NEW track   123.664 MHz +  3.1 dB width 7 kHz 
+  visit  9535 NEW track   123.693 MHz +  3.1 dB width 8 kHz 
+  visit  9535 NEW track   123.758 MHz +  3.1 dB width 5 kHz 
+  visit  9535 NEW track   123.891 MHz +  3.3 dB width 7 kHz 
+  visit  9535 NEW track   124.051 MHz +  3.0 dB width 1 kHz narrow
+  visit  9535 NEW track   124.092 MHz +  3.1 dB width 4 kHz 
+  visit  9536 NEW track   130.836 MHz +  3.6 dB width 35 kHz wide
+  visit  9536 NEW track   132.355 MHz + 45.3 dB width 1609 kHz wide
+  visit  9537 NEW track   121.279 MHz +  4.3 dB width 851 kHz wide
+  visit  9537 NEW track   122.214 MHz +  3.9 dB width 191 kHz wide
+  visit  9537 NEW track   122.310 MHz +  3.6 dB width 88 kHz wide
+  visit  9537 NEW track   122.370 MHz +  3.8 dB width 59 kHz wide
+  visit  9537 NEW track   122.440 MHz +  3.6 dB width 44 kHz wide
+  visit  9537 NEW track   122.504 MHz +  3.6 dB width 52 kHz wide
+  visit  9537 NEW track   122.547 MHz +  3.2 dB width 12 kHz 
+  visit  9537 NEW track   122.581 MHz +  3.5 dB width 10 kHz 
+  visit  9537 NEW track   122.606 MHz +  3.1 dB width 6 kHz 
+  visit  9537 NEW track   122.658 MHz +  3.4 dB width 56 kHz wide
+  visit  9537 NEW track   122.709 MHz +  3.5 dB width 44 kHz wide
+  visit  9537 NEW track   122.835 MHz +  3.1 dB width 2 kHz narrow
+  visit  9538 NEW track   136.746 MHz +  5.9 dB width 1396 kHz wide
+  visit  9539 NEW track   125.783 MHz +  3.0 dB width 1 kHz narrow
+  visit  9540 NEW track   127.641 MHz +  3.1 dB width 7 kHz 
+  visit  9540 NEW track   127.648 MHz +  3.1 dB width 2 kHz narrow
+  visit  9540 NEW track   128.060 MHz +  3.0 dB width 2 kHz narrow
+  visit  9540 NEW track   129.122 MHz +  3.2 dB width 3 kHz 
+  visit  9541 NEW track   132.186 MHz +  4.9 dB width 1423 kHz wide
+  visit  9543 NEW track   126.655 MHz +  4.1 dB width 1 kHz narrow
+  visit  9543 NEW track   127.394 MHz +  3.1 dB width 6 kHz 
+  visit  9544 NEW track   134.169 MHz +  4.8 dB width 1791 kHz wide
+  visit  9546 NEW track   119.623 MHz +  5.3 dB width 1791 kHz wide
+  visit  9547 NEW track   131.072 MHz +  3.6 dB width 24 kHz 
+  visit  9547 NEW track   131.100 MHz +  3.1 dB width 8 kHz 
+  visit  9547 NEW track   131.157 MHz +  3.9 dB width 55 kHz wide
+  visit  9547 NEW track   131.448 MHz +  4.0 dB width 131 kHz wide
+  visit  9547 NEW track   132.317 MHz +  4.6 dB width 841 kHz wide
+  visit  9547 NEW track   132.506 MHz +  4.6 dB width 241 kHz wide
+  visit  9548 NEW track   118.492 MHz +  6.1 dB width 1791 kHz wide
+  visit  9549 NEW track   136.961 MHz +  6.0 dB width 1396 kHz wide
+  visit  9550 NEW track   129.713 MHz +  3.0 dB width 1 kHz narrow
+  visit  9550 NEW track   129.937 MHz +  3.0 dB width 1 kHz narrow
+  visit  9550 NEW track   129.967 MHz +  3.0 dB width 1 kHz narrow
+  visit  9550 NEW track   130.009 MHz +  3.0 dB width 1 kHz narrow
+  visit  9550 NEW track   130.097 MHz +  3.0 dB width 2 kHz narrow
+  visit  9550 NEW track   130.376 MHz +  3.1 dB width 1 kHz narrow
+  visit  9550 NEW track   130.392 MHz +  3.1 dB width 4 kHz 
+  visit  9550 NEW track   130.481 MHz +  3.0 dB width 3 kHz 
+  visit  9550 NEW track   130.511 MHz +  3.2 dB width 7 kHz 
+  visit  9550 NEW track   130.582 MHz +  3.2 dB width 7 kHz 
+  visit  9550 NEW track   130.674 MHz +  3.2 dB width 10 kHz 
+  visit  9550 NEW track   130.765 MHz +  3.4 dB width 18 kHz 
+  visit  9550 NEW track   130.867 MHz +  3.2 dB width 8 kHz 
+  visit  9550 NEW track   130.895 MHz +  3.2 dB width 20 kHz 
+  visit  9550 NEW track   130.995 MHz +  3.2 dB width 2 kHz narrow
+  visit  9552 NEW track   135.469 MHz +  5.2 dB width 1791 kHz wide
+  visit  9553 NEW track   130.937 MHz +  3.8 dB width 76 kHz wide
+  visit  9553 NEW track   130.985 MHz +  3.5 dB width 62 kHz wide
+  visit  9553 NEW track   131.055 MHz +  3.9 dB width 88 kHz wide
+  visit  9553 NEW track   131.985 MHz +  4.4 dB width 1140 kHz wide
+  visit  9553 NEW track   132.430 MHz +  4.7 dB width 241 kHz wide
+  visit  9554 NEW track   121.211 MHz +  3.5 dB width 15 kHz 
+  visit  9554 NEW track   121.241 MHz +  3.5 dB width 53 kHz wide
+  visit  9554 NEW track   121.292 MHz +  3.7 dB width 78 kHz wide
+  visit  9554 NEW track   121.392 MHz +  3.4 dB width 34 kHz wide
+  visit  9554 NEW track   121.421 MHz +  3.7 dB width 30 kHz 
+  visit  9554 NEW track   121.460 MHz +  3.4 dB width 23 kHz 
+  visit  9554 NEW track   121.489 MHz +  3.1 dB width 8 kHz 
+  visit  9554 NEW track   121.515 MHz +  3.6 dB width 39 kHz wide
+  visit  9554 NEW track   121.554 MHz +  3.1 dB width 19 kHz 
+  visit  9554 NEW track   121.594 MHz +  3.6 dB width 44 kHz wide
+  visit  9554 NEW track   121.643 MHz +  3.5 dB width 46 kHz wide
+  visit  9554 NEW track   121.732 MHz +  3.1 dB width 13 kHz 
+  visit  9554 NEW track   121.749 MHz +  3.6 dB width 18 kHz 
+  visit  9554 NEW track   121.773 MHz +  3.6 dB width 16 kHz 
+  visit  9554 NEW track   121.809 MHz +  3.3 dB width 11 kHz 
+  visit  9554 NEW track   121.835 MHz +  3.4 dB width 20 kHz 
+  visit  9554 NEW track   121.865 MHz +  3.2 dB width 8 kHz 
+  visit  9554 NEW track   121.881 MHz +  3.1 dB width 6 kHz 
+  visit  9554 NEW track   121.905 MHz +  3.1 dB width 2 kHz narrow
+  visit  9554 NEW track   121.941 MHz +  3.3 dB width 29 kHz 
+  visit  9554 NEW track   121.969 MHz +  3.2 dB width 9 kHz 
+  visit  9554 NEW track   121.990 MHz +  3.5 dB width 23 kHz 
+  visit  9554 NEW track   122.024 MHz +  3.3 dB width 11 kHz 
+  visit  9554 NEW track   122.124 MHz +  3.1 dB width 2 kHz narrow
+  visit  9554 NEW track   122.149 MHz +  3.2 dB width 5 kHz 
+  visit  9554 NEW track   122.203 MHz +  3.1 dB width 5 kHz 
+  visit  9554 NEW track   122.227 MHz +  3.3 dB width 9 kHz 
+  visit  9554 NEW track   122.319 MHz +  3.3 dB width 17 kHz 
+  visit  9554 NEW track   122.409 MHz +  3.1 dB width 3 kHz 
+  visit  9554 NEW track   122.479 MHz +  3.2 dB width 10 kHz 
+  visit  9554 NEW track   122.732 MHz +  3.1 dB width 2 kHz narrow
+  visit  9554 NEW track   122.798 MHz +  3.4 dB width 9 kHz 
+  visit  9554 NEW track   122.884 MHz +  3.0 dB width 1 kHz narrow
+  visit  9554 NEW track   122.948 MHz +  3.0 dB width 1 kHz narrow
+  visit  9558 NEW track   119.658 MHz +  5.5 dB width 1791 kHz wide
+  visit  9559 NEW track   131.027 MHz +  3.4 dB width 18 kHz 
+  visit  9559 NEW track   131.042 MHz +  3.1 dB width 2 kHz narrow
+  visit  9559 NEW track   131.126 MHz +  3.8 dB width 113 kHz wide
+  visit  9559 NEW track   132.374 MHz +  4.5 dB width 241 kHz wide
+  visit  9560 NEW track   136.477 MHz +  5.8 dB width 1396 kHz wide
+  visit  9561 NEW track   118.779 MHz +  6.0 dB width 1791 kHz wide
+  visit  9562 NEW track   135.705 MHz +  5.5 dB width 1791 kHz wide
+  visit  9564 NEW track   134.180 MHz +  4.6 dB width 1728 kHz wide
+  visit  9565 NEW track   122.805 MHz +  3.4 dB width 7 kHz 
+  visit  9565 NEW track   122.859 MHz +  3.1 dB width 7 kHz 
+  visit  9565 NEW track   122.908 MHz +  3.0 dB width 2 kHz narrow
+  visit  9565 NEW track   122.928 MHz +  3.1 dB width 8 kHz 
+  visit  9565 NEW track   122.969 MHz +  3.0 dB width 1 kHz narrow
+  visit  9565 NEW track   123.016 MHz +  3.1 dB width 4 kHz 
+  visit  9565 NEW track   123.039 MHz +  3.1 dB width 10 kHz 
+  visit  9565 NEW track   123.066 MHz +  3.0 dB width 1 kHz narrow
+  visit  9565 NEW track   123.115 MHz +  3.0 dB width 1 kHz narrow
+  visit  9565 NEW track   123.176 MHz +  3.0 dB width 2 kHz narrow
+  visit  9565 NEW track   123.212 MHz +  3.2 dB width 9 kHz 
+  visit  9565 NEW track   123.399 MHz +  3.1 dB width 1 kHz narrow
+  visit  9565 NEW track   123.479 MHz +  3.0 dB width 1 kHz narrow
+  visit  9565 NEW track   123.531 MHz +  3.1 dB width 3 kHz 
+  visit  9565 NEW track   123.565 MHz +  3.1 dB width 1 kHz narrow
+  visit  9566 NEW track   130.837 MHz +  3.2 dB width 15 kHz 
+  visit  9566 NEW track   130.919 MHz +  3.3 dB width 8 kHz 
+  visit  9566 NEW track   130.979 MHz +  3.0 dB width 1 kHz narrow
+  visit  9566 NEW track   131.003 MHz +  3.5 dB width 42 kHz wide
+  visit  9566 NEW track   131.136 MHz +  3.8 dB width 117 kHz wide
+  visit  9566 NEW track   132.198 MHz +  4.2 dB width 1107 kHz wide
+  visit  9567 NEW track   129.453 MHz +  3.0 dB width 1 kHz narrow
+  visit  9567 NEW track   129.486 MHz +  3.0 dB width 1 kHz narrow
+  visit  9567 NEW track   129.844 MHz +  3.2 dB width 5 kHz 
+  visit  9567 NEW track   130.195 MHz +  3.2 dB width 7 kHz 
+  visit  9567 NEW track   130.256 MHz +  3.2 dB width 6 kHz 
+  visit  9567 NEW track   130.424 MHz +  3.3 dB width 8 kHz 
+  visit  9567 NEW track   130.542 MHz +  3.1 dB width 2 kHz narrow
+  visit  9567 NEW track   130.630 MHz +  3.1 dB width 7 kHz 
+  visit  9567 NEW track   130.697 MHz +  3.1 dB width 6 kHz 
+  visit  9568 NEW track   121.379 MHz +  4.4 dB width 580 kHz wide
+  visit  9568 NEW track   122.053 MHz +  3.9 dB width 285 kHz wide
+  visit  9568 NEW track   122.248 MHz +  3.6 dB width 74 kHz wide
+  visit  9568 NEW track   122.282 MHz +  3.0 dB width 1 kHz narrow
+  visit  9568 NEW track   122.293 MHz +  3.1 dB width 4 kHz 
+  visit  9568 NEW track   122.313 MHz +  3.4 dB width 49 kHz wide
+  visit  9568 NEW track   122.370 MHz +  3.1 dB width 17 kHz 
+  visit  9568 NEW track   122.387 MHz +  3.4 dB width 13 kHz 
+  visit  9568 NEW track   122.438 MHz +  3.7 dB width 34 kHz wide
+  visit  9568 NEW track   122.454 MHz +  3.2 dB width 6 kHz 
+  visit  9568 NEW track   122.469 MHz +  3.4 dB width 19 kHz 
+  visit  9568 NEW track   122.491 MHz +  3.0 dB width 1 kHz narrow
+  visit  9568 NEW track   122.502 MHz +  3.4 dB width 21 kHz 
+  visit  9568 NEW track   122.542 MHz +  3.5 dB width 17 kHz 
+  visit  9568 NEW track   122.566 MHz +  3.5 dB width 40 kHz wide
+  visit  9568 NEW track   122.629 MHz +  3.4 dB width 32 kHz wide
+  visit  9568 NEW track   122.662 MHz +  3.6 dB width 33 kHz wide
+  visit  9568 NEW track   122.702 MHz +  3.6 dB width 11 kHz 
+  visit  9568 NEW track   122.756 MHz +  3.0 dB width 2 kHz narrow
+  visit  9568 NEW track   122.919 MHz +  3.2 dB width 5 kHz 
+  visit  9570 NEW track   136.579 MHz +  5.9 dB width 1396 kHz wide
+  visit  9571 NEW track   119.842 MHz +  5.8 dB width 1791 kHz wide
+  visit  9572 NEW track   135.721 MHz +  5.2 dB width 1791 kHz wide
+  visit  9573 NEW track   130.957 MHz +  3.6 dB width 73 kHz wide
+  visit  9573 NEW track   132.147 MHz +  4.7 dB width 1331 kHz wide
+  visit  9573 NEW track   132.578 MHz +  4.7 dB width 241 kHz wide
+  visit  9574 NEW track   119.060 MHz +  6.5 dB width 1791 kHz wide
+  visit  9575 NEW track   126.232 MHz +  3.0 dB width 1 kHz narrow
+  visit  9575 NEW track   126.645 MHz +  3.2 dB width 1 kHz narrow
+  visit  9575 NEW track   126.655 MHz +  3.2 dB width 1 kHz narrow
+  visit  9575 NEW track   127.016 MHz +  3.1 dB width 1 kHz narrow
+  visit  9575 NEW track   127.065 MHz +  3.0 dB width 1 kHz narrow
+  visit  9575 NEW track   127.176 MHz +  3.0 dB width 1 kHz narrow
+  visit  9575 NEW track   127.533 MHz +  3.0 dB width 1 kHz narrow
+  visit  9575 NEW track   127.655 MHz +  3.1 dB width 3 kHz 
+  visit  9578 NEW track   136.834 MHz +  5.8 dB width 1396 kHz wide
+  visit  9579 NEW track   131.291 MHz +  4.0 dB width 111 kHz wide
+  visit  9579 NEW track   131.408 MHz +  3.9 dB width 61 kHz wide
+  visit  9579 NEW track   132.323 MHz +  4.3 dB width 909 kHz wide
+  visit  9579 NEW track   132.465 MHz +  4.4 dB width 241 kHz wide
+  visit  9580 NEW track   122.519 MHz +  3.6 dB width 96 kHz wide
+  visit  9580 NEW track   122.640 MHz +  3.7 dB width 46 kHz wide
+  visit  9580 NEW track   122.672 MHz +  3.7 dB width 38 kHz wide
+  visit  9580 NEW track   122.762 MHz +  3.7 dB width 32 kHz wide
+  visit  9580 NEW track   122.846 MHz +  3.5 dB width 47 kHz wide
+  visit  9580 NEW track   122.984 MHz +  3.3 dB width 10 kHz 
+  visit  9581 NEW track   135.792 MHz +  5.2 dB width 1791 kHz wide
+  visit  9582 NEW track   130.101 MHz +  3.3 dB width 9 kHz 
+  visit  9582 NEW track   130.359 MHz +  3.3 dB width 9 kHz 
+  visit  9582 NEW track   130.382 MHz +  3.1 dB width 6 kHz 
+  visit  9582 NEW track   130.441 MHz +  3.1 dB width 3 kHz 
+  visit  9582 NEW track   130.453 MHz +  3.2 dB width 7 kHz 
+  visit  9582 NEW track   130.582 MHz +  3.1 dB width 3 kHz 
+  visit  9582 NEW track   130.705 MHz +  3.4 dB width 18 kHz 
+  visit  9582 NEW track   130.745 MHz +  3.1 dB width 4 kHz 
+  visit  9582 NEW track   130.772 MHz +  3.5 dB width 17 kHz 
+  visit  9582 NEW track   130.796 MHz +  3.1 dB width 3 kHz 
+  visit  9582 NEW track   130.928 MHz +  3.3 dB width 13 kHz 
+  visit  9584 NEW track   119.809 MHz +  5.9 dB width 1791 kHz wide
+  visit  9586 NEW track   118.566 MHz +  6.8 dB width 1791 kHz wide
+  visit  9587 NEW track   130.819 MHz +  3.5 dB width 29 kHz 
+  visit  9587 NEW track   131.010 MHz +  3.9 dB width 117 kHz wide
+  visit  9587 NEW track   131.071 MHz +  3.8 dB width 51 kHz wide
+  visit  9587 NEW track   131.161 MHz +  3.7 dB width 56 kHz wide
+  visit  9587 NEW track   131.202 MHz +  3.8 dB width 53 kHz wide
+  visit  9587 NEW track   131.333 MHz +  3.6 dB width 97 kHz wide
+  visit  9587 NEW track   131.356 MHz +  3.7 dB width 20 kHz 
+  visit  9587 NEW track   131.544 MHz +  3.9 dB width 186 kHz wide
+  visit  9587 NEW track   131.804 MHz +  4.1 dB width 317 kHz wide
+  visit  9587 NEW track   132.481 MHz +  4.3 dB width 241 kHz wide
+  visit  9588 NEW track   136.972 MHz +  5.7 dB width 1396 kHz wide
+  visit  9589 NEW track   122.813 MHz +  3.4 dB width 20 kHz 
+  visit  9589 NEW track   122.900 MHz +  3.3 dB width 10 kHz 
+  visit  9589 NEW track   123.006 MHz +  3.5 dB width 81 kHz wide
+  visit  9589 NEW track   123.060 MHz +  3.1 dB width 7 kHz 
+  visit  9589 NEW track   123.087 MHz +  3.6 dB width 60 kHz wide
+  visit  9589 NEW track   123.148 MHz +  3.1 dB width 4 kHz 
+  visit  9589 NEW track   123.162 MHz +  3.2 dB width 18 kHz 
+  visit  9589 NEW track   123.219 MHz +  3.3 dB width 45 kHz wide
+  visit  9589 NEW track   123.245 MHz +  3.4 dB width 8 kHz 
+  visit  9589 NEW track   123.274 MHz +  3.4 dB width 13 kHz 
+  visit  9589 NEW track   123.303 MHz +  3.0 dB width 2 kHz narrow
+  visit  9589 NEW track   123.318 MHz +  3.5 dB width 13 kHz 
+  visit  9589 NEW track   123.342 MHz +  3.5 dB width 18 kHz 
+  visit  9589 NEW track   123.382 MHz +  3.2 dB width 25 kHz 
+  visit  9589 NEW track   123.393 MHz +  3.0 dB width 5 kHz 
+  visit  9589 NEW track   123.430 MHz +  3.2 dB width 6 kHz 
+  visit  9589 NEW track   123.446 MHz +  3.0 dB width 1 kHz narrow
+  visit  9589 NEW track   123.465 MHz +  3.3 dB width 10 kHz 
+  visit  9589 NEW track   123.513 MHz +  3.4 dB width 18 kHz 
+  visit  9589 NEW track   123.540 MHz +  3.4 dB width 12 kHz 
+  visit  9589 NEW track   123.590 MHz +  3.2 dB width 8 kHz 
+  visit  9589 NEW track   123.605 MHz +  3.3 dB width 13 kHz 
+  visit  9589 NEW track   123.621 MHz +  3.1 dB width 14 kHz 
+  visit  9589 NEW track   123.659 MHz +  3.3 dB width 17 kHz 
+  visit  9589 NEW track   123.695 MHz +  3.1 dB width 2 kHz narrow
+  visit  9589 NEW track   123.745 MHz +  3.2 dB width 8 kHz 
+  visit  9589 NEW track   123.769 MHz +  3.1 dB width 1 kHz narrow
+  visit  9589 NEW track   123.791 MHz +  3.0 dB width 1 kHz narrow
+  visit  9589 NEW track   123.828 MHz +  3.3 dB width 20 kHz 
+  visit  9589 NEW track   123.863 MHz +  3.1 dB width 1 kHz narrow
+  visit  9589 NEW track   123.883 MHz +  3.4 dB width 9 kHz 
+  visit  9589 NEW track   123.958 MHz +  3.0 dB width 1 kHz narrow
+  visit  9589 NEW track   123.988 MHz +  3.1 dB width 2 kHz narrow
+  visit  9589 NEW track   124.019 MHz +  3.0 dB width 3 kHz 
+  visit  9589 NEW track   124.049 MHz +  3.3 dB width 10 kHz 
+  visit  9589 NEW track   124.249 MHz +  3.1 dB width 3 kHz 
+  visit  9589 NEW track   124.343 MHz +  3.2 dB width 3 kHz 
+  visit  9589 NEW track   124.506 MHz +  3.0 dB width 1 kHz narrow
+  visit  9591 NEW track   135.780 MHz +  5.3 dB width 1791 kHz wide
+  visit  9592 NEW track   126.918 MHz +  3.0 dB width 1 kHz narrow
+  visit  9592 NEW track   127.420 MHz +  3.0 dB width 2 kHz narrow
+  visit  9592 NEW track   127.568 MHz +  3.1 dB width 5 kHz 
+  visit  9593 NEW track   121.344 MHz +  4.3 dB width 907 kHz wide
+  visit  9593 NEW track   122.131 MHz +  4.0 dB width 340 kHz wide
+  visit  9593 NEW track   122.611 MHz +  3.5 dB width 106 kHz wide
+  visit  9593 NEW track   122.725 MHz +  3.8 dB width 34 kHz wide
+  visit  9593 NEW track   122.840 MHz +  3.3 dB width 10 kHz 
+  visit  9593 NEW track   122.865 MHz +  3.5 dB width 35 kHz wide
+  visit  9594 NEW track   130.809 MHz +  3.3 dB width 9 kHz 
+  visit  9594 NEW track   131.060 MHz +  3.3 dB width 7 kHz 
+  visit  9594 NEW track   131.118 MHz +  3.5 dB width 27 kHz 
+  visit  9594 NEW track   131.186 MHz +  3.7 dB width 18 kHz 
+  visit  9594 NEW track   131.208 MHz +  3.4 dB width 12 kHz 
+  visit  9594 NEW track   131.227 MHz +  3.6 dB width 14 kHz 
+  visit  9594 NEW track   131.262 MHz +  3.7 dB width 27 kHz 
+  visit  9594 NEW track   131.350 MHz +  4.0 dB width 46 kHz wide
+  visit  9594 NEW track   131.449 MHz +  3.8 dB width 155 kHz wide
+  visit  9594 NEW track   132.311 MHz +  4.4 dB width 398 kHz wide
+  visit  9594 NEW track   132.513 MHz +  4.5 dB width 241 kHz wide
+  visit  9595 NEW track   119.946 MHz +  5.6 dB width 1791 kHz wide
+  visit  9596 NEW track   130.062 MHz +  3.1 dB width 3 kHz 
+  visit  9596 NEW track   130.271 MHz +  3.1 dB width 6 kHz 
+  visit  9596 NEW track   130.390 MHz +  3.0 dB width 1 kHz narrow
+  visit  9596 NEW track   130.546 MHz +  3.1 dB width 2 kHz narrow
+  visit  9596 NEW track   130.590 MHz +  3.2 dB width 14 kHz 
+  visit  9596 NEW track   130.847 MHz +  3.1 dB width 2 kHz narrow
+  visit  9596 NEW track   130.920 MHz +  3.0 dB width 1 kHz narrow
+  visit  9597 NEW track   119.013 MHz +  6.6 dB width 1791 kHz wide
+  visit  9599 NEW track   136.745 MHz +  5.6 dB width 1396 kHz wide
+  visit  9601 NEW track   130.868 MHz +  3.4 dB width 25 kHz 
+  visit  9601 NEW track   131.029 MHz +  3.8 dB width 57 kHz wide
+  visit  9601 NEW track   131.155 MHz +  3.8 dB width 18 kHz 
+  visit  9601 NEW track   131.221 MHz +  3.4 dB width 17 kHz 
+  visit  9601 NEW track   131.343 MHz +  3.7 dB width 52 kHz wide
+  visit  9601 NEW track   131.377 MHz +  3.6 dB width 27 kHz 
+  visit  9601 NEW track   132.355 MHz + 45.0 dB width 502 kHz wide
+  visit  9601 NEW track   132.440 MHz +  4.6 dB width 171 kHz wide
+  visit  9604 NEW track   121.217 MHz +  4.3 dB width 1095 kHz wide
+  visit  9604 NEW track   122.370 MHz +  3.6 dB width 76 kHz wide
+  visit  9604 NEW track   122.413 MHz +  3.6 dB width 49 kHz wide
+  visit  9604 NEW track   122.453 MHz +  3.6 dB width 19 kHz 
+  visit  9604 NEW track   122.576 MHz +  3.4 dB width 52 kHz wide
+  visit  9604 NEW track   122.595 MHz +  3.3 dB width 9 kHz 
+  visit  9604 NEW track   122.634 MHz +  3.3 dB width 22 kHz 
+  visit  9604 NEW track   122.665 MHz +  3.2 dB width 16 kHz 
+  visit  9604 NEW track   122.701 MHz +  3.3 dB width 16 kHz 
+  visit  9604 NEW track   122.710 MHz +  3.1 dB width 1 kHz narrow
+  visit  9604 NEW track   122.716 MHz +  3.0 dB width 1 kHz narrow
+  visit  9604 NEW track   122.831 MHz +  3.5 dB width 30 kHz 
+  visit  9604 NEW track   122.890 MHz +  3.2 dB width 15 kHz 
+  visit  9604 NEW track   122.928 MHz +  3.3 dB width 15 kHz 
+  visit  9604 NEW track   122.960 MHz +  3.2 dB width 9 kHz 
+  visit  9606 NEW track   119.957 MHz +  5.6 dB width 1791 kHz wide
+  visit  9607 NEW track   126.645 MHz +  3.7 dB width 1 kHz narrow
+  visit  9607 NEW track   126.655 MHz +  3.5 dB width 1 kHz narrow
+  visit  9608 NEW track   118.537 MHz +  6.3 dB width 1791 kHz wide
+  visit  9609 NEW track   130.860 MHz +  3.2 dB width 13 kHz 
+  visit  9609 NEW track   130.981 MHz +  3.1 dB width 6 kHz 
+  visit  9609 NEW track   131.237 MHz +  3.6 dB width 82 kHz wide
+  visit  9610 NEW track   136.866 MHz +  5.9 dB width 1396 kHz wide
+  visit  9611 NEW track   135.640 MHz +  5.3 dB width 1791 kHz wide
+  visit  9612 NEW track   130.097 MHz +  3.0 dB width 3 kHz 
+  visit  9612 NEW track   130.255 MHz +  3.2 dB width 6 kHz 
+  visit  9612 NEW track   130.421 MHz +  3.2 dB width 3 kHz 
+  visit  9612 NEW track   130.516 MHz +  3.1 dB width 7 kHz 
+  visit  9612 NEW track   130.582 MHz +  3.0 dB width 1 kHz narrow
+  visit  9612 NEW track   130.679 MHz +  3.0 dB width 1 kHz narrow
+  visit  9612 NEW track   130.710 MHz +  3.3 dB width 20 kHz 
+  visit  9612 NEW track   130.752 MHz +  3.0 dB width 1 kHz narrow
+  visit  9612 NEW track   130.801 MHz +  3.0 dB width 2 kHz narrow
+  visit  9612 NEW track   130.913 MHz +  3.1 dB width 4 kHz 
+  visit  9612 NEW track   130.929 MHz +  3.1 dB width 3 kHz 
+  visit  9614 NEW track   123.114 MHz +  3.2 dB width 4 kHz 
+  visit  9614 NEW track   123.368 MHz +  3.1 dB width 4 kHz 
+  visit  9614 NEW track   123.405 MHz +  3.2 dB width 5 kHz 
+  visit  9614 NEW track   123.784 MHz +  3.2 dB width 7 kHz 
+  visit  9614 NEW track   124.436 MHz +  3.0 dB width 1 kHz narrow
+  visit  9615 NEW track   121.277 MHz +  4.2 dB width 543 kHz wide
+  visit  9615 NEW track   121.764 MHz +  3.8 dB width 121 kHz wide
+  visit  9615 NEW track   121.980 MHz +  3.6 dB width 121 kHz wide
+  visit  9615 NEW track   122.019 MHz +  3.6 dB width 44 kHz wide
+  visit  9615 NEW track   122.072 MHz +  3.5 dB width 12 kHz 
+  visit  9615 NEW track   122.090 MHz +  3.5 dB width 20 kHz 
+  visit  9615 NEW track   122.122 MHz +  3.3 dB width 15 kHz 
+  visit  9615 NEW track   122.174 MHz +  3.7 dB width 74 kHz wide
+  visit  9615 NEW track   122.274 MHz +  3.4 dB width 57 kHz wide
+  visit  9615 NEW track   122.299 MHz +  3.1 dB width 2 kHz narrow
+  visit  9615 NEW track   122.311 MHz +  3.1 dB width 9 kHz 
+  visit  9615 NEW track   122.325 MHz +  3.1 dB width 8 kHz 
+  visit  9615 NEW track   122.355 MHz +  3.4 dB width 21 kHz 
+  visit  9615 NEW track   122.377 MHz +  3.4 dB width 11 kHz 
+  visit  9615 NEW track   122.392 MHz +  3.1 dB width 2 kHz narrow
+  visit  9615 NEW track   122.437 MHz +  3.4 dB width 8 kHz 
+  visit  9615 NEW track   122.462 MHz +  3.2 dB width 10 kHz 
+  visit  9615 NEW track   122.482 MHz +  3.2 dB width 7 kHz 
+  visit  9615 NEW track   122.525 MHz +  3.3 dB width 5 kHz 
+  visit  9615 NEW track   122.543 MHz +  3.3 dB width 13 kHz 
+  visit  9615 NEW track   122.650 MHz +  3.4 dB width 17 kHz 
+  visit  9615 NEW track   122.695 MHz +  3.0 dB width 1 kHz narrow
+  visit  9615 NEW track   122.759 MHz +  3.0 dB width 1 kHz narrow
+  visit  9616 NEW track   130.959 MHz +  3.6 dB width 13 kHz 
+  visit  9616 NEW track   131.067 MHz +  3.5 dB width 16 kHz 
+  visit  9616 NEW track   131.085 MHz +  3.2 dB width 9 kHz 
+  visit  9616 NEW track   131.105 MHz +  3.1 dB width 10 kHz 
+  visit  9616 NEW track   131.198 MHz +  3.6 dB width 28 kHz 
+  visit  9616 NEW track   131.215 MHz +  3.8 dB width 85 kHz wide
+  visit  9616 NEW track   131.319 MHz +  4.0 dB width 247 kHz wide
+  visit  9616 NEW track   131.574 MHz +  3.8 dB width 21 kHz 
+  visit  9616 NEW track   131.608 MHz +  4.0 dB width 61 kHz wide
+  visit  9616 NEW track   131.986 MHz +  4.1 dB width 381 kHz wide
+  visit  9616 NEW track   132.058 MHz +  3.8 dB width 50 kHz wide
+  visit  9617 NEW track   119.791 MHz +  5.3 dB width 1791 kHz wide
+  visit  9618 NEW track   134.069 MHz +  4.6 dB width 1791 kHz wide
+  visit  9619 NEW track   118.321 MHz +  6.3 dB width 1791 kHz wide
+  visit  9620 NEW track   136.993 MHz +  6.0 dB width 1396 kHz wide
+  visit  9621 NEW track   125.165 MHz +  3.0 dB width 1 kHz narrow
+  visit  9621 NEW track   125.909 MHz + 41.4 dB width 12 kHz 
+  visit  9622 NEW track   135.674 MHz +  5.5 dB width 1791 kHz wide
+  visit  9624 NEW track   130.815 MHz +  3.6 dB width 26 kHz 
+  visit  9624 NEW track   130.948 MHz +  3.7 dB width 145 kHz wide
+  visit  9624 NEW track   131.073 MHz +  3.7 dB width 52 kHz wide
+  visit  9625 NEW track   129.258 MHz +  3.0 dB width 1 kHz narrow
+  visit  9625 NEW track   129.763 MHz +  3.0 dB width 2 kHz narrow
+  visit  9625 NEW track   129.996 MHz +  3.0 dB width 1 kHz narrow
+  visit  9625 NEW track   130.070 MHz +  3.4 dB width 9 kHz 
+  visit  9625 NEW track   130.118 MHz +  3.0 dB width 1 kHz narrow
+  visit  9625 NEW track   130.129 MHz +  3.1 dB width 3 kHz 
+  visit  9625 NEW track   130.142 MHz +  3.1 dB width 9 kHz 
+  visit  9625 NEW track   130.159 MHz +  3.1 dB width 8 kHz 
+  visit  9625 NEW track   130.287 MHz +  3.1 dB width 4 kHz 
+  visit  9625 NEW track   130.311 MHz +  3.2 dB width 9 kHz 
+  visit  9625 NEW track   130.353 MHz +  3.2 dB width 6 kHz 
+  visit  9625 NEW track   130.441 MHz +  3.2 dB width 9 kHz 
+  visit  9625 NEW track   130.465 MHz +  3.1 dB width 6 kHz 
+  visit  9625 NEW track   130.474 MHz +  3.0 dB width 6 kHz 
+  visit  9625 NEW track   130.507 MHz +  3.2 dB width 8 kHz 
+  visit  9625 NEW track   130.575 MHz +  3.3 dB width 13 kHz 
+  visit  9625 NEW track   130.608 MHz +  3.0 dB width 1 kHz narrow
+  visit  9625 NEW track   130.625 MHz +  3.0 dB width 1 kHz narrow
+  visit  9625 NEW track   130.637 MHz +  3.3 dB width 17 kHz 
+  visit  9625 NEW track   130.669 MHz +  3.1 dB width 8 kHz 
+  visit  9625 NEW track   130.690 MHz +  3.0 dB width 1 kHz narrow
+  visit  9625 NEW track   130.696 MHz +  3.0 dB width 1 kHz narrow
+  visit  9625 NEW track   130.703 MHz +  3.1 dB width 2 kHz narrow
+  visit  9625 NEW track   130.731 MHz +  3.2 dB width 9 kHz 
+  visit  9625 NEW track   130.765 MHz +  3.3 dB width 23 kHz 
+  visit  9625 NEW track   130.829 MHz +  3.6 dB width 39 kHz wide
+  visit  9625 NEW track   130.897 MHz +  3.4 dB width 45 kHz wide
+  visit  9626 NEW track   121.454 MHz +  3.9 dB width 410 kHz wide
+  visit  9626 NEW track   121.650 MHz +  3.6 dB width 87 kHz wide
+  visit  9626 NEW track   121.840 MHz +  3.7 dB width 58 kHz wide
+  visit  9626 NEW track   121.870 MHz +  3.5 dB width 36 kHz wide
+  visit  9626 NEW track   121.901 MHz +  3.0 dB width 6 kHz 
+  visit  9626 NEW track   121.919 MHz +  3.9 dB width 33 kHz wide
+  visit  9626 NEW track   121.988 MHz +  3.7 dB width 77 kHz wide
+  visit  9626 NEW track   122.131 MHz +  3.7 dB width 53 kHz wide
+  visit  9626 NEW track   122.188 MHz +  3.6 dB width 16 kHz 
+  visit  9626 NEW track   122.218 MHz +  3.1 dB width 8 kHz 
+  visit  9626 NEW track   122.265 MHz +  3.4 dB width 55 kHz wide
+  visit  9626 NEW track   122.337 MHz +  3.4 dB width 13 kHz 
+  visit  9626 NEW track   122.429 MHz +  3.1 dB width 16 kHz 
+  visit  9626 NEW track   122.557 MHz +  3.2 dB width 4 kHz 
+  visit  9626 NEW track   122.584 MHz +  3.1 dB width 3 kHz 
+  visit  9626 NEW track   122.601 MHz +  3.1 dB width 4 kHz 
+  visit  9626 NEW track   122.620 MHz +  3.2 dB width 9 kHz 
+  visit  9626 NEW track   122.661 MHz +  3.0 dB width 1 kHz narrow
+  visit  9626 NEW track   122.728 MHz +  3.4 dB width 11 kHz 
+  visit  9626 NEW track   122.785 MHz +  3.0 dB width 1 kHz narrow
+  visit  9626 NEW track   122.802 MHz +  3.0 dB width 3 kHz 
+  visit  9626 NEW track   122.941 MHz +  3.2 dB width 4 kHz 
+  visit  9627 NEW track   119.770 MHz +  5.3 dB width 1791 kHz wide
+  visit  9629 NEW track   118.298 MHz +  6.1 dB width 1791 kHz wide
+  visit  9630 NEW track   136.783 MHz +  5.9 dB width 1396 kHz wide
+  visit  9631 NEW track   135.697 MHz +  5.5 dB width 1791 kHz wide
+  visit  9633 NEW track   130.975 MHz +  3.2 dB width 12 kHz 
+  visit  9633 NEW track   130.992 MHz +  3.3 dB width 22 kHz 
+  visit  9633 NEW track   131.477 MHz +  3.9 dB width 380 kHz wide
+  visit  9633 NEW track   132.310 MHz +  4.6 dB width 850 kHz wide
+  visit  9633 NEW track   132.500 MHz +  4.5 dB width 237 kHz wide
+  visit  9634 NEW track   133.340 MHz +  4.8 dB width 1791 kHz wide
+  visit  9635 NEW track   122.818 MHz +  3.2 dB width 14 kHz 
+  visit  9635 NEW track   122.836 MHz +  3.0 dB width 2 kHz narrow
+  visit  9635 NEW track   122.849 MHz +  3.1 dB width 3 kHz 
+  visit  9635 NEW track   122.960 MHz +  3.1 dB width 4 kHz 
+  visit  9635 NEW track   122.987 MHz +  3.2 dB width 15 kHz 
+  visit  9635 NEW track   123.008 MHz +  3.2 dB width 5 kHz 
+  visit  9635 NEW track   123.046 MHz +  3.1 dB width 8 kHz 
+  visit  9635 NEW track   123.068 MHz +  3.2 dB width 7 kHz 
+  visit  9635 NEW track   123.156 MHz +  3.0 dB width 6 kHz 
+  visit  9635 NEW track   123.180 MHz +  3.2 dB width 7 kHz 
+  visit  9635 NEW track   123.212 MHz +  3.1 dB width 8 kHz 
+  visit  9635 NEW track   123.256 MHz +  3.2 dB width 5 kHz 
+  visit  9635 NEW track   123.274 MHz +  3.0 dB width 6 kHz 
+  visit  9635 NEW track   123.293 MHz +  3.0 dB width 1 kHz narrow
+  visit  9635 NEW track   123.327 MHz +  3.0 dB width 1 kHz narrow
+  visit  9635 NEW track   123.456 MHz +  3.0 dB width 1 kHz narrow
+  visit  9635 NEW track   123.499 MHz +  3.1 dB width 3 kHz 
+  visit  9635 NEW track   123.530 MHz +  3.0 dB width 1 kHz narrow
+  visit  9635 NEW track   123.689 MHz +  3.1 dB width 3 kHz 
+  visit  9635 NEW track   123.878 MHz +  3.1 dB width 1 kHz narrow
+  visit  9635 NEW track   124.270 MHz +  3.1 dB width 2 kHz narrow
+  visit  9635 NEW track   124.296 MHz +  3.0 dB width 1 kHz narrow
+  visit  9635 NEW track   124.552 MHz +  3.0 dB width 4 kHz 
+  visit  9637 NEW track   127.279 MHz +  3.0 dB width 1 kHz narrow
+  visit  9637 NEW track   127.471 MHz +  3.1 dB width 7 kHz 
+  visit  9637 NEW track   127.592 MHz +  3.0 dB width 1 kHz narrow
+  visit  9638 NEW track   121.444 MHz +  4.3 dB width 901 kHz wide
+  visit  9638 NEW track   122.254 MHz +  3.8 dB width 42 kHz wide
+  visit  9638 NEW track   122.317 MHz +  3.6 dB width 64 kHz wide
+  visit  9638 NEW track   122.403 MHz +  3.6 dB width 28 kHz 
+  visit  9638 NEW track   122.449 MHz +  3.2 dB width 7 kHz 
+  visit  9638 NEW track   122.471 MHz +  3.2 dB width 19 kHz 
+  visit  9638 NEW track   122.741 MHz +  3.4 dB width 24 kHz 
+  visit  9638 NEW track   122.920 MHz +  3.4 dB width 21 kHz 
+  visit  9639 NEW track   120.036 MHz +  5.4 dB width 1791 kHz wide
+  visit  9640 NEW track   130.029 MHz +  3.0 dB width 1 kHz narrow
+  visit  9640 NEW track   130.208 MHz +  3.3 dB width 6 kHz 
+  visit  9640 NEW track   130.361 MHz +  3.0 dB width 1 kHz narrow
+  visit  9640 NEW track   130.449 MHz +  3.0 dB width 1 kHz narrow
+  visit  9640 NEW track   130.561 MHz +  3.1 dB width 2 kHz narrow
+  visit  9640 NEW track   130.589 MHz +  3.3 dB width 9 kHz 
+  visit  9640 NEW track   130.652 MHz +  3.0 dB width 1 kHz narrow
+  visit  9640 NEW track   130.737 MHz +  3.3 dB width 16 kHz 
+  visit  9640 NEW track   130.938 MHz +  3.4 dB width 22 kHz 
+  visit  9641 NEW track   118.749 MHz +  6.3 dB width 1791 kHz wide
+  visit  9642 NEW track   136.562 MHz +  6.0 dB width 1396 kHz wide
+  visit  9643 NEW track   135.779 MHz +  5.4 dB width 1791 kHz wide
+  visit  9644 NEW track   130.885 MHz +  3.6 dB width 43 kHz wide
+  visit  9644 NEW track   131.055 MHz +  3.7 dB width 111 kHz wide
+  visit  9644 NEW track   132.459 MHz +  4.5 dB width 238 kHz wide
+  visit  9646 NEW track   134.101 MHz +  4.5 dB width 1656 kHz wide
+  visit  9647 NEW track   121.416 MHz +  4.2 dB width 863 kHz wide
+  visit  9647 NEW track   122.075 MHz +  3.1 dB width 4 kHz 
+  visit  9647 NEW track   122.177 MHz +  3.6 dB width 77 kHz wide
+  visit  9647 NEW track   122.281 MHz +  3.6 dB width 56 kHz wide
+  visit  9647 NEW track   122.346 MHz +  3.4 dB width 51 kHz wide
+  visit  9647 NEW track   122.363 MHz +  3.0 dB width 3 kHz 
+  visit  9647 NEW track   122.488 MHz +  3.3 dB width 9 kHz 
+  visit  9647 NEW track   122.509 MHz +  3.3 dB width 10 kHz 
+  visit  9647 NEW track   122.528 MHz +  3.6 dB width 14 kHz 
+  visit  9647 NEW track   122.573 MHz +  3.2 dB width 12 kHz 
+  visit  9647 NEW track   122.608 MHz +  3.5 dB width 19 kHz 
+  visit  9647 NEW track   122.689 MHz +  3.5 dB width 12 kHz 
+  visit  9647 NEW track   122.704 MHz +  3.2 dB width 7 kHz 
+  visit  9647 NEW track   122.749 MHz +  3.1 dB width 2 kHz narrow
+  visit  9647 NEW track   122.876 MHz +  3.6 dB width 26 kHz 
+  visit  9648 NEW track   126.569 MHz +  3.1 dB width 1 kHz narrow
+  visit  9649 NEW track   121.308 MHz +  4.0 dB width 104 kHz wide
+  visit  9651 NEW track   136.656 MHz +  5.7 dB width 1396 kHz wide
+  visit  9652 NEW track   129.699 MHz +  3.3 dB width 8 kHz 
+  visit  9652 NEW track   130.014 MHz +  3.1 dB width 5 kHz 
+  visit  9653 NEW track   130.836 MHz +  3.0 dB width 1 kHz narrow
+  visit  9653 NEW track   130.920 MHz +  3.5 dB width 25 kHz 
+  visit  9653 NEW track   130.982 MHz +  3.5 dB width 11 kHz 
+  visit  9653 NEW track   130.999 MHz +  3.2 dB width 7 kHz 
+  visit  9653 NEW track   131.020 MHz +  3.2 dB width 14 kHz 
+  visit  9653 NEW track   131.080 MHz +  3.5 dB width 52 kHz wide
+  visit  9653 NEW track   131.121 MHz +  3.3 dB width 11 kHz 
+  visit  9653 NEW track   131.155 MHz +  3.6 dB width 28 kHz 
+  visit  9653 NEW track   131.176 MHz +  3.8 dB width 27 kHz 
+  visit  9653 NEW track   131.222 MHz +  3.6 dB width 29 kHz 
+  visit  9653 NEW track   131.241 MHz +  3.4 dB width 22 kHz 
+  visit  9653 NEW track   131.308 MHz +  3.8 dB width 60 kHz wide
+  visit  9653 NEW track   131.856 MHz +  4.1 dB width 674 kHz wide
+  visit  9653 NEW track   132.177 MHz +  4.2 dB width 336 kHz wide
+  visit  9653 NEW track   132.554 MHz +  4.3 dB width 237 kHz wide
+  visit  9654 NEW track   135.659 MHz +  5.1 dB width 1791 kHz wide
+  visit  9655 NEW track   125.899 MHz +  6.1 dB width 10 kHz 
+  visit  9656 NEW track   122.942 MHz +  3.0 dB width 1 kHz narrow
+  visit  9656 NEW track   122.989 MHz +  3.0 dB width 1 kHz narrow
+  visit  9656 NEW track   123.189 MHz +  3.0 dB width 1 kHz narrow
+  visit  9656 NEW track   123.415 MHz +  3.0 dB width 4 kHz 
+  visit  9657 NEW track   121.408 MHz +  3.9 dB width 237 kHz wide
+  visit  9657 NEW track   121.465 MHz +  3.7 dB width 150 kHz wide
+  visit  9657 NEW track   121.634 MHz +  3.8 dB width 93 kHz wide
+  visit  9657 NEW track   121.735 MHz +  3.2 dB width 9 kHz 
+  visit  9657 NEW track   121.755 MHz +  3.4 dB width 22 kHz 
+  visit  9657 NEW track   121.784 MHz +  3.5 dB width 11 kHz 
+  visit  9657 NEW track   121.817 MHz +  3.5 dB width 30 kHz 
+  visit  9657 NEW track   121.853 MHz +  3.5 dB width 61 kHz wide
+  visit  9657 NEW track   121.929 MHz +  3.6 dB width 28 kHz 
+  visit  9657 NEW track   121.952 MHz +  3.5 dB width 11 kHz 
+  visit  9657 NEW track   121.991 MHz +  3.5 dB width 77 kHz wide
+  visit  9657 NEW track   122.109 MHz +  3.3 dB width 17 kHz 
+  visit  9657 NEW track   122.136 MHz +  3.2 dB width 20 kHz 
+  visit  9657 NEW track   122.211 MHz +  3.5 dB width 13 kHz 
+  visit  9657 NEW track   122.299 MHz +  3.5 dB width 11 kHz 
+  visit  9657 NEW track   122.339 MHz +  3.1 dB width 5 kHz 
+  visit  9657 NEW track   122.374 MHz +  3.4 dB width 6 kHz 
+  visit  9657 NEW track   122.456 MHz +  3.1 dB width 8 kHz 
+  visit  9657 NEW track   122.556 MHz +  3.1 dB width 9 kHz 
+  visit  9657 NEW track   122.591 MHz +  3.2 dB width 6 kHz 
+  visit  9657 NEW track   122.616 MHz +  3.4 dB width 16 kHz 
+  visit  9658 NEW track   132.410 MHz +  3.9 dB width 38 kHz wide
+  visit  9658 NEW track   132.601 MHz +  4.3 dB width 187 kHz wide
+  visit  9658 NEW track   132.727 MHz +  4.0 dB width 119 kHz wide
+  visit  9658 NEW track   132.854 MHz +  4.3 dB width 125 kHz wide
+  visit  9658 NEW track   134.041 MHz +  4.9 dB width 1292 kHz wide
+  visit  9659 NEW track   119.845 MHz +  5.3 dB width 1791 kHz wide
+  visit  9660 NEW track   118.144 MHz +  6.2 dB width 1791 kHz wide
+  visit  9661 NEW track   126.289 MHz +  3.0 dB width 2 kHz narrow
+  visit  9661 NEW track   126.726 MHz +  3.0 dB width 1 kHz narrow
+  visit  9661 NEW track   127.031 MHz +  3.1 dB width 4 kHz 
+  visit  9661 NEW track   127.327 MHz +  3.0 dB width 2 kHz narrow
+  visit  9661 NEW track   127.402 MHz +  3.1 dB width 3 kHz 
+  visit  9661 NEW track   127.527 MHz +  3.2 dB width 9 kHz 
+  visit  9661 NEW track   127.610 MHz +  3.0 dB width 2 kHz narrow
+  visit  9661 NEW track   127.709 MHz +  3.1 dB width 2 kHz narrow
+  visit  9662 NEW track   136.578 MHz +  5.8 dB width 1396 kHz wide
+  visit  9663 NEW track   128.290 MHz +  3.0 dB width 1 kHz narrow
+  visit  9663 NEW track   128.356 MHz +  3.0 dB width 1 kHz narrow
+  visit  9663 NEW track   128.455 MHz +  3.0 dB width 1 kHz narrow
+  visit  9663 NEW track   128.487 MHz +  3.2 dB width 6 kHz 
+  visit  9663 NEW track   128.589 MHz +  3.2 dB width 5 kHz 
+  visit  9663 NEW track   128.851 MHz +  3.0 dB width 1 kHz narrow
+  visit  9663 NEW track   128.881 MHz +  3.0 dB width 2 kHz narrow
+  visit  9663 NEW track   129.078 MHz +  3.0 dB width 2 kHz narrow
+  visit  9663 NEW track   129.129 MHz +  3.1 dB width 5 kHz 
+  visit  9663 NEW track   129.199 MHz +  3.1 dB width 5 kHz 
+  visit  9663 NEW track   129.206 MHz +  3.1 dB width 1 kHz narrow
+  visit  9664 NEW track   131.996 MHz +  3.1 dB width 2 kHz narrow
+  visit  9664 NEW track   132.349 MHz + 41.8 dB width 27 kHz 
+  visit  9664 NEW track   132.444 MHz +  3.1 dB width 2 kHz narrow
+  visit  9664 NEW track   132.509 MHz +  3.3 dB width 7 kHz 
+  visit  9666 NEW track   135.462 MHz +  5.4 dB width 1791 kHz wide
+  visit  9667 NEW track   129.592 MHz +  3.2 dB width 8 kHz 
+  visit  9667 NEW track   129.712 MHz +  3.1 dB width 1 kHz narrow
+  visit  9667 NEW track   129.938 MHz +  3.2 dB width 6 kHz 
+  visit  9667 NEW track   129.971 MHz +  3.0 dB width 6 kHz 
+  visit  9667 NEW track   130.069 MHz +  3.2 dB width 6 kHz 
+  visit  9667 NEW track   130.096 MHz +  3.3 dB width 11 kHz 
+  visit  9667 NEW track   130.155 MHz +  3.1 dB width 3 kHz 
+  visit  9667 NEW track   130.194 MHz +  3.4 dB width 10 kHz 
+  visit  9667 NEW track   130.230 MHz +  3.1 dB width 6 kHz 
+  visit  9667 NEW track   130.290 MHz +  3.2 dB width 10 kHz 
+  visit  9667 NEW track   130.321 MHz +  3.1 dB width 11 kHz 
+  visit  9667 NEW track   130.390 MHz +  3.2 dB width 4 kHz 
+  visit  9667 NEW track   130.401 MHz +  3.2 dB width 5 kHz 
+  visit  9667 NEW track   130.422 MHz +  3.0 dB width 2 kHz narrow
+  visit  9667 NEW track   130.441 MHz +  3.2 dB width 9 kHz 
+  visit  9667 NEW track   130.520 MHz +  3.5 dB width 22 kHz 
+  visit  9667 NEW track   130.539 MHz +  3.1 dB width 10 kHz 
+  visit  9667 NEW track   130.576 MHz +  3.1 dB width 9 kHz 
+  visit  9667 NEW track   130.643 MHz +  3.4 dB width 21 kHz 
+  visit  9667 NEW track   130.674 MHz +  3.5 dB width 16 kHz 
+  visit  9667 NEW track   130.712 MHz +  3.6 dB width 22 kHz 
+  visit  9667 NEW track   130.809 MHz +  3.2 dB width 17 kHz 
+  visit  9667 NEW track   130.903 MHz +  3.6 dB width 23 kHz 
+  visit  9668 NEW track   121.354 MHz +  4.3 dB width 645 kHz wide
+  visit  9668 NEW track   122.222 MHz +  3.9 dB width 535 kHz wide
+  visit  9668 NEW track   122.423 MHz +  3.2 dB width 8 kHz 
+  visit  9668 NEW track   122.447 MHz +  3.6 dB width 47 kHz wide
+  visit  9668 NEW track   122.537 MHz +  3.5 dB width 54 kHz wide
+  visit  9668 NEW track   122.584 MHz +  3.2 dB width 8 kHz 
+  visit  9668 NEW track   122.634 MHz +  3.4 dB width 9 kHz 
+  visit  9668 NEW track   122.722 MHz +  3.6 dB width 21 kHz 
+  visit  9668 NEW track   122.765 MHz +  3.2 dB width 5 kHz 
+  visit  9668 NEW track   122.796 MHz +  3.5 dB width 14 kHz 
+  visit  9668 NEW track   122.893 MHz +  3.5 dB width 8 kHz 
+  visit  9669 NEW track   119.935 MHz +  5.3 dB width 1791 kHz wide
+  visit  9670 NEW track   118.012 MHz +  5.8 dB width 1791 kHz wide
+  visit  9671 NEW track   132.543 MHz +  4.4 dB width 178 kHz wide
+  visit  9671 NEW track   134.177 MHz +  5.1 dB width 1608 kHz wide
+  visit  9672 NEW track   136.961 MHz +  5.8 dB width 1396 kHz wide
+  visit  9674 NEW track   122.805 MHz +  3.3 dB width 3 kHz 
+  visit  9674 NEW track   122.915 MHz +  3.3 dB width 16 kHz 
+  visit  9674 NEW track   122.968 MHz +  3.1 dB width 5 kHz 
+  visit  9674 NEW track   123.013 MHz +  3.2 dB width 11 kHz 
+  visit  9674 NEW track   123.038 MHz +  3.1 dB width 9 kHz 
+  visit  9674 NEW track   123.056 MHz +  3.0 dB width 2 kHz narrow
+  visit  9674 NEW track   123.074 MHz +  3.1 dB width 6 kHz 
+  visit  9674 NEW track   123.105 MHz +  3.1 dB width 2 kHz narrow
+  visit  9674 NEW track   123.116 MHz +  3.1 dB width 6 kHz 
+  visit  9674 NEW track   123.135 MHz +  3.2 dB width 20 kHz 
+  visit  9674 NEW track   123.157 MHz +  3.0 dB width 3 kHz 
+  visit  9674 NEW track   123.199 MHz +  3.1 dB width 2 kHz narrow
+  visit  9674 NEW track   123.235 MHz +  3.2 dB width 15 kHz 
+  visit  9674 NEW track   123.287 MHz +  3.3 dB width 7 kHz 
+  visit  9674 NEW track   123.340 MHz +  3.3 dB width 10 kHz 
+  visit  9674 NEW track   123.381 MHz +  3.2 dB width 8 kHz 
+  visit  9674 NEW track   123.474 MHz +  3.1 dB width 9 kHz 
+  visit  9674 NEW track   123.496 MHz +  3.3 dB width 8 kHz 
+  visit  9674 NEW track   123.586 MHz +  3.0 dB width 1 kHz narrow
+  visit  9674 NEW track   123.619 MHz +  3.3 dB width 7 kHz 
+  visit  9674 NEW track   123.757 MHz +  3.1 dB width 1 kHz narrow
+  visit  9674 NEW track   123.889 MHz +  3.1 dB width 7 kHz 
+  visit  9674 NEW track   124.017 MHz +  3.1 dB width 8 kHz 
+  visit  9674 NEW track   124.049 MHz +  3.2 dB width 3 kHz 
+  visit  9674 NEW track   124.160 MHz +  3.1 dB width 4 kHz 
+  visit  9675 NEW track   125.777 MHz +  3.1 dB width 6 kHz 
+  visit  9676 NEW track   126.428 MHz +  3.0 dB width 2 kHz narrow
+  visit  9676 NEW track   126.453 MHz +  3.1 dB width 3 kHz 
+  visit  9676 NEW track   126.634 MHz +  3.2 dB width 7 kHz 
+  visit  9676 NEW track   126.677 MHz +  3.1 dB width 4 kHz 
+  visit  9676 NEW track   126.862 MHz +  3.1 dB width 11 kHz 
+  visit  9676 NEW track   126.928 MHz +  3.1 dB width 4 kHz 
+  visit  9676 NEW track   127.016 MHz +  3.0 dB width 1 kHz narrow
+  visit  9676 NEW track   127.079 MHz +  3.1 dB width 2 kHz narrow
+  visit  9676 NEW track   127.094 MHz +  3.0 dB width 3 kHz 
+  visit  9676 NEW track   127.211 MHz +  3.2 dB width 8 kHz 
+  visit  9676 NEW track   127.247 MHz +  3.3 dB width 6 kHz 
+  visit  9676 NEW track   127.289 MHz +  3.3 dB width 11 kHz 
+  visit  9676 NEW track   127.392 MHz +  3.0 dB width 1 kHz narrow
+  visit  9676 NEW track   127.408 MHz +  3.3 dB width 9 kHz 
+  visit  9676 NEW track   127.444 MHz +  3.0 dB width 1 kHz narrow
+  visit  9676 NEW track   127.455 MHz +  3.1 dB width 4 kHz 
+  visit  9676 NEW track   127.495 MHz +  3.0 dB width 1 kHz narrow
+  visit  9676 NEW track   127.530 MHz +  3.1 dB width 8 kHz 
+  visit  9676 NEW track   127.600 MHz +  3.1 dB width 3 kHz 
+  visit  9676 NEW track   127.645 MHz +  3.2 dB width 7 kHz 
+  visit  9676 NEW track   127.664 MHz +  3.2 dB width 13 kHz 
+  visit  9676 NEW track   127.693 MHz +  3.1 dB width 4 kHz 
+  visit  9676 NEW track   127.727 MHz +  3.2 dB width 3 kHz 
+  visit  9676 NEW track   127.758 MHz +  3.1 dB width 4 kHz 
+  visit  9677 NEW track   135.419 MHz +  5.2 dB width 1791 kHz wide
+  visit  9678 NEW track   121.453 MHz +  4.5 dB width 614 kHz wide
+  visit  9678 NEW track   121.833 MHz +  3.6 dB width 50 kHz wide
+  visit  9678 NEW track   121.969 MHz +  4.0 dB width 231 kHz wide
+  visit  9678 NEW track   122.129 MHz +  3.7 dB width 79 kHz wide
+  visit  9678 NEW track   122.312 MHz +  3.3 dB width 13 kHz 
+  visit  9678 NEW track   122.383 MHz +  3.5 dB width 18 kHz 
+  visit  9678 NEW track   122.665 MHz +  3.6 dB width 55 kHz wide
+  visit  9678 NEW track   122.884 MHz +  3.7 dB width 20 kHz 
+  visit  9678 NEW track   122.928 MHz +  3.1 dB width 2 kHz narrow
+  visit  9679 NEW track   129.276 MHz +  3.1 dB width 2 kHz narrow
+  visit  9679 NEW track   129.468 MHz +  3.0 dB width 1 kHz narrow
+  visit  9679 NEW track   129.637 MHz +  3.1 dB width 2 kHz narrow
+  visit  9679 NEW track   129.795 MHz +  3.1 dB width 2 kHz narrow
+  visit  9679 NEW track   129.847 MHz +  3.1 dB width 13 kHz 
+  visit  9679 NEW track   129.874 MHz +  3.1 dB width 1 kHz narrow
+  visit  9679 NEW track   129.886 MHz +  3.0 dB width 1 kHz narrow
+  visit  9679 NEW track   129.912 MHz +  3.2 dB width 7 kHz 
+  visit  9679 NEW track   129.999 MHz +  3.0 dB width 1 kHz narrow
+  visit  9679 NEW track   130.044 MHz +  3.1 dB width 4 kHz 
+  visit  9679 NEW track   130.104 MHz +  3.1 dB width 7 kHz 
+  visit  9679 NEW track   130.112 MHz +  3.1 dB width 3 kHz 
+  visit  9679 NEW track   130.128 MHz +  3.1 dB width 1 kHz narrow
+  visit  9679 NEW track   130.207 MHz +  3.1 dB width 2 kHz narrow
+  visit  9679 NEW track   130.268 MHz +  3.3 dB width 11 kHz 
+  visit  9679 NEW track   130.284 MHz +  3.4 dB width 17 kHz 
+  visit  9679 NEW track   130.333 MHz +  3.2 dB width 4 kHz 
+  visit  9679 NEW track   130.411 MHz +  3.0 dB width 1 kHz narrow
+  visit  9679 NEW track   130.491 MHz +  3.0 dB width 1 kHz narrow
+  visit  9679 NEW track   130.509 MHz +  3.5 dB width 21 kHz 
+  visit  9679 NEW track   130.570 MHz +  3.0 dB width 2 kHz narrow
+  visit  9679 NEW track   130.589 MHz +  3.4 dB width 14 kHz 
+  visit  9679 NEW track   130.602 MHz +  3.2 dB width 7 kHz 
+  visit  9679 NEW track   130.741 MHz +  3.4 dB width 9 kHz 
+  visit  9679 NEW track   130.911 MHz +  3.7 dB width 28 kHz 
+  visit  9679 NEW track   130.938 MHz +  3.4 dB width 16 kHz 
+  visit  9679 NEW track   130.970 MHz +  4.0 dB width 29 kHz 
+  visit  9680 NEW track   119.718 MHz +  5.3 dB width 1791 kHz wide
+  visit  9681 NEW track   118.663 MHz +  6.0 dB width 1791 kHz wide
+  visit  9682 NEW track   132.573 MHz +  3.1 dB width 2 kHz narrow
+  visit  9683 NEW track   136.647 MHz +  6.1 dB width 1396 kHz wide
+  visit  9684 NEW track   133.884 MHz +  5.0 dB width 1791 kHz wide
+  visit  9685 NEW track   124.924 MHz +  3.0 dB width 1 kHz narrow
+  visit  9686 NEW track   135.410 MHz +  5.3 dB width 1791 kHz wide
+t  1680 s | visits 9687 | mean visit 173 ms | tracks 1165 | detecting
+  visit  9687 NEW track   126.023 MHz +  3.1 dB width 2 kHz narrow
+  visit  9687 NEW track   126.097 MHz +  3.2 dB width 8 kHz 
+  visit  9687 NEW track   126.210 MHz +  3.0 dB width 4 kHz 
+  visit  9687 NEW track   126.224 MHz +  3.4 dB width 9 kHz 
+  visit  9687 NEW track   126.246 MHz +  3.1 dB width 6 kHz 
+  visit  9687 NEW track   126.315 MHz +  3.1 dB width 3 kHz 
+  visit  9687 NEW track   126.371 MHz +  3.0 dB width 1 kHz narrow
+  visit  9687 NEW track   126.382 MHz +  3.1 dB width 4 kHz 
+  visit  9687 NEW track   126.398 MHz +  3.1 dB width 5 kHz 
+  visit  9687 NEW track   126.411 MHz +  3.1 dB width 2 kHz narrow
+  visit  9687 NEW track   126.530 MHz +  3.1 dB width 5 kHz 
+  visit  9687 NEW track   126.544 MHz +  3.2 dB width 5 kHz 
+  visit  9687 NEW track   126.691 MHz +  3.3 dB width 4 kHz 
+  visit  9687 NEW track   126.743 MHz +  3.3 dB width 7 kHz 
+  visit  9687 NEW track   126.783 MHz +  3.2 dB width 4 kHz 
+  visit  9687 NEW track   126.819 MHz +  3.1 dB width 7 kHz 
+  visit  9687 NEW track   126.945 MHz +  3.1 dB width 4 kHz 
+  visit  9687 NEW track   126.955 MHz +  3.0 dB width 1 kHz narrow
+  visit  9687 NEW track   126.992 MHz +  3.0 dB width 2 kHz narrow
+  visit  9687 NEW track   127.009 MHz +  3.3 dB width 13 kHz 
+  visit  9687 NEW track   127.100 MHz +  3.4 dB width 8 kHz 
+  visit  9687 NEW track   127.128 MHz +  3.0 dB width 2 kHz narrow
+  visit  9687 NEW track   127.141 MHz +  3.2 dB width 10 kHz 
+  visit  9687 NEW track   127.166 MHz +  3.3 dB width 11 kHz 
+  visit  9687 NEW track   127.190 MHz +  3.1 dB width 5 kHz 
+  visit  9687 NEW track   127.272 MHz +  3.2 dB width 6 kHz 
+  visit  9687 NEW track   127.463 MHz +  3.4 dB width 16 kHz 
+  visit  9687 NEW track   127.590 MHz +  3.2 dB width 8 kHz 
+  visit  9687 NEW track   127.623 MHz +  3.0 dB width 1 kHz narrow
+  visit  9687 NEW track   127.652 MHz +  3.2 dB width 7 kHz 
+  visit  9687 NEW track   127.720 MHz +  3.2 dB width 9 kHz 
+  visit  9687 NEW track   127.750 MHz +  3.0 dB width 1 kHz narrow
+  visit  9687 NEW track   127.794 MHz +  3.1 dB width 3 kHz 
+  visit  9688 NEW track   121.446 MHz +  4.5 dB width 1531 kHz wide
+  visit  9688 NEW track   122.755 MHz +  3.9 dB width 31 kHz wide
+  visit  9688 NEW track   122.994 MHz +  3.6 dB width 64 kHz wide
+  visit  9689 NEW track   122.921 MHz +  3.7 dB width 223 kHz wide
+  visit  9689 NEW track   123.188 MHz +  3.7 dB width 202 kHz wide
+  visit  9689 NEW track   123.375 MHz +  3.6 dB width 67 kHz wide
+  visit  9689 NEW track   123.398 MHz +  3.3 dB width 6 kHz 
+  visit  9689 NEW track   123.601 MHz +  3.7 dB width 216 kHz wide
+  visit  9689 NEW track   123.657 MHz +  3.4 dB width 55 kHz wide
+  visit  9689 NEW track   123.700 MHz +  3.5 dB width 67 kHz wide
+  visit  9689 NEW track   123.770 MHz +  3.0 dB width 1 kHz narrow
+  visit  9689 NEW track   123.825 MHz +  3.6 dB width 60 kHz wide
+  visit  9689 NEW track   123.854 MHz +  3.1 dB width 17 kHz 
+  visit  9689 NEW track   123.910 MHz +  3.7 dB width 30 kHz 
+  visit  9689 NEW track   123.939 MHz +  3.5 dB width 15 kHz 
+  visit  9689 NEW track   123.978 MHz +  3.5 dB width 35 kHz wide
+  visit  9689 NEW track   124.003 MHz +  3.1 dB width 8 kHz 
+  visit  9689 NEW track   124.061 MHz +  3.2 dB width 29 kHz 
+  visit  9689 NEW track   124.111 MHz +  3.1 dB width 20 kHz 
+  visit  9689 NEW track   124.139 MHz +  3.2 dB width 17 kHz 
+  visit  9689 NEW track   124.172 MHz +  3.2 dB width 3 kHz 
+  visit  9689 NEW track   124.190 MHz +  3.4 dB width 21 kHz 
+  visit  9689 NEW track   124.219 MHz +  3.3 dB width 11 kHz 
+  visit  9689 NEW track   124.232 MHz +  3.1 dB width 2 kHz narrow
+  visit  9689 NEW track   124.246 MHz +  3.2 dB width 11 kHz 
+  visit  9689 NEW track   124.259 MHz +  3.1 dB width 14 kHz 
+  visit  9689 NEW track   124.299 MHz +  3.6 dB width 33 kHz wide
+  visit  9689 NEW track   124.328 MHz +  3.0 dB width 7 kHz 
+  visit  9689 NEW track   124.349 MHz +  3.4 dB width 13 kHz 
+  visit  9689 NEW track   124.393 MHz +  3.1 dB width 20 kHz 
+  visit  9689 NEW track   124.413 MHz +  3.3 dB width 20 kHz 
+  visit  9689 NEW track   124.454 MHz +  3.2 dB width 13 kHz 
+  visit  9689 NEW track   124.481 MHz +  3.2 dB width 9 kHz 
+  visit  9689 NEW track   124.494 MHz +  3.1 dB width 3 kHz 
+  visit  9689 NEW track   124.542 MHz +  3.5 dB width 32 kHz wide
+  visit  9689 NEW track   124.591 MHz +  3.3 dB width 20 kHz 
+  visit  9690 NEW track   127.707 MHz +  3.3 dB width 4 kHz 
+  visit  9690 NEW track   127.800 MHz +  3.2 dB width 5 kHz 
+  visit  9690 NEW track   127.823 MHz +  3.5 dB width 15 kHz 
+  visit  9690 NEW track   127.850 MHz +  3.2 dB width 8 kHz 
+  visit  9690 NEW track   127.868 MHz +  3.3 dB width 12 kHz 
+  visit  9690 NEW track   127.893 MHz +  3.1 dB width 7 kHz 
+  visit  9690 NEW track   127.912 MHz +  3.2 dB width 12 kHz 
+  visit  9690 NEW track   127.951 MHz +  3.3 dB width 13 kHz 
+  visit  9690 NEW track   127.982 MHz +  3.3 dB width 8 kHz 
+  visit  9690 NEW track   128.007 MHz +  3.2 dB width 13 kHz 
+  visit  9690 NEW track   128.041 MHz +  3.5 dB width 14 kHz 
+  visit  9690 NEW track   128.070 MHz +  3.0 dB width 1 kHz narrow
+  visit  9690 NEW track   128.084 MHz +  3.2 dB width 14 kHz 
+  visit  9690 NEW track   128.122 MHz +  3.3 dB width 10 kHz 
+  visit  9690 NEW track   128.166 MHz +  3.3 dB width 16 kHz 
+  visit  9690 NEW track   128.208 MHz +  3.4 dB width 22 kHz 
+  visit  9690 NEW track   128.244 MHz +  3.2 dB width 9 kHz 
+  visit  9690 NEW track   128.284 MHz +  3.4 dB width 22 kHz 
+  visit  9690 NEW track   128.327 MHz +  3.1 dB width 17 kHz 
+  visit  9690 NEW track   128.375 MHz +  3.2 dB width 7 kHz 
+  visit  9690 NEW track   128.404 MHz +  3.1 dB width 1 kHz narrow
+  visit  9690 NEW track   128.418 MHz +  3.3 dB width 8 kHz 
+  visit  9690 NEW track   128.463 MHz +  3.1 dB width 4 kHz 
+  visit  9690 NEW track   128.507 MHz +  3.3 dB width 13 kHz 
+  visit  9690 NEW track   128.531 MHz +  3.0 dB width 8 kHz 
+  visit  9690 NEW track   128.620 MHz +  3.4 dB width 24 kHz 
+  visit  9690 NEW track   128.657 MHz +  3.0 dB width 3 kHz 
+  visit  9690 NEW track   128.695 MHz +  3.2 dB width 7 kHz 
+  visit  9690 NEW track   128.715 MHz +  3.1 dB width 5 kHz 
+  visit  9690 NEW track   128.755 MHz +  3.1 dB width 9 kHz 
+  visit  9690 NEW track   128.818 MHz +  3.2 dB width 8 kHz 
+  visit  9690 NEW track   128.857 MHz +  3.1 dB width 8 kHz 
+  visit  9690 NEW track   128.911 MHz +  3.1 dB width 3 kHz 
+  visit  9690 NEW track   128.940 MHz +  3.1 dB width 6 kHz 
+  visit  9690 NEW track   128.954 MHz +  3.2 dB width 7 kHz 
+  visit  9690 NEW track   128.966 MHz +  3.2 dB width 7 kHz 
+  visit  9690 NEW track   128.985 MHz +  3.4 dB width 11 kHz 
+  visit  9690 NEW track   129.159 MHz +  3.2 dB width 6 kHz 
+  visit  9690 NEW track   129.191 MHz +  3.0 dB width 2 kHz narrow
+  visit  9690 NEW track   129.288 MHz +  3.2 dB width 7 kHz 
+  visit  9690 NEW track   129.319 MHz +  3.4 dB width 10 kHz 
+  visit  9691 NEW track   119.696 MHz +  5.3 dB width 1791 kHz wide
+  visit  9692 NEW track   131.546 MHz +  3.0 dB width 2 kHz narrow
+  visit  9692 NEW track   131.868 MHz +  3.0 dB width 1 kHz narrow
+  visit  9692 NEW track   132.254 MHz +  3.2 dB width 7 kHz 
+  visit  9692 NEW track   132.319 MHz +  3.2 dB width 7 kHz 
+  visit  9693 NEW track   129.335 MHz +  3.1 dB width 7 kHz 
+  visit  9693 NEW track   129.396 MHz +  3.3 dB width 9 kHz 
+  visit  9693 NEW track   129.571 MHz +  3.1 dB width 5 kHz 
+  visit  9693 NEW track   129.656 MHz +  3.4 dB width 12 kHz 
+  visit  9693 NEW track   129.698 MHz +  3.3 dB width 6 kHz 
+  visit  9693 NEW track   129.722 MHz +  3.1 dB width 2 kHz narrow
+  visit  9693 NEW track   129.747 MHz +  3.3 dB width 17 kHz 
+  visit  9693 NEW track   129.787 MHz +  3.1 dB width 2 kHz narrow
+  visit  9693 NEW track   129.817 MHz +  3.3 dB width 11 kHz 
+  visit  9693 NEW track   129.855 MHz +  3.0 dB width 1 kHz narrow
+  visit  9693 NEW track   129.978 MHz +  3.1 dB width 6 kHz 
+  visit  9693 NEW track   130.007 MHz +  3.1 dB width 7 kHz 
+  visit  9693 NEW track   130.076 MHz +  3.5 dB width 15 kHz 
+  visit  9693 NEW track   130.139 MHz +  3.3 dB width 14 kHz 
+  visit  9693 NEW track   130.315 MHz +  3.1 dB width 11 kHz 
+  visit  9693 NEW track   130.356 MHz +  3.6 dB width 13 kHz 
+  visit  9693 NEW track   130.467 MHz +  3.4 dB width 23 kHz 
+  visit  9693 NEW track   130.555 MHz +  3.3 dB width 11 kHz 
+  visit  9693 NEW track   130.841 MHz +  3.8 dB width 183 kHz wide
+  visit  9693 NEW track   130.951 MHz +  3.2 dB width 8 kHz 
+  visit  9694 NEW track   118.182 MHz +  5.9 dB width 1791 kHz wide
+  visit  9695 NEW track   136.452 MHz +  5.9 dB width 1396 kHz wide
+  visit  9696 NEW track   124.602 MHz +  3.0 dB width 1 kHz narrow
+  visit  9696 NEW track   124.668 MHz +  3.1 dB width 1 kHz narrow
+  visit  9696 NEW track   124.748 MHz +  3.1 dB width 2 kHz narrow
+  visit  9696 NEW track   125.071 MHz +  3.0 dB width 1 kHz narrow
+  visit  9696 NEW track   125.079 MHz +  3.1 dB width 2 kHz narrow
+  visit  9696 NEW track   125.810 MHz +  3.0 dB width 2 kHz narrow
+  visit  9697 NEW track   135.170 MHz +  5.7 dB width 1791 kHz wide
+  visit  9698 NEW track   134.075 MHz +  5.0 dB width 1791 kHz wide
+  visit  9699 NEW track   121.778 MHz +  4.5 dB width 1127 kHz wide
+  visit  9700 NEW track   126.296 MHz +  3.2 dB width 14 kHz 
+  visit  9700 NEW track   126.449 MHz +  3.2 dB width 7 kHz 
+  visit  9700 NEW track   126.655 MHz +  4.1 dB width 5 kHz 
+  visit  9700 NEW track   126.758 MHz +  3.1 dB width 9 kHz 
+  visit  9700 NEW track   126.770 MHz +  3.2 dB width 6 kHz 
+  visit  9700 NEW track   126.797 MHz +  3.0 dB width 1 kHz narrow
+  visit  9700 NEW track   126.847 MHz +  3.2 dB width 5 kHz 
+  visit  9700 NEW track   126.901 MHz +  3.0 dB width 1 kHz narrow
+  visit  9700 NEW track   126.962 MHz +  3.1 dB width 2 kHz narrow
+  visit  9700 NEW track   126.980 MHz +  3.3 dB width 10 kHz 
+  visit  9700 NEW track   127.057 MHz +  3.1 dB width 3 kHz 
+  visit  9700 NEW track   127.144 MHz +  3.0 dB width 1 kHz narrow
+  visit  9700 NEW track   127.174 MHz +  3.1 dB width 4 kHz 
+  visit  9700 NEW track   127.305 MHz +  3.3 dB width 7 kHz 
+  visit  9700 NEW track   127.434 MHz +  3.1 dB width 4 kHz 
+  visit  9700 NEW track   127.554 MHz +  3.2 dB width 9 kHz 
+  visit  9700 NEW track   127.634 MHz +  3.1 dB width 6 kHz 
+  visit  9700 NEW track   127.679 MHz +  3.0 dB width 1 kHz narrow
+  visit  9700 NEW track   127.738 MHz +  3.2 dB width 10 kHz 
+  visit  9702 NEW track   119.987 MHz +  5.7 dB width 1791 kHz wide
+  visit  9703 NEW track   122.851 MHz +  3.1 dB width 8 kHz 
+  visit  9703 NEW track   123.009 MHz +  3.3 dB width 15 kHz 
+  visit  9703 NEW track   123.053 MHz +  3.5 dB width 49 kHz wide
+  visit  9703 NEW track   123.099 MHz +  3.2 dB width 10 kHz 
+  visit  9703 NEW track   123.119 MHz +  3.3 dB width 12 kHz 
+  visit  9703 NEW track   123.144 MHz +  3.1 dB width 4 kHz 
+  visit  9703 NEW track   123.157 MHz +  3.1 dB width 1 kHz narrow
+  visit  9703 NEW track   123.178 MHz +  3.3 dB width 12 kHz 
+  visit  9703 NEW track   123.218 MHz +  3.2 dB width 5 kHz 
+  visit  9703 NEW track   123.240 MHz +  3.3 dB width 26 kHz 
+  visit  9703 NEW track   123.280 MHz +  3.1 dB width 8 kHz 
+  visit  9703 NEW track   123.313 MHz +  3.4 dB width 13 kHz 
+  visit  9703 NEW track   123.346 MHz +  3.3 dB width 14 kHz 
+  visit  9703 NEW track   123.411 MHz +  3.3 dB width 9 kHz 
+  visit  9703 NEW track   123.499 MHz +  3.3 dB width 41 kHz wide
+  visit  9703 NEW track   123.515 MHz +  3.0 dB width 1 kHz narrow
+  visit  9703 NEW track   123.541 MHz +  3.1 dB width 4 kHz 
+  visit  9703 NEW track   123.556 MHz +  3.2 dB width 6 kHz 
+  visit  9703 NEW track   123.580 MHz +  3.1 dB width 3 kHz 
+  visit  9703 NEW track   123.594 MHz +  3.2 dB width 4 kHz 
+  visit  9703 NEW track   123.639 MHz +  3.2 dB width 15 kHz 
+  visit  9703 NEW track   123.741 MHz +  3.0 dB width 4 kHz 
+  visit  9703 NEW track   123.759 MHz +  3.2 dB width 6 kHz 
+  visit  9703 NEW track   123.777 MHz +  3.2 dB width 19 kHz 
+  visit  9703 NEW track   123.953 MHz +  3.1 dB width 2 kHz narrow
+  visit  9703 NEW track   124.009 MHz +  3.1 dB width 5 kHz 
+  visit  9703 NEW track   124.080 MHz +  3.5 dB width 10 kHz 
+  visit  9703 NEW track   124.148 MHz +  3.1 dB width 3 kHz 
+  visit  9703 NEW track   124.207 MHz +  3.1 dB width 5 kHz 
+  visit  9703 NEW track   124.271 MHz +  3.0 dB width 1 kHz narrow
+  visit  9703 NEW track   124.310 MHz +  3.2 dB width 8 kHz 
+  visit  9703 NEW track   124.343 MHz +  3.0 dB width 2 kHz narrow
+  visit  9703 NEW track   124.438 MHz +  3.2 dB width 5 kHz 
+  visit  9703 NEW track   124.500 MHz +  3.0 dB width 2 kHz narrow
+  visit  9703 NEW track   124.560 MHz +  3.2 dB width 11 kHz 
+  visit  9704 NEW track   118.678 MHz +  5.9 dB width 1791 kHz wide
+  visit  9705 NEW track   130.118 MHz +  3.0 dB width 1 kHz narrow
+  visit  9705 NEW track   130.256 MHz +  3.0 dB width 2 kHz narrow
+  visit  9705 NEW track   130.595 MHz +  3.1 dB width 5 kHz 
+  visit  9705 NEW track   130.666 MHz +  3.1 dB width 4 kHz 
+  visit  9705 NEW track   130.889 MHz +  3.3 dB width 25 kHz 
+  visit  9705 NEW track   130.926 MHz +  3.2 dB width 8 kHz 
+  visit  9705 NEW track   130.959 MHz +  3.3 dB width 17 kHz 
+  visit  9705 NEW track   130.987 MHz +  3.1 dB width 7 kHz 
+  visit  9707 NEW track   136.820 MHz +  5.6 dB width 1396 kHz wide
+  visit  9708 NEW track   135.789 MHz +  5.1 dB width 1791 kHz wide
+  visit  9709 NEW track   121.287 MHz +  4.1 dB width 313 kHz wide
+  visit  9709 NEW track   121.531 MHz +  3.8 dB width 42 kHz wide
+  visit  9709 NEW track   121.633 MHz +  3.9 dB width 151 kHz wide
+  visit  9709 NEW track   121.737 MHz +  3.5 dB width 11 kHz 
+  visit  9709 NEW track   121.767 MHz +  4.0 dB width 88 kHz wide
+  visit  9709 NEW track   121.870 MHz +  3.6 dB width 75 kHz wide
+  visit  9709 NEW track   121.954 MHz +  3.8 dB width 78 kHz wide
+  visit  9709 NEW track   122.025 MHz +  3.6 dB width 49 kHz wide
+  visit  9709 NEW track   122.091 MHz +  3.5 dB width 25 kHz 
+  visit  9709 NEW track   122.121 MHz +  3.7 dB width 54 kHz wide
+  visit  9709 NEW track   122.174 MHz +  3.4 dB width 9 kHz 
+  visit  9709 NEW track   122.186 MHz +  3.3 dB width 40 kHz wide
+  visit  9709 NEW track   122.253 MHz +  3.4 dB width 14 kHz 
+  visit  9709 NEW track   122.280 MHz +  3.5 dB width 16 kHz 
+  visit  9709 NEW track   122.308 MHz +  3.6 dB width 48 kHz wide
+  visit  9709 NEW track   122.358 MHz +  3.4 dB width 26 kHz 
+  visit  9709 NEW track   122.403 MHz +  3.3 dB width 42 kHz wide
+  visit  9709 NEW track   122.465 MHz +  3.3 dB width 42 kHz wide
+  visit  9709 NEW track   122.529 MHz +  3.4 dB width 22 kHz 
+  visit  9709 NEW track   122.560 MHz +  3.3 dB width 27 kHz 
+  visit  9709 NEW track   122.595 MHz +  3.1 dB width 6 kHz 
+  visit  9709 NEW track   122.623 MHz +  3.2 dB width 6 kHz 
+  visit  9709 NEW track   122.636 MHz +  3.2 dB width 7 kHz 
+  visit  9709 NEW track   122.667 MHz +  3.2 dB width 11 kHz 
+  visit  9709 NEW track   122.707 MHz +  3.1 dB width 21 kHz 
+  visit  9709 NEW track   122.787 MHz +  3.1 dB width 12 kHz 
+  visit  9709 NEW track   122.876 MHz +  3.4 dB width 23 kHz 
+  visit  9710 NEW track   134.055 MHz +  4.8 dB width 1791 kHz wide
+  visit  9712 NEW track   126.510 MHz +  3.1 dB width 2 kHz narrow
+  visit  9712 NEW track   126.735 MHz +  3.0 dB width 1 kHz narrow
+  visit  9712 NEW track   126.855 MHz +  3.1 dB width 6 kHz 
+  visit  9712 NEW track   126.871 MHz +  3.1 dB width 4 kHz 
+  visit  9712 NEW track   127.453 MHz +  3.3 dB width 8 kHz 
+  visit  9712 NEW track   127.471 MHz +  3.2 dB width 5 kHz 
+  visit  9713 NEW track   119.828 MHz +  5.6 dB width 1791 kHz wide
+  visit  9714 NEW track   128.839 MHz +  3.0 dB width 2 kHz narrow
+  visit  9714 NEW track   129.007 MHz +  3.1 dB width 7 kHz 
+  visit  9714 NEW track   129.028 MHz +  3.1 dB width 1 kHz narrow
+  visit  9715 NEW track   118.374 MHz +  6.5 dB width 1791 kHz wide
+  visit  9717 NEW track   129.533 MHz +  3.0 dB width 1 kHz narrow
+  visit  9717 NEW track   130.454 MHz +  3.0 dB width 2 kHz narrow
+  visit  9717 NEW track   130.625 MHz +  3.0 dB width 2 kHz narrow
+  visit  9717 NEW track   130.747 MHz +  3.2 dB width 4 kHz 
+  visit  9717 NEW track   130.789 MHz +  3.2 dB width 9 kHz 
+  visit  9717 NEW track   130.816 MHz +  3.0 dB width 1 kHz narrow
+  visit  9717 NEW track   130.896 MHz +  3.1 dB width 3 kHz 
+  visit  9717 NEW track   130.910 MHz +  3.3 dB width 13 kHz 
+  visit  9717 NEW track   130.935 MHz +  3.1 dB width 2 kHz narrow
+  visit  9717 NEW track   130.966 MHz +  3.3 dB width 17 kHz 
+  visit  9718 NEW track   136.805 MHz +  6.0 dB width 1396 kHz wide
+  visit  9719 NEW track   122.865 MHz +  3.1 dB width 2 kHz narrow
+  visit  9719 NEW track   122.932 MHz +  3.2 dB width 3 kHz 
+  visit  9719 NEW track   122.967 MHz +  3.4 dB width 32 kHz wide
+  visit  9719 NEW track   123.016 MHz +  3.1 dB width 6 kHz 
+  visit  9719 NEW track   123.076 MHz +  3.1 dB width 12 kHz 
+  visit  9719 NEW track   123.151 MHz +  3.3 dB width 8 kHz 
+  visit  9719 NEW track   123.188 MHz +  3.2 dB width 12 kHz 
+  visit  9719 NEW track   123.270 MHz +  3.1 dB width 2 kHz narrow
+  visit  9719 NEW track   123.398 MHz +  3.3 dB width 16 kHz 
+  visit  9719 NEW track   123.447 MHz +  3.6 dB width 16 kHz 
+  visit  9719 NEW track   123.471 MHz +  3.1 dB width 7 kHz 
+  visit  9719 NEW track   123.723 MHz +  3.1 dB width 7 kHz 
+  visit  9719 NEW track   123.766 MHz +  3.2 dB width 3 kHz 
+  visit  9719 NEW track   123.883 MHz +  3.1 dB width 5 kHz 
+  visit  9719 NEW track   124.238 MHz +  3.1 dB width 7 kHz 
+  visit  9720 NEW track   135.584 MHz +  5.4 dB width 1791 kHz wide
+  visit  9721 NEW track   121.415 MHz +  4.2 dB width 732 kHz wide
+  visit  9721 NEW track   122.034 MHz +  3.8 dB width 165 kHz wide
+  visit  9721 NEW track   122.158 MHz +  3.6 dB width 34 kHz wide
+  visit  9721 NEW track   122.200 MHz +  3.3 dB width 19 kHz 
+  visit  9721 NEW track   122.453 MHz +  3.6 dB width 25 kHz 
+  visit  9721 NEW track   122.482 MHz +  3.4 dB width 12 kHz 
+  visit  9721 NEW track   122.511 MHz +  3.4 dB width 18 kHz 
+  visit  9721 NEW track   122.536 MHz +  3.5 dB width 18 kHz 
+  visit  9721 NEW track   122.617 MHz +  3.3 dB width 17 kHz 
+  visit  9721 NEW track   122.643 MHz +  3.4 dB width 12 kHz 
+  visit  9721 NEW track   122.657 MHz +  3.3 dB width 9 kHz 
+  visit  9721 NEW track   122.687 MHz +  3.3 dB width 26 kHz 
+  visit  9721 NEW track   122.744 MHz +  3.2 dB width 5 kHz 
+  visit  9721 NEW track   122.915 MHz +  3.0 dB width 1 kHz narrow
+  visit  9721 NEW track   122.938 MHz +  3.2 dB width 9 kHz 
+  visit  9721 NEW track   122.984 MHz +  3.4 dB width 8 kHz 
+  visit  9722 NEW track   133.927 MHz +  4.7 dB width 1791 kHz wide
+  visit  9724 NEW track   119.623 MHz +  5.5 dB width 1791 kHz wide
+  visit  9725 NEW track   126.421 MHz +  3.1 dB width 2 kHz narrow
+  visit  9725 NEW track   126.699 MHz +  3.2 dB width 5 kHz 
+  visit  9725 NEW track   127.092 MHz +  3.3 dB width 7 kHz 
+  visit  9725 NEW track   127.186 MHz +  3.0 dB width 1 kHz narrow
+  visit  9725 NEW track   127.526 MHz +  3.1 dB width 3 kHz 
+  visit  9726 NEW track   118.757 MHz +  6.5 dB width 1791 kHz wide
+  visit  9727 NEW track   124.750 MHz + 46.4 dB width 15 kHz 
+  visit  9729 NEW track   129.736 MHz +  3.0 dB width 6 kHz 
+  visit  9729 NEW track   129.771 MHz +  3.0 dB width 1 kHz narrow
+  visit  9729 NEW track   130.227 MHz +  3.2 dB width 9 kHz 
+  visit  9729 NEW track   130.298 MHz +  3.4 dB width 10 kHz 
+  visit  9729 NEW track   130.396 MHz +  3.3 dB width 13 kHz 
+  visit  9729 NEW track   130.420 MHz +  3.1 dB width 6 kHz 
+  visit  9729 NEW track   130.642 MHz +  3.4 dB width 26 kHz 
+  visit  9729 NEW track   130.692 MHz +  3.2 dB width 4 kHz 
+  visit  9729 NEW track   130.704 MHz +  3.3 dB width 12 kHz 
+  visit  9729 NEW track   130.741 MHz +  3.2 dB width 15 kHz 
+  visit  9729 NEW track   130.827 MHz +  3.3 dB width 18 kHz 
+  visit  9729 NEW track   130.843 MHz +  3.1 dB width 18 kHz 
+  visit  9729 NEW track   130.867 MHz +  3.0 dB width 2 kHz narrow
+  visit  9729 NEW track   130.883 MHz +  3.1 dB width 9 kHz 
+  visit  9730 NEW track   135.538 MHz +  5.1 dB width 1791 kHz wide
+  visit  9731 NEW track   122.505 MHz +  3.9 dB width 390 kHz wide
+  visit  9731 NEW track   122.797 MHz +  3.5 dB width 21 kHz 
+  visit  9732 NEW track   122.976 MHz +  3.6 dB width 56 kHz wide
+  visit  9732 NEW track   123.037 MHz +  3.7 dB width 22 kHz 
+  visit  9732 NEW track   123.069 MHz +  3.4 dB width 32 kHz wide
+  visit  9732 NEW track   123.114 MHz +  3.5 dB width 16 kHz 
+  visit  9732 NEW track   123.138 MHz +  3.3 dB width 12 kHz 
+  visit  9732 NEW track   123.170 MHz +  3.8 dB width 32 kHz wide
+  visit  9732 NEW track   123.203 MHz +  3.4 dB width 25 kHz 
+  visit  9732 NEW track   123.238 MHz +  3.3 dB width 18 kHz 
+  visit  9732 NEW track   123.297 MHz +  3.2 dB width 15 kHz 
+  visit  9732 NEW track   123.325 MHz +  3.2 dB width 28 kHz 
+  visit  9732 NEW track   123.365 MHz +  3.6 dB width 23 kHz 
+  visit  9732 NEW track   123.407 MHz +  3.5 dB width 21 kHz 
+  visit  9732 NEW track   123.434 MHz +  3.1 dB width 8 kHz 
+  visit  9732 NEW track   123.492 MHz +  3.5 dB width 14 kHz 
+  visit  9732 NEW track   123.525 MHz +  3.3 dB width 22 kHz 
+  visit  9732 NEW track   123.536 MHz +  3.0 dB width 1 kHz narrow
+  visit  9732 NEW track   123.552 MHz +  3.3 dB width 12 kHz 
+  visit  9732 NEW track   123.598 MHz +  3.4 dB width 21 kHz 
+  visit  9732 NEW track   123.621 MHz +  3.0 dB width 1 kHz narrow
+  visit  9732 NEW track   123.654 MHz +  3.6 dB width 14 kHz 
+  visit  9732 NEW track   123.689 MHz +  3.4 dB width 22 kHz 
+  visit  9732 NEW track   123.709 MHz +  3.1 dB width 16 kHz 
+  visit  9732 NEW track   123.743 MHz +  3.4 dB width 19 kHz 
+  visit  9732 NEW track   123.777 MHz +  3.3 dB width 15 kHz 
+  visit  9732 NEW track   123.808 MHz +  3.3 dB width 11 kHz 
+  visit  9732 NEW track   123.850 MHz +  3.5 dB width 37 kHz wide
+  visit  9732 NEW track   123.909 MHz +  3.3 dB width 22 kHz 
+  visit  9732 NEW track   123.947 MHz +  3.1 dB width 4 kHz 
+  visit  9732 NEW track   123.975 MHz +  3.1 dB width 6 kHz 
+  visit  9732 NEW track   124.010 MHz +  3.0 dB width 1 kHz narrow
+  visit  9732 NEW track   124.034 MHz +  3.1 dB width 1 kHz narrow
+  visit  9732 NEW track   124.048 MHz +  3.2 dB width 3 kHz 
+  visit  9732 NEW track   124.075 MHz +  3.3 dB width 10 kHz 
+  visit  9732 NEW track   124.088 MHz +  3.1 dB width 8 kHz 
+  visit  9732 NEW track   124.112 MHz +  3.1 dB width 4 kHz 
+  visit  9732 NEW track   124.130 MHz +  3.1 dB width 6 kHz 
+  visit  9732 NEW track   124.169 MHz +  3.1 dB width 6 kHz 
+  visit  9732 NEW track   124.207 MHz +  3.1 dB width 2 kHz narrow
+  visit  9732 NEW track   124.228 MHz +  3.1 dB width 8 kHz 
+  visit  9732 NEW track   124.248 MHz +  3.1 dB width 6 kHz 
+  visit  9732 NEW track   124.300 MHz +  3.1 dB width 4 kHz 
+  visit  9732 NEW track   124.409 MHz +  3.1 dB width 3 kHz 
+  visit  9732 NEW track   124.425 MHz +  3.5 dB width 10 kHz 
+  visit  9732 NEW track   124.465 MHz +  3.1 dB width 1 kHz narrow
+  visit  9732 NEW track   124.516 MHz +  3.3 dB width 10 kHz 
+  visit  9732 NEW track   124.555 MHz +  3.1 dB width 2 kHz narrow
+  visit  9732 NEW track   124.580 MHz +  3.1 dB width 2 kHz narrow
+  visit  9733 NEW track   133.787 MHz +  4.9 dB width 1791 kHz wide
+  visit  9734 NEW track   127.618 MHz +  3.0 dB width 3 kHz 
+  visit  9734 NEW track   127.817 MHz +  3.1 dB width 2 kHz narrow
+  visit  9734 NEW track   127.923 MHz +  3.0 dB width 1 kHz narrow
+  visit  9734 NEW track   127.946 MHz +  3.0 dB width 1 kHz narrow
+  visit  9734 NEW track   127.962 MHz +  3.1 dB width 3 kHz 
+  visit  9734 NEW track   127.980 MHz +  3.0 dB width 1 kHz narrow
+  visit  9734 NEW track   128.046 MHz +  3.2 dB width 3 kHz 
+  visit  9734 NEW track   128.370 MHz +  3.1 dB width 4 kHz 
+  visit  9734 NEW track   128.553 MHz +  3.2 dB width 3 kHz 
+  visit  9734 NEW track   128.624 MHz +  3.0 dB width 1 kHz narrow
+  visit  9734 NEW track   128.730 MHz +  3.0 dB width 4 kHz 
+  visit  9734 NEW track   128.752 MHz +  3.0 dB width 1 kHz narrow
+  visit  9734 NEW track   128.785 MHz +  3.1 dB width 5 kHz 
+  visit  9734 NEW track   128.946 MHz +  3.1 dB width 6 kHz 
+  visit  9734 NEW track   129.106 MHz +  3.1 dB width 4 kHz 
+  visit  9734 NEW track   129.163 MHz +  3.0 dB width 1 kHz narrow
+  visit  9734 NEW track   129.177 MHz +  3.3 dB width 7 kHz 
+  visit  9734 NEW track   129.237 MHz +  3.2 dB width 9 kHz 
+  visit  9734 NEW track   129.269 MHz +  3.0 dB width 1 kHz narrow
+  visit  9734 NEW track   129.296 MHz +  3.1 dB width 5 kHz 
+  visit  9737 NEW track   118.381 MHz +  5.9 dB width 1791 kHz wide
+  visit  9738 NEW track   126.099 MHz +  3.1 dB width 3 kHz 
+  visit  9738 NEW track   126.164 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   126.280 MHz +  3.1 dB width 2 kHz narrow
+  visit  9738 NEW track   126.315 MHz +  3.0 dB width 2 kHz narrow
+  visit  9738 NEW track   126.349 MHz +  3.0 dB width 6 kHz 
+  visit  9738 NEW track   126.355 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   126.592 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   126.636 MHz +  3.1 dB width 11 kHz 
+  visit  9738 NEW track   126.675 MHz +  3.1 dB width 2 kHz narrow
+  visit  9738 NEW track   126.803 MHz +  3.1 dB width 13 kHz 
+  visit  9738 NEW track   126.845 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   126.959 MHz +  3.3 dB width 8 kHz 
+  visit  9738 NEW track   127.041 MHz +  3.2 dB width 8 kHz 
+  visit  9738 NEW track   127.059 MHz +  3.2 dB width 6 kHz 
+  visit  9738 NEW track   127.144 MHz +  3.2 dB width 17 kHz 
+  visit  9738 NEW track   127.163 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   127.202 MHz +  3.2 dB width 7 kHz 
+  visit  9738 NEW track   127.242 MHz +  3.3 dB width 8 kHz 
+  visit  9738 NEW track   127.280 MHz +  3.2 dB width 8 kHz 
+  visit  9738 NEW track   127.362 MHz +  3.2 dB width 7 kHz 
+  visit  9738 NEW track   127.395 MHz +  3.1 dB width 2 kHz narrow
+  visit  9738 NEW track   127.414 MHz +  3.2 dB width 4 kHz 
+  visit  9738 NEW track   127.513 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   127.533 MHz +  3.2 dB width 1 kHz narrow
+  visit  9738 NEW track   127.585 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   127.649 MHz +  3.0 dB width 1 kHz narrow
+  visit  9738 NEW track   127.664 MHz +  3.1 dB width 7 kHz 
+  visit  9738 NEW track   127.680 MHz +  3.1 dB width 1 kHz narrow
+  visit  9739 NEW track   136.444 MHz +  5.6 dB width 1396 kHz wide
+  visit  9741 NEW track   135.705 MHz +  5.2 dB width 1791 kHz wide
+  visit  9742 NEW track   130.280 MHz +  3.1 dB width 4 kHz 
+  visit  9742 NEW track   130.405 MHz +  3.0 dB width 6 kHz 
+  visit  9742 NEW track   130.539 MHz +  3.2 dB width 6 kHz 
+  visit  9742 NEW track   130.821 MHz +  3.1 dB width 4 kHz 
+  visit  9742 NEW track   130.951 MHz +  3.3 dB width 18 kHz 
+  visit  9742 NEW track   130.989 MHz +  3.0 dB width 2 kHz narrow
+  visit  9743 NEW track   121.257 MHz +  4.1 dB width 477 kHz wide
+  visit  9743 NEW track   121.747 MHz +  3.9 dB width 249 kHz wide
+  visit  9743 NEW track   121.988 MHz +  3.7 dB width 108 kHz wide
+  visit  9743 NEW track   122.065 MHz +  3.6 dB width 15 kHz 
+  visit  9743 NEW track   122.087 MHz +  3.6 dB width 11 kHz 
+  visit  9743 NEW track   122.105 MHz +  3.1 dB width 8 kHz 
+  visit  9743 NEW track   122.124 MHz +  3.5 dB width 18 kHz 
+  visit  9743 NEW track   122.149 MHz +  3.6 dB width 38 kHz wide
+  visit  9743 NEW track   122.187 MHz +  3.3 dB width 9 kHz 
+  visit  9743 NEW track   122.213 MHz +  3.5 dB width 34 kHz wide
+  visit  9743 NEW track   122.303 MHz +  3.6 dB width 70 kHz wide
+  visit  9743 NEW track   122.335 MHz +  3.4 dB width 24 kHz 
+  visit  9743 NEW track   122.357 MHz +  3.2 dB width 9 kHz 
+  visit  9743 NEW track   122.401 MHz +  3.2 dB width 11 kHz 
+  visit  9743 NEW track   122.420 MHz +  3.1 dB width 1 kHz narrow
+  visit  9743 NEW track   122.474 MHz +  3.5 dB width 45 kHz wide
+  visit  9743 NEW track   122.530 MHz +  3.4 dB width 24 kHz 
+  visit  9743 NEW track   122.594 MHz +  3.0 dB width 2 kHz narrow
+  visit  9743 NEW track   122.606 MHz +  3.1 dB width 2 kHz narrow
+  visit  9743 NEW track   122.663 MHz +  3.2 dB width 4 kHz 
+  visit  9743 NEW track   122.732 MHz +  3.4 dB width 36 kHz wide
+  visit  9743 NEW track   122.790 MHz +  3.4 dB width 12 kHz 
+  visit  9743 NEW track   122.823 MHz +  3.3 dB width 10 kHz 
+  visit  9743 NEW track   122.847 MHz +  3.1 dB width 2 kHz narrow
+  visit  9744 NEW track   132.410 MHz +  4.3 dB width 170 kHz wide
+  visit  9744 NEW track   132.728 MHz +  4.6 dB width 377 kHz wide
+  visit  9744 NEW track   133.016 MHz +  4.2 dB width 56 kHz wide
+  visit  9744 NEW track   134.108 MHz +  4.7 dB width 1163 kHz wide
+  visit  9745 NEW track   122.805 MHz +  3.2 dB width 3 kHz 
+  visit  9745 NEW track   123.043 MHz +  3.5 dB width 83 kHz wide
+  visit  9745 NEW track   123.226 MHz +  3.1 dB width 3 kHz 
+  visit  9745 NEW track   123.255 MHz +  3.3 dB width 10 kHz 
+  visit  9745 NEW track   123.287 MHz +  3.2 dB width 9 kHz 
+  visit  9745 NEW track   123.305 MHz +  3.3 dB width 6 kHz 
+  visit  9745 NEW track   123.387 MHz +  3.1 dB width 11 kHz 
+  visit  9745 NEW track   123.460 MHz +  3.2 dB width 5 kHz 
+  visit  9745 NEW track   123.796 MHz +  3.1 dB width 4 kHz 
+  visit  9745 NEW track   124.066 MHz +  3.2 dB width 4 kHz 
+  visit  9745 NEW track   124.100 MHz +  3.1 dB width 3 kHz 
+  visit  9745 NEW track   124.292 MHz +  3.1 dB width 3 kHz 
+  visit  9745 NEW track   124.307 MHz +  3.0 dB width 1 kHz narrow
+  visit  9746 NEW track   119.790 MHz +  5.2 dB width 1791 kHz wide
+  visit  9747 NEW track   118.480 MHz +  6.0 dB width 1791 kHz wide
+  visit  9748 NEW track   126.024 MHz +  3.1 dB width 4 kHz 
+  visit  9748 NEW track   126.062 MHz +  3.1 dB width 6 kHz 
+  visit  9748 NEW track   126.139 MHz +  3.2 dB width 10 kHz 
+  visit  9748 NEW track   126.191 MHz +  3.1 dB width 14 kHz 
+  visit  9748 NEW track   126.218 MHz +  3.4 dB width 9 kHz 
+  visit  9748 NEW track   126.249 MHz +  3.0 dB width 4 kHz 
+  visit  9748 NEW track   126.291 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   126.305 MHz +  3.0 dB width 2 kHz narrow
+  visit  9748 NEW track   126.338 MHz +  3.1 dB width 1 kHz narrow
+  visit  9748 NEW track   126.389 MHz +  3.3 dB width 23 kHz 
+  visit  9748 NEW track   126.425 MHz +  3.3 dB width 9 kHz 
+  visit  9748 NEW track   126.472 MHz +  3.6 dB width 37 kHz wide
+  visit  9748 NEW track   126.489 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   126.496 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   126.532 MHz +  3.2 dB width 16 kHz 
+  visit  9748 NEW track   126.569 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   126.579 MHz +  3.1 dB width 8 kHz 
+  visit  9748 NEW track   126.608 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   126.664 MHz +  3.3 dB width 9 kHz 
+  visit  9748 NEW track   126.754 MHz +  3.2 dB width 8 kHz 
+  visit  9748 NEW track   126.793 MHz +  3.3 dB width 9 kHz 
+  visit  9748 NEW track   126.826 MHz +  3.1 dB width 5 kHz 
+  visit  9748 NEW track   126.902 MHz +  3.4 dB width 19 kHz 
+  visit  9748 NEW track   126.924 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   127.004 MHz +  3.5 dB width 16 kHz 
+  visit  9748 NEW track   127.027 MHz +  3.3 dB width 7 kHz 
+  visit  9748 NEW track   127.078 MHz +  3.1 dB width 2 kHz narrow
+  visit  9748 NEW track   127.120 MHz +  3.1 dB width 4 kHz 
+  visit  9748 NEW track   127.177 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   127.252 MHz +  3.1 dB width 9 kHz 
+  visit  9748 NEW track   127.274 MHz +  3.3 dB width 12 kHz 
+  visit  9748 NEW track   127.292 MHz +  3.1 dB width 1 kHz narrow
+  visit  9748 NEW track   127.431 MHz +  3.2 dB width 11 kHz 
+  visit  9748 NEW track   127.459 MHz +  3.3 dB width 8 kHz 
+  visit  9748 NEW track   127.552 MHz +  3.0 dB width 1 kHz narrow
+  visit  9748 NEW track   127.600 MHz +  3.1 dB width 2 kHz narrow
+  visit  9748 NEW track   127.725 MHz +  3.3 dB width 12 kHz 
+  visit  9748 NEW track   127.759 MHz +  3.1 dB width 4 kHz 
+  visit  9749 NEW track   136.969 MHz +  5.6 dB width 1396 kHz wide
+  visit  9752 NEW track   134.028 MHz +  3.9 dB width 37 kHz wide
+  visit  9752 NEW track   135.025 MHz +  5.0 dB width 1746 kHz wide
+  visit  9753 NEW track   127.826 MHz +  3.1 dB width 5 kHz 
+  visit  9753 NEW track   128.162 MHz +  3.1 dB width 5 kHz 
+  visit  9753 NEW track   128.328 MHz +  3.1 dB width 2 kHz narrow
+  visit  9753 NEW track   128.874 MHz +  3.0 dB width 1 kHz narrow
+  visit  9753 NEW track   129.020 MHz +  3.1 dB width 9 kHz 
+  visit  9753 NEW track   129.045 MHz +  3.0 dB width 1 kHz narrow
+  visit  9753 NEW track   129.354 MHz +  3.0 dB width 1 kHz narrow
+  visit  9754 NEW track   129.205 MHz +  3.0 dB width 1 kHz narrow
+  visit  9754 NEW track   129.725 MHz +  3.0 dB width 3 kHz 
+  visit  9754 NEW track   129.918 MHz +  3.0 dB width 1 kHz narrow
+  visit  9754 NEW track   130.037 MHz +  3.1 dB width 8 kHz 
+  visit  9754 NEW track   130.087 MHz +  3.0 dB width 3 kHz 
+  visit  9754 NEW track   130.169 MHz +  3.1 dB width 1 kHz narrow
+  visit  9754 NEW track   130.363 MHz +  3.0 dB width 1 kHz narrow
+  visit  9754 NEW track   130.444 MHz +  3.1 dB width 9 kHz 
+  visit  9754 NEW track   130.509 MHz +  3.1 dB width 8 kHz 
+  visit  9754 NEW track   130.564 MHz +  3.2 dB width 9 kHz 
+  visit  9754 NEW track   130.581 MHz +  3.0 dB width 2 kHz narrow
+  visit  9754 NEW track   130.661 MHz +  3.3 dB width 10 kHz 
+  visit  9754 NEW track   130.721 MHz +  3.1 dB width 5 kHz 
+  visit  9754 NEW track   130.758 MHz +  3.5 dB width 12 kHz 
+  visit  9754 NEW track   130.788 MHz +  3.2 dB width 7 kHz 
+  visit  9754 NEW track   130.854 MHz +  3.6 dB width 13 kHz 
+  visit  9755 NEW track   121.340 MHz +  4.9 dB width 1789 kHz wide
+  visit  9756 NEW track   133.826 MHz +  4.9 dB width 1791 kHz wide
+  visit  9757 NEW track   119.662 MHz +  6.3 dB width 1791 kHz wide
+  visit  9758 NEW track   118.522 MHz +  6.9 dB width 1791 kHz wide
+  visit  9759 NEW track   123.005 MHz +  4.6 dB width 1791 kHz wide
+  visit  9760 NEW track   136.718 MHz +  5.9 dB width 1396 kHz wide
+  visit  9761 NEW track   126.084 MHz +  3.8 dB width 53 kHz wide
+  visit  9761 NEW track   126.119 MHz +  3.5 dB width 42 kHz wide
+  visit  9761 NEW track   126.269 MHz +  3.8 dB width 148 kHz wide
+  visit  9761 NEW track   126.445 MHz +  3.9 dB width 30 kHz 
+  visit  9761 NEW track   126.483 MHz +  3.8 dB width 187 kHz wide
+  visit  9761 NEW track   126.931 MHz +  4.1 dB width 700 kHz wide
+  visit  9761 NEW track   127.569 MHz +  4.1 dB width 435 kHz wide
+  visit  9763 NEW track   135.324 MHz +  5.5 dB width 1791 kHz wide
+  visit  9765 NEW track   129.385 MHz +  4.0 dB width 203 kHz wide
+  visit  9765 NEW track   129.482 MHz +  3.9 dB width 80 kHz wide
+  visit  9765 NEW track   129.796 MHz +  4.0 dB width 307 kHz wide
+  visit  9765 NEW track   130.260 MHz +  4.0 dB width 579 kHz wide
+  visit  9766 NEW track   122.194 MHz +  4.8 dB width 1791 kHz wide
+  visit  9767 NEW track   133.770 MHz +  5.3 dB width 1791 kHz wide
+  visit  9768 NEW track   119.865 MHz +  5.2 dB width 1791 kHz wide
+  visit  9769 NEW track   118.210 MHz +  5.6 dB width 1791 kHz wide
+  visit  9770 NEW track   128.602 MHz +  4.2 dB width 1526 kHz wide
+  visit  9770 NEW track   129.262 MHz +  3.8 dB width 260 kHz wide
+  visit  9771 NEW track   136.814 MHz +  5.9 dB width 1396 kHz wide
+  visit  9773 NEW track   126.011 MHz +  3.5 dB width 14 kHz 
+  visit  9775 NEW track   135.486 MHz +  5.4 dB width 1791 kHz wide
+  visit  9776 NEW track   129.272 MHz +  3.9 dB width 102 kHz wide
+  visit  9776 NEW track   129.333 MHz +  3.9 dB width 48 kHz wide
+  visit  9776 NEW track   129.398 MHz +  4.0 dB width 319 kHz wide
+  visit  9776 NEW track   129.841 MHz +  4.1 dB width 565 kHz wide
+  visit  9777 NEW track   121.669 MHz +  4.6 dB width 1791 kHz wide
+  visit  9778 NEW track   133.653 MHz +  5.1 dB width 1791 kHz wide
+  visit  9779 NEW track   119.770 MHz +  5.3 dB width 1791 kHz wide
+  visit  9780 NEW track   118.360 MHz +  5.7 dB width 1791 kHz wide
+  visit  9782 NEW track   136.940 MHz +  5.7 dB width 1396 kHz wide
+  visit  9783 NEW track   126.464 MHz +  3.7 dB width 61 kHz wide
+  visit  9783 NEW track   126.568 MHz +  4.0 dB width 140 kHz wide
+  visit  9783 NEW track   127.704 MHz +  4.0 dB width 100 kHz wide
+  visit  9784 NEW track   123.173 MHz +  4.8 dB width 1791 kHz wide
+  visit  9786 NEW track   135.780 MHz +  5.1 dB width 1791 kHz wide
+  visit  9787 NEW track   127.644 MHz +  3.6 dB width 48 kHz wide
+  visit  9787 NEW track   127.693 MHz +  3.7 dB width 71 kHz wide
+  visit  9787 NEW track   127.863 MHz +  3.7 dB width 153 kHz wide
+  visit  9787 NEW track   127.927 MHz +  3.8 dB width 52 kHz wide
+  visit  9787 NEW track   128.097 MHz +  3.7 dB width 182 kHz wide
+  visit  9787 NEW track   128.176 MHz +  4.0 dB width 127 kHz wide
+  visit  9787 NEW track   128.342 MHz +  3.8 dB width 73 kHz wide
+  visit  9787 NEW track   128.555 MHz +  3.7 dB width 231 kHz wide
+  visit  9787 NEW track   128.721 MHz +  3.9 dB width 154 kHz wide
+  visit  9787 NEW track   128.807 MHz +  3.7 dB width 88 kHz wide
+  visit  9787 NEW track   128.903 MHz +  3.8 dB width 147 kHz wide
+  visit  9787 NEW track   129.048 MHz +  3.7 dB width 77 kHz wide
+  visit  9787 NEW track   129.115 MHz +  3.5 dB width 51 kHz wide
+  visit  9787 NEW track   129.223 MHz +  3.7 dB width 137 kHz wide
+  visit  9787 NEW track   129.325 MHz +  3.3 dB width 10 kHz 
+  visit  9787 NEW track   129.372 MHz +  3.6 dB width 55 kHz wide
+  visit  9788 NEW track   129.208 MHz +  3.5 dB width 9 kHz 
+  visit  9788 NEW track   129.238 MHz +  3.1 dB width 6 kHz 
+  visit  9788 NEW track   129.252 MHz +  3.2 dB width 12 kHz 
+  visit  9788 NEW track   129.300 MHz +  3.1 dB width 14 kHz 
+  visit  9788 NEW track   129.355 MHz +  3.2 dB width 9 kHz 
+  visit  9788 NEW track   129.392 MHz +  3.2 dB width 8 kHz 
+  visit  9788 NEW track   129.454 MHz +  3.4 dB width 24 kHz 
+  visit  9788 NEW track   129.521 MHz +  3.4 dB width 9 kHz 
+  visit  9788 NEW track   129.542 MHz +  3.1 dB width 10 kHz 
+  visit  9788 NEW track   129.553 MHz +  3.1 dB width 2 kHz narrow
+  visit  9788 NEW track   129.570 MHz +  3.0 dB width 1 kHz narrow
+  visit  9788 NEW track   129.581 MHz +  3.2 dB width 7 kHz 
+  visit  9788 NEW track   129.597 MHz +  3.1 dB width 5 kHz 
+  visit  9788 NEW track   129.612 MHz +  3.6 dB width 14 kHz 
+  visit  9788 NEW track   129.647 MHz +  3.3 dB width 19 kHz 
+  visit  9788 NEW track   129.710 MHz +  3.4 dB width 21 kHz 
+  visit  9788 NEW track   129.725 MHz +  3.0 dB width 1 kHz narrow
+  visit  9788 NEW track   129.732 MHz +  3.0 dB width 1 kHz narrow
+  visit  9788 NEW track   129.774 MHz +  3.6 dB width 39 kHz wide
+  visit  9788 NEW track   129.789 MHz +  3.1 dB width 4 kHz 
+  visit  9788 NEW track   129.802 MHz +  3.1 dB width 2 kHz narrow
+  visit  9788 NEW track   129.808 MHz +  3.0 dB width 1 kHz narrow
+  visit  9788 NEW track   129.958 MHz +  3.5 dB width 24 kHz 
+  visit  9788 NEW track   129.997 MHz +  3.4 dB width 14 kHz 
+  visit  9788 NEW track   130.015 MHz +  3.8 dB width 13 kHz 
+  visit  9788 NEW track   130.065 MHz +  3.5 dB width 45 kHz wide
+  visit  9788 NEW track   130.102 MHz +  3.3 dB width 30 kHz 
+  visit  9788 NEW track   130.130 MHz +  3.8 dB width 179 kHz wide
+  visit  9788 NEW track   130.317 MHz +  3.7 dB width 58 kHz wide
+  visit  9788 NEW track   130.961 MHz +  4.3 dB width 628 kHz wide
+  visit  9789 NEW track   121.565 MHz +  5.3 dB width 1791 kHz wide
+  visit  9790 NEW track   133.809 MHz +  4.9 dB width 1791 kHz wide
+  visit  9791 NEW track   119.786 MHz +  6.4 dB width 1791 kHz wide
+  visit  9792 NEW track   118.489 MHz +  7.3 dB width 1791 kHz wide
+  visit  9793 NEW track   136.986 MHz +  5.3 dB width 1396 kHz wide
+  visit  9794 NEW track   126.098 MHz +  3.0 dB width 3 kHz 
+  visit  9794 NEW track   126.220 MHz +  3.1 dB width 2 kHz narrow
+  visit  9794 NEW track   126.256 MHz +  3.1 dB width 9 kHz 
+  visit  9794 NEW track   126.273 MHz +  3.2 dB width 20 kHz 
+  visit  9794 NEW track   126.321 MHz +  3.1 dB width 4 kHz 
+  visit  9794 NEW track   126.405 MHz +  3.1 dB width 7 kHz 
+  visit  9794 NEW track   126.440 MHz +  3.1 dB width 7 kHz 
+  visit  9794 NEW track   126.479 MHz +  3.1 dB width 5 kHz 
+  visit  9794 NEW track   126.496 MHz +  3.2 dB width 8 kHz 
+  visit  9794 NEW track   126.514 MHz +  3.1 dB width 5 kHz 
+  visit  9794 NEW track   126.536 MHz +  3.0 dB width 3 kHz 
+  visit  9794 NEW track   126.556 MHz +  3.3 dB width 10 kHz 
+  visit  9794 NEW track   126.623 MHz +  3.1 dB width 2 kHz narrow
+  visit  9794 NEW track   126.630 MHz +  3.0 dB width 1 kHz narrow
+  visit  9794 NEW track   126.661 MHz +  3.1 dB width 2 kHz narrow
+  visit  9794 NEW track   126.668 MHz +  3.1 dB width 1 kHz narrow
+  visit  9794 NEW track   126.711 MHz +  3.3 dB width 5 kHz 
+  visit  9794 NEW track   126.741 MHz +  3.1 dB width 6 kHz 
+  visit  9794 NEW track   126.756 MHz +  3.1 dB width 3 kHz 
+  visit  9794 NEW track   126.796 MHz +  3.1 dB width 7 kHz 
+  visit  9794 NEW track   126.820 MHz +  3.2 dB width 9 kHz 
+  visit  9794 NEW track   126.889 MHz +  3.4 dB width 16 kHz 
+  visit  9794 NEW track   126.920 MHz +  3.3 dB width 8 kHz 
+  visit  9794 NEW track   126.961 MHz +  3.1 dB width 1 kHz narrow
+  visit  9794 NEW track   127.010 MHz +  3.1 dB width 11 kHz 
+  visit  9794 NEW track   127.034 MHz +  3.2 dB width 7 kHz 
+  visit  9794 NEW track   127.050 MHz +  3.2 dB width 13 kHz 
+  visit  9794 NEW track   127.068 MHz +  3.1 dB width 8 kHz 
+  visit  9794 NEW track   127.080 MHz +  3.2 dB width 9 kHz 
+  visit  9794 NEW track   127.101 MHz +  3.1 dB width 2 kHz narrow
+  visit  9794 NEW track   127.118 MHz +  3.2 dB width 13 kHz 
+  visit  9794 NEW track   127.141 MHz +  3.2 dB width 9 kHz 
+  visit  9794 NEW track   127.164 MHz +  3.1 dB width 8 kHz 
+  visit  9794 NEW track   127.184 MHz +  3.1 dB width 5 kHz 
+  visit  9794 NEW track   127.206 MHz +  3.0 dB width 1 kHz narrow
+  visit  9794 NEW track   127.246 MHz +  3.1 dB width 2 kHz narrow
+  visit  9794 NEW track   127.275 MHz +  3.0 dB width 1 kHz narrow
+  visit  9794 NEW track   127.328 MHz +  3.1 dB width 4 kHz 
+  visit  9794 NEW track   127.385 MHz +  3.1 dB width 8 kHz 
+  visit  9794 NEW track   127.408 MHz +  3.1 dB width 6 kHz 
+  visit  9794 NEW track   127.428 MHz +  3.2 dB width 10 kHz 
+  visit  9794 NEW track   127.447 MHz +  3.1 dB width 4 kHz 
+  visit  9794 NEW track   127.463 MHz +  3.2 dB width 10 kHz 
+  visit  9794 NEW track   127.518 MHz +  3.0 dB width 2 kHz narrow
+  visit  9794 NEW track   127.549 MHz +  3.1 dB width 6 kHz 
+  visit  9794 NEW track   127.569 MHz +  3.4 dB width 10 kHz 
+  visit  9794 NEW track   127.594 MHz +  3.1 dB width 2 kHz narrow
+  visit  9794 NEW track   127.620 MHz +  3.4 dB width 12 kHz 
+  visit  9794 NEW track   127.675 MHz +  3.1 dB width 2 kHz narrow
+  visit  9794 NEW track   127.710 MHz +  3.4 dB width 8 kHz 
+  visit  9795 NEW track   122.842 MHz +  4.1 dB width 287 kHz wide
+  visit  9795 NEW track   123.124 MHz +  4.0 dB width 221 kHz wide
+  visit  9795 NEW track   123.478 MHz +  3.7 dB width 517 kHz wide
+  visit  9795 NEW track   123.889 MHz +  3.5 dB width 69 kHz wide
+  visit  9795 NEW track   123.937 MHz +  3.4 dB width 42 kHz wide
+  visit  9795 NEW track   123.991 MHz +  3.0 dB width 2 kHz narrow
+  visit  9795 NEW track   124.003 MHz +  3.4 dB width 14 kHz 
+  visit  9795 NEW track   124.024 MHz +  3.0 dB width 1 kHz narrow
+  visit  9795 NEW track   124.039 MHz +  3.4 dB width 20 kHz 
+  visit  9795 NEW track   124.068 MHz +  3.6 dB width 32 kHz wide
+  visit  9795 NEW track   124.122 MHz +  3.1 dB width 5 kHz 
+  visit  9795 NEW track   124.131 MHz +  3.0 dB width 2 kHz narrow
+  visit  9795 NEW track   124.160 MHz +  3.4 dB width 15 kHz 
+  visit  9795 NEW track   124.197 MHz +  3.3 dB width 20 kHz 
+  visit  9795 NEW track   124.266 MHz +  3.4 dB width 24 kHz 
+  visit  9795 NEW track   124.288 MHz +  3.4 dB width 14 kHz 
+  visit  9795 NEW track   124.310 MHz +  3.1 dB width 4 kHz 
+  visit  9795 NEW track   124.343 MHz +  3.0 dB width 1 kHz narrow
+  visit  9795 NEW track   124.354 MHz +  3.1 dB width 5 kHz 
+  visit  9795 NEW track   124.372 MHz +  3.2 dB width 9 kHz 
+  visit  9795 NEW track   124.387 MHz +  3.4 dB width 13 kHz 
+  visit  9795 NEW track   124.419 MHz +  3.2 dB width 7 kHz 
+  visit  9795 NEW track   124.490 MHz +  3.1 dB width 3 kHz 
+  visit  9795 NEW track   124.506 MHz +  3.1 dB width 2 kHz narrow
+  visit  9795 NEW track   124.534 MHz +  3.1 dB width 3 kHz 
+  visit  9795 NEW track   124.550 MHz +  3.1 dB width 6 kHz 
+  visit  9795 NEW track   124.594 MHz +  3.1 dB width 3 kHz 
+  visit  9796 NEW track   135.169 MHz +  5.1 dB width 1791 kHz wide
+  visit  9798 NEW track   130.279 MHz +  3.2 dB width 3 kHz 
+  visit  9798 NEW track   130.508 MHz +  3.0 dB width 1 kHz narrow
+  visit  9798 NEW track   130.535 MHz +  3.0 dB width 1 kHz narrow
+  visit  9798 NEW track   130.760 MHz +  3.2 dB width 4 kHz 
+  visit  9798 NEW track   130.892 MHz +  3.3 dB width 8 kHz 
+  visit  9798 NEW track   130.986 MHz +  3.0 dB width 2 kHz narrow
+  visit  9799 NEW track   122.194 MHz +  4.6 dB width 1088 kHz wide
+  visit  9799 NEW track   122.629 MHz +  4.1 dB width 596 kHz wide
+  visit  9799 NEW track   122.908 MHz +  3.6 dB width 38 kHz wide
+  visit  9799 NEW track   122.951 MHz +  3.1 dB width 3 kHz 
+  visit  9799 NEW track   122.964 MHz +  3.5 dB width 22 kHz 
+  visit  9799 NEW track   122.995 MHz +  3.3 dB width 11 kHz 
+  visit  9801 NEW track   133.427 MHz +  4.6 dB width 1791 kHz wide
+  visit  9802 NEW track   119.723 MHz +  5.4 dB width 1791 kHz wide
+  visit  9803 NEW track   118.556 MHz +  6.1 dB width 1791 kHz wide
+  visit  9804 NEW track   127.754 MHz +  3.2 dB width 9 kHz 
+  visit  9804 NEW track   127.786 MHz +  3.1 dB width 8 kHz 
+  visit  9804 NEW track   127.893 MHz +  3.1 dB width 4 kHz 
+  visit  9804 NEW track   127.913 MHz +  3.0 dB width 1 kHz narrow
+  visit  9804 NEW track   127.965 MHz +  3.2 dB width 13 kHz 
+  visit  9804 NEW track   128.070 MHz +  3.0 dB width 2 kHz narrow
+  visit  9804 NEW track   128.207 MHz +  3.0 dB width 1 kHz narrow
+  visit  9804 NEW track   128.434 MHz +  3.1 dB width 2 kHz narrow
+  visit  9804 NEW track   128.626 MHz +  3.2 dB width 4 kHz 
+  visit  9804 NEW track   128.713 MHz +  3.0 dB width 1 kHz narrow
+  visit  9804 NEW track   129.023 MHz +  3.1 dB width 8 kHz 
+  visit  9806 NEW track   126.768 MHz +  3.1 dB width 4 kHz 
+  visit  9806 NEW track   126.978 MHz +  3.0 dB width 1 kHz narrow
+  visit  9806 NEW track   127.199 MHz +  3.0 dB width 1 kHz narrow
+  visit  9806 NEW track   127.650 MHz +  3.3 dB width 4 kHz 
+  visit  9808 NEW track   122.880 MHz +  3.2 dB width 21 kHz 
+  visit  9808 NEW track   122.930 MHz +  3.3 dB width 22 kHz 
+  visit  9808 NEW track   122.941 MHz +  3.0 dB width 1 kHz narrow
+  visit  9808 NEW track   122.971 MHz +  3.4 dB width 15 kHz 
+  visit  9808 NEW track   123.016 MHz +  3.3 dB width 20 kHz 
+  visit  9808 NEW track   123.043 MHz +  3.5 dB width 12 kHz 
+  visit  9808 NEW track   123.103 MHz +  3.5 dB width 19 kHz 
+  visit  9808 NEW track   123.180 MHz +  3.1 dB width 2 kHz narrow
+  visit  9808 NEW track   123.203 MHz +  3.1 dB width 3 kHz 
+  visit  9808 NEW track   123.233 MHz +  3.5 dB width 14 kHz 
+  visit  9808 NEW track   123.262 MHz +  3.0 dB width 1 kHz narrow
+  visit  9808 NEW track   123.287 MHz +  3.1 dB width 6 kHz 
+  visit  9808 NEW track   123.323 MHz +  3.3 dB width 6 kHz 
+  visit  9808 NEW track   123.371 MHz +  3.1 dB width 9 kHz 
+  visit  9808 NEW track   123.424 MHz +  3.1 dB width 2 kHz narrow
+  visit  9808 NEW track   123.441 MHz +  3.3 dB width 9 kHz 
+  visit  9808 NEW track   123.524 MHz +  3.0 dB width 1 kHz narrow
+  visit  9808 NEW track   123.805 MHz +  3.1 dB width 4 kHz 
+  visit  9808 NEW track   123.849 MHz +  3.3 dB width 8 kHz 
+  visit  9808 NEW track   123.928 MHz +  3.0 dB width 1 kHz narrow
+  visit  9808 NEW track   124.079 MHz +  3.0 dB width 1 kHz narrow
+  visit  9808 NEW track   124.225 MHz +  3.1 dB width 3 kHz 
+  visit  9808 NEW track   124.410 MHz +  3.0 dB width 1 kHz narrow
+  visit  9808 NEW track   124.543 MHz +  3.0 dB width 1 kHz narrow
+  visit  9809 NEW track   130.196 MHz +  3.0 dB width 5 kHz 
+  visit  9809 NEW track   130.390 MHz +  3.1 dB width 4 kHz 
+  visit  9809 NEW track   130.438 MHz +  3.1 dB width 3 kHz 
+  visit  9809 NEW track   130.500 MHz +  3.1 dB width 5 kHz 
+  visit  9809 NEW track   130.515 MHz +  3.1 dB width 1 kHz narrow
+  visit  9809 NEW track   130.548 MHz +  3.1 dB width 7 kHz 
+  visit  9809 NEW track   130.565 MHz +  3.2 dB width 6 kHz 
+  visit  9809 NEW track   130.587 MHz +  3.4 dB width 10 kHz 
+  visit  9809 NEW track   130.626 MHz +  3.1 dB width 1 kHz narrow
+  visit  9809 NEW track   130.634 MHz +  3.1 dB width 2 kHz narrow
+  visit  9809 NEW track   130.647 MHz +  3.1 dB width 2 kHz narrow
+  visit  9809 NEW track   130.669 MHz +  3.2 dB width 2 kHz narrow
+  visit  9809 NEW track   130.705 MHz +  3.4 dB width 20 kHz 
+  visit  9809 NEW track   130.736 MHz +  3.0 dB width 1 kHz narrow
+  visit  9809 NEW track   130.767 MHz +  3.1 dB width 11 kHz 
+  visit  9809 NEW track   130.793 MHz +  3.1 dB width 9 kHz 
+  visit  9809 NEW track   130.800 MHz +  3.1 dB width 6 kHz 
+  visit  9809 NEW track   130.861 MHz +  3.5 dB width 10 kHz 
+  visit  9809 NEW track   130.924 MHz +  3.3 dB width 20 kHz 
+  visit  9809 NEW track   130.939 MHz +  3.0 dB width 2 kHz narrow
+  visit  9810 NEW track   121.221 MHz +  4.2 dB width 788 kHz wide
+  visit  9810 NEW track   122.012 MHz +  3.6 dB width 81 kHz wide
+  visit  9810 NEW track   122.099 MHz +  3.4 dB width 21 kHz 
+  visit  9810 NEW track   122.141 MHz +  3.5 dB width 36 kHz wide
+  visit  9810 NEW track   122.166 MHz +  3.5 dB width 10 kHz 
+  visit  9810 NEW track   122.223 MHz +  3.5 dB width 60 kHz wide
+  visit  9810 NEW track   122.266 MHz +  3.7 dB width 27 kHz 
+  visit  9810 NEW track   122.292 MHz +  3.3 dB width 19 kHz 
+  visit  9810 NEW track   122.332 MHz +  3.5 dB width 74 kHz wide
+  visit  9810 NEW track   122.417 MHz +  3.3 dB width 28 kHz 
+  visit  9810 NEW track   122.432 MHz +  3.1 dB width 3 kHz 
+  visit  9810 NEW track   122.461 MHz +  3.4 dB width 14 kHz 
+  visit  9810 NEW track   122.512 MHz +  3.4 dB width 63 kHz wide
+  visit  9810 NEW track   122.602 MHz +  3.5 dB width 46 kHz wide
+  visit  9810 NEW track   122.646 MHz +  3.0 dB width 1 kHz narrow
+  visit  9810 NEW track   122.654 MHz +  3.1 dB width 3 kHz 
+  visit  9810 NEW track   122.665 MHz +  3.1 dB width 5 kHz 
+  visit  9810 NEW track   122.686 MHz +  3.2 dB width 16 kHz 
+  visit  9810 NEW track   122.698 MHz +  3.1 dB width 3 kHz 
+  visit  9810 NEW track   122.723 MHz +  3.0 dB width 1 kHz narrow
+  visit  9810 NEW track   122.734 MHz +  3.1 dB width 4 kHz 
+  visit  9810 NEW track   122.751 MHz +  3.3 dB width 12 kHz 
+  visit  9810 NEW track   122.768 MHz +  3.2 dB width 5 kHz 
+  visit  9810 NEW track   122.780 MHz +  3.2 dB width 1 kHz narrow
+  visit  9810 NEW track   122.809 MHz +  3.2 dB width 30 kHz 
+  visit  9810 NEW track   122.846 MHz +  3.0 dB width 1 kHz narrow
+  visit  9810 NEW track   122.866 MHz +  3.1 dB width 5 kHz 
+  visit  9812 NEW track   132.462 MHz +  4.4 dB width 229 kHz wide
+  visit  9812 NEW track   133.969 MHz +  4.7 dB width 1555 kHz wide
+  visit  9813 NEW track   119.685 MHz +  5.3 dB width 1791 kHz wide
+  visit  9814 NEW track   118.808 MHz +  6.2 dB width 1791 kHz wide
+  visit  9817 NEW track   134.288 MHz +  4.2 dB width 360 kHz wide
+  visit  9817 NEW track   135.661 MHz +  4.9 dB width 1426 kHz wide
+  visit  9819 NEW track   122.825 MHz +  3.3 dB width 8 kHz 
+  visit  9819 NEW track   122.853 MHz +  3.3 dB width 9 kHz 
+  visit  9819 NEW track   122.980 MHz +  3.3 dB width 26 kHz 
+  visit  9819 NEW track   123.092 MHz +  3.1 dB width 9 kHz 
+  visit  9819 NEW track   123.140 MHz +  3.3 dB width 10 kHz 
+  visit  9819 NEW track   123.173 MHz +  3.2 dB width 8 kHz 
+  visit  9819 NEW track   123.190 MHz +  3.1 dB width 2 kHz narrow
+  visit  9819 NEW track   123.218 MHz +  3.0 dB width 1 kHz narrow
+  visit  9819 NEW track   123.295 MHz +  3.2 dB width 9 kHz 
+  visit  9819 NEW track   123.361 MHz +  3.1 dB width 7 kHz 
+  visit  9819 NEW track   123.379 MHz +  3.1 dB width 9 kHz 
+  visit  9819 NEW track   123.431 MHz +  3.2 dB width 7 kHz 
+  visit  9819 NEW track   123.456 MHz +  3.2 dB width 6 kHz 
+  visit  9819 NEW track   123.464 MHz +  3.1 dB width 6 kHz 
+  visit  9819 NEW track   123.509 MHz +  3.3 dB width 29 kHz 
+  visit  9819 NEW track   123.530 MHz +  3.0 dB width 6 kHz 
+  visit  9819 NEW track   123.553 MHz +  3.1 dB width 7 kHz 
+  visit  9819 NEW track   123.612 MHz +  3.3 dB width 5 kHz 
+  visit  9819 NEW track   123.647 MHz +  3.3 dB width 21 kHz 
+  visit  9819 NEW track   123.738 MHz +  3.0 dB width 2 kHz narrow
+  visit  9819 NEW track   123.780 MHz +  3.3 dB width 19 kHz 
+  visit  9819 NEW track   124.258 MHz +  3.1 dB width 2 kHz narrow
+  visit  9819 NEW track   124.362 MHz +  3.0 dB width 1 kHz narrow
+  visit  9820 NEW track   130.229 MHz +  3.0 dB width 2 kHz narrow
+  visit  9820 NEW track   130.488 MHz +  3.1 dB width 1 kHz narrow
+  visit  9820 NEW track   130.808 MHz +  3.1 dB width 5 kHz 
+  visit  9820 NEW track   130.969 MHz +  3.0 dB width 1 kHz narrow
+  visit  9820 NEW track   130.993 MHz +  3.1 dB width 3 kHz 
+  visit  9821 NEW track   121.289 MHz +  4.3 dB width 766 kHz wide
+  visit  9821 NEW track   122.050 MHz +  3.7 dB width 125 kHz wide
+  visit  9821 NEW track   122.130 MHz +  3.7 dB width 25 kHz 
+  visit  9821 NEW track   122.245 MHz +  3.6 dB width 117 kHz wide
+  visit  9821 NEW track   122.450 MHz +  3.3 dB width 35 kHz wide
+  visit  9821 NEW track   122.472 MHz +  3.0 dB width 2 kHz narrow
+  visit  9821 NEW track   122.488 MHz +  3.4 dB width 38 kHz wide
+  visit  9821 NEW track   122.568 MHz +  3.4 dB width 30 kHz 
+  visit  9821 NEW track   122.634 MHz +  3.2 dB width 7 kHz 
+  visit  9821 NEW track   122.761 MHz +  3.0 dB width 2 kHz narrow
+  visit  9821 NEW track   122.774 MHz +  3.4 dB width 38 kHz wide
+  visit  9821 NEW track   122.895 MHz +  3.2 dB width 4 kHz 
+  visit  9822 NEW track   132.355 MHz + 40.3 dB width 13 kHz 
+  visit  9823 NEW track   133.650 MHz +  5.2 dB width 1791 kHz wide
+  visit  9824 NEW track   119.664 MHz +  5.2 dB width 1791 kHz wide
+  visit  9825 NEW track   118.242 MHz +  6.2 dB width 1791 kHz wide
+  visit  9826 NEW track   136.735 MHz +  5.4 dB width 1396 kHz wide
+  visit  9828 NEW track   135.499 MHz +  4.9 dB width 1791 kHz wide
+  visit  9829 NEW track   126.650 MHz + 12.7 dB width 14 kHz 
+  visit  9830 NEW track   122.886 MHz +  3.4 dB width 24 kHz 
+  visit  9830 NEW track   122.911 MHz +  3.1 dB width 6 kHz 
+  visit  9830 NEW track   122.962 MHz +  3.1 dB width 8 kHz 
+  visit  9830 NEW track   123.067 MHz +  3.0 dB width 1 kHz narrow
+  visit  9830 NEW track   123.476 MHz +  3.1 dB width 11 kHz 
+  visit  9830 NEW track   123.503 MHz +  3.1 dB width 2 kHz narrow
+  visit  9830 NEW track   123.567 MHz +  3.2 dB width 9 kHz 
+  visit  9830 NEW track   123.670 MHz +  3.1 dB width 2 kHz narrow
+  visit  9830 NEW track   123.701 MHz +  3.0 dB width 1 kHz narrow
+  visit  9830 NEW track   123.858 MHz +  3.2 dB width 6 kHz 
+  visit  9831 NEW track   130.107 MHz +  3.0 dB width 5 kHz 
+  visit  9831 NEW track   130.331 MHz +  3.2 dB width 5 kHz 
+  visit  9831 NEW track   130.367 MHz +  3.4 dB width 6 kHz 
+  visit  9831 NEW track   130.597 MHz +  3.1 dB width 7 kHz 
+  visit  9831 NEW track   130.685 MHz +  3.0 dB width 4 kHz 
+  visit  9831 NEW track   130.716 MHz +  3.1 dB width 3 kHz 
+  visit  9831 NEW track   130.750 MHz +  3.6 dB width 16 kHz 
+  visit  9831 NEW track   130.842 MHz +  3.1 dB width 4 kHz 
+  visit  9831 NEW track   130.872 MHz +  3.4 dB width 10 kHz 
+  visit  9832 NEW track   121.892 MHz +  3.6 dB width 77 kHz wide
+  visit  9832 NEW track   121.928 MHz +  3.6 dB width 27 kHz 
+  visit  9832 NEW track   122.026 MHz +  3.3 dB width 9 kHz 
+  visit  9832 NEW track   122.088 MHz +  3.8 dB width 55 kHz wide
+  visit  9832 NEW track   122.156 MHz +  3.4 dB width 24 kHz 
+  visit  9832 NEW track   122.195 MHz +  3.3 dB width 9 kHz 
+  visit  9832 NEW track   122.214 MHz +  3.2 dB width 13 kHz 
+  visit  9832 NEW track   122.257 MHz +  3.5 dB width 27 kHz 
+  visit  9832 NEW track   122.325 MHz +  3.3 dB width 28 kHz 
+  visit  9832 NEW track   122.347 MHz +  3.5 dB width 20 kHz 
+  visit  9832 NEW track   122.382 MHz +  3.3 dB width 19 kHz 
+  visit  9832 NEW track   122.407 MHz +  3.2 dB width 8 kHz 
+  visit  9832 NEW track   122.552 MHz +  3.2 dB width 9 kHz 
+  visit  9832 NEW track   122.585 MHz +  3.1 dB width 2 kHz narrow
+  visit  9832 NEW track   122.680 MHz +  3.1 dB width 4 kHz 
+  visit  9832 NEW track   122.794 MHz +  3.1 dB width 4 kHz 
+  visit  9833 NEW track   128.479 MHz +  3.2 dB width 10 kHz 
+  visit  9834 NEW track   132.451 MHz +  4.1 dB width 86 kHz wide
+  visit  9834 NEW track   133.888 MHz +  4.6 dB width 1698 kHz wide
+  visit  9835 NEW track   119.794 MHz +  5.2 dB width 1791 kHz wide
+  visit  9836 NEW track   118.472 MHz +  5.9 dB width 1791 kHz wide
+  visit  9837 NEW track   136.861 MHz +  5.6 dB width 1396 kHz wide
+  visit  9840 NEW track   126.558 MHz +  3.2 dB width 3 kHz 
+  visit  9840 NEW track   127.027 MHz +  3.1 dB width 2 kHz narrow
+  visit  9840 NEW track   127.150 MHz +  3.1 dB width 5 kHz 
+  visit  9840 NEW track   127.222 MHz +  3.0 dB width 2 kHz narrow
+  visit  9840 NEW track   127.750 MHz +  3.1 dB width 3 kHz 
+  visit  9841 NEW track   122.932 MHz +  3.3 dB width 11 kHz 
+  visit  9841 NEW track   123.031 MHz +  3.0 dB width 5 kHz 
+  visit  9841 NEW track   123.037 MHz +  3.0 dB width 1 kHz narrow
+  visit  9841 NEW track   123.076 MHz +  3.2 dB width 8 kHz 
+  visit  9841 NEW track   123.103 MHz +  3.2 dB width 9 kHz 
+  visit  9841 NEW track   123.131 MHz +  3.1 dB width 18 kHz 
+  visit  9841 NEW track   123.182 MHz +  3.1 dB width 10 kHz 
+  visit  9841 NEW track   123.225 MHz +  3.0 dB width 1 kHz narrow
+  visit  9841 NEW track   123.252 MHz +  3.1 dB width 3 kHz 
+  visit  9841 NEW track   123.580 MHz +  3.2 dB width 7 kHz 
+  visit  9841 NEW track   123.710 MHz +  3.2 dB width 7 kHz 
+  visit  9841 NEW track   124.173 MHz +  3.1 dB width 3 kHz 
+  visit  9841 NEW track   124.266 MHz +  3.0 dB width 1 kHz narrow
+  visit  9842 NEW track   129.371 MHz +  3.1 dB width 2 kHz narrow
+  visit  9842 NEW track   130.114 MHz +  3.0 dB width 1 kHz narrow
+  visit  9842 NEW track   130.302 MHz +  3.1 dB width 4 kHz 
+  visit  9842 NEW track   130.378 MHz +  3.1 dB width 3 kHz 
+  visit  9842 NEW track   130.409 MHz +  3.1 dB width 3 kHz 
+  visit  9842 NEW track   130.443 MHz +  3.2 dB width 8 kHz 
+  visit  9842 NEW track   130.504 MHz +  3.1 dB width 3 kHz 
+  visit  9842 NEW track   130.559 MHz +  3.2 dB width 11 kHz 
+  visit  9842 NEW track   130.700 MHz +  3.5 dB width 9 kHz 
+  visit  9842 NEW track   130.823 MHz +  3.1 dB width 11 kHz 
+  visit  9843 NEW track   121.312 MHz +  3.9 dB width 214 kHz wide
+  visit  9843 NEW track   121.443 MHz +  4.1 dB width 88 kHz wide
+  visit  9843 NEW track   121.556 MHz +  3.7 dB width 54 kHz wide
+  visit  9843 NEW track   121.586 MHz +  3.4 dB width 26 kHz 
+  visit  9843 NEW track   121.622 MHz +  3.1 dB width 5 kHz 
+  visit  9843 NEW track   121.636 MHz +  3.9 dB width 79 kHz wide
+  visit  9843 NEW track   121.764 MHz +  3.4 dB width 39 kHz wide
+  visit  9843 NEW track   121.814 MHz +  3.6 dB width 75 kHz wide
+  visit  9843 NEW track   121.883 MHz +  3.6 dB width 18 kHz 
+  visit  9843 NEW track   121.921 MHz +  3.4 dB width 65 kHz wide
+  visit  9843 NEW track   121.989 MHz +  3.6 dB width 39 kHz wide
+  visit  9843 NEW track   122.020 MHz +  3.4 dB width 19 kHz 
+  visit  9843 NEW track   122.046 MHz +  3.2 dB width 5 kHz 
+  visit  9843 NEW track   122.070 MHz +  3.2 dB width 6 kHz 
+  visit  9843 NEW track   122.112 MHz +  3.4 dB width 12 kHz 
+  visit  9843 NEW track   122.149 MHz +  3.4 dB width 12 kHz 
+  visit  9843 NEW track   122.170 MHz +  3.2 dB width 4 kHz 
+  visit  9843 NEW track   122.207 MHz +  3.0 dB width 1 kHz narrow
+  visit  9843 NEW track   122.280 MHz +  3.2 dB width 7 kHz 
+  visit  9843 NEW track   122.312 MHz +  3.3 dB width 13 kHz 
+  visit  9843 NEW track   122.353 MHz +  3.5 dB width 30 kHz 
+  visit  9843 NEW track   122.440 MHz +  3.2 dB width 9 kHz 
+  visit  9843 NEW track   122.529 MHz +  3.0 dB width 2 kHz narrow
+  visit  9843 NEW track   122.541 MHz +  3.0 dB width 1 kHz narrow
+  visit  9843 NEW track   122.560 MHz +  3.2 dB width 4 kHz 
+  visit  9843 NEW track   122.611 MHz +  3.0 dB width 1 kHz narrow
+  visit  9843 NEW track   122.721 MHz +  3.2 dB width 10 kHz 
+  visit  9843 NEW track   122.752 MHz +  3.1 dB width 5 kHz 
+  visit  9843 NEW track   122.801 MHz +  3.1 dB width 2 kHz narrow
+  visit  9845 NEW track   132.422 MHz +  3.9 dB width 63 kHz wide
+  visit  9845 NEW track   132.482 MHz +  3.6 dB width 19 kHz 
+  visit  9845 NEW track   133.806 MHz +  4.5 dB width 1695 kHz wide
+  visit  9846 NEW track   119.918 MHz +  5.3 dB width 1791 kHz wide
+  visit  9847 NEW track   118.297 MHz +  6.2 dB width 1791 kHz wide
+  visit  9848 NEW track   127.805 MHz +  3.0 dB width 3 kHz 
+  visit  9848 NEW track   128.103 MHz +  3.1 dB width 5 kHz 
+  visit  9848 NEW track   128.418 MHz +  3.0 dB width 1 kHz narrow
+  visit  9848 NEW track   128.931 MHz +  3.0 dB width 1 kHz narrow
+  visit  9848 NEW track   129.025 MHz +  3.3 dB width 9 kHz 
+  visit  9848 NEW track   129.049 MHz +  3.1 dB width 1 kHz narrow
+  visit  9848 NEW track   129.230 MHz +  3.0 dB width 1 kHz narrow
+  visit  9851 NEW track   127.054 MHz +  3.0 dB width 1 kHz narrow
+  visit  9851 NEW track   127.344 MHz +  3.2 dB width 7 kHz 
+  visit  9851 NEW track   127.619 MHz +  3.1 dB width 1 kHz narrow
+  visit  9851 NEW track   127.768 MHz +  3.1 dB width 3 kHz 
+  visit  9852 NEW track   122.809 MHz +  3.0 dB width 1 kHz narrow
+  visit  9852 NEW track   122.850 MHz +  3.2 dB width 5 kHz 
+  visit  9852 NEW track   122.870 MHz +  3.4 dB width 28 kHz 
+  visit  9852 NEW track   123.117 MHz +  3.2 dB width 9 kHz 
+  visit  9852 NEW track   123.171 MHz +  3.0 dB width 1 kHz narrow
+  visit  9852 NEW track   123.239 MHz +  3.1 dB width 8 kHz 
+  visit  9852 NEW track   123.279 MHz +  3.0 dB width 1 kHz narrow
+  visit  9852 NEW track   123.489 MHz +  3.2 dB width 3 kHz 
+  visit  9852 NEW track   123.559 MHz +  3.1 dB width 1 kHz narrow
+  visit  9852 NEW track   123.605 MHz +  3.0 dB width 4 kHz 
+  visit  9852 NEW track   123.647 MHz +  3.1 dB width 2 kHz narrow
+  visit  9852 NEW track   123.843 MHz +  3.1 dB width 7 kHz 
+  visit  9852 NEW track   123.903 MHz +  3.0 dB width 1 kHz narrow
+  visit  9852 NEW track   123.970 MHz +  3.1 dB width 5 kHz 
+  visit  9852 NEW track   124.553 MHz +  3.0 dB width 1 kHz narrow
+  visit  9853 NEW track   129.833 MHz +  3.0 dB width 1 kHz narrow
+  visit  9853 NEW track   130.128 MHz +  3.1 dB width 3 kHz 
+  visit  9853 NEW track   130.163 MHz +  3.1 dB width 2 kHz narrow
+  visit  9853 NEW track   130.169 MHz +  3.0 dB width 1 kHz narrow
+  visit  9853 NEW track   130.190 MHz +  3.2 dB width 5 kHz 
+  visit  9853 NEW track   130.283 MHz +  3.2 dB width 5 kHz 
+  visit  9853 NEW track   130.349 MHz +  3.1 dB width 2 kHz narrow
+  visit  9853 NEW track   130.638 MHz +  3.1 dB width 7 kHz 
+  visit  9853 NEW track   130.771 MHz +  3.5 dB width 13 kHz 
+  visit  9853 NEW track   130.832 MHz +  3.2 dB width 8 kHz 
+  visit  9853 NEW track   130.853 MHz +  3.0 dB width 1 kHz narrow
+  visit  9853 NEW track   130.901 MHz +  3.3 dB width 10 kHz 
+  visit  9853 NEW track   130.924 MHz +  3.4 dB width 8 kHz 
+  visit  9853 NEW track   130.964 MHz +  3.4 dB width 12 kHz 
+  visit  9853 NEW track   130.986 MHz +  3.2 dB width 6 kHz 
+  visit  9854 NEW track   121.299 MHz +  3.9 dB width 129 kHz wide
+  visit  9854 NEW track   121.481 MHz +  3.7 dB width 276 kHz wide
+  visit  9854 NEW track   121.711 MHz +  3.7 dB width 68 kHz wide
+  visit  9854 NEW track   121.734 MHz +  3.1 dB width 6 kHz 
+  visit  9854 NEW track   121.784 MHz +  3.3 dB width 19 kHz 
+  visit  9854 NEW track   121.867 MHz +  3.4 dB width 34 kHz wide
+  visit  9854 NEW track   122.136 MHz +  3.3 dB width 18 kHz 
+  visit  9854 NEW track   122.247 MHz +  3.1 dB width 3 kHz 
+  visit  9854 NEW track   122.364 MHz +  3.0 dB width 1 kHz narrow
+  visit  9854 NEW track   122.376 MHz +  3.2 dB width 12 kHz 
+  visit  9854 NEW track   122.421 MHz +  3.1 dB width 4 kHz 
+  visit  9854 NEW track   122.431 MHz +  3.2 dB width 5 kHz 
+  visit  9854 NEW track   122.503 MHz +  3.2 dB width 12 kHz 
+  visit  9854 NEW track   122.686 MHz +  3.1 dB width 2 kHz narrow
+  visit  9854 NEW track   122.820 MHz +  3.4 dB width 10 kHz 
+  visit  9854 NEW track   122.949 MHz +  3.0 dB width 4 kHz 
+  visit  9855 NEW track   132.442 MHz +  3.1 dB width 5 kHz 
+  visit  9855 NEW track   132.468 MHz +  4.1 dB width 52 kHz wide
+  visit  9855 NEW track   132.527 MHz +  3.9 dB width 55 kHz wide
+  visit  9855 NEW track   132.595 MHz +  4.0 dB width 51 kHz wide
+  visit  9855 NEW track   132.655 MHz +  4.1 dB width 182 kHz wide
+  visit  9855 NEW track   132.851 MHz +  4.0 dB width 56 kHz wide
+  visit  9855 NEW track   133.070 MHz +  4.0 dB width 186 kHz wide
+  visit  9855 NEW track   133.877 MHz +  4.6 dB width 1099 kHz wide
+  visit  9856 NEW track   119.707 MHz +  5.0 dB width 1765 kHz wide
+  visit  9856 NEW track   121.386 MHz +  3.4 dB width 16 kHz 
+t  1710 s | visits 9859 | mean visit 173 ms | tracks 2191 | detecting
+  visit  9860 NEW track   127.656 MHz +  3.1 dB width 7 kHz 
+  visit  9860 NEW track   127.850 MHz +  3.1 dB width 1 kHz narrow
+  visit  9860 NEW track   127.863 MHz +  3.1 dB width 5 kHz 
+  visit  9860 NEW track   127.966 MHz +  3.0 dB width 1 kHz narrow
+  visit  9860 NEW track   128.184 MHz +  3.1 dB width 3 kHz 
+  visit  9860 NEW track   128.651 MHz +  3.0 dB width 1 kHz narrow
+  visit  9860 NEW track   129.295 MHz +  3.0 dB width 1 kHz narrow
+  visit  9863 NEW track   126.965 MHz +  3.1 dB width 3 kHz 
+  visit  9863 NEW track   127.470 MHz +  3.0 dB width 1 kHz narrow
+  visit  9863 NEW track   127.526 MHz +  3.1 dB width 3 kHz 
+  visit  9864 NEW track   122.890 MHz +  3.4 dB width 35 kHz wide
+  visit  9864 NEW track   123.000 MHz +  3.0 dB width 1 kHz narrow
+  visit  9864 NEW track   123.019 MHz +  3.3 dB width 8 kHz 
+  visit  9864 NEW track   123.093 MHz +  3.0 dB width 2 kHz narrow
+  visit  9864 NEW track   123.232 MHz +  3.0 dB width 3 kHz 
+  visit  9864 NEW track   123.542 MHz +  3.0 dB width 2 kHz narrow
+  visit  9864 NEW track   123.631 MHz +  3.0 dB width 1 kHz narrow
+  visit  9864 NEW track   124.257 MHz +  3.0 dB width 2 kHz narrow
+  visit  9865 NEW track   130.178 MHz +  3.1 dB width 1 kHz narrow
+  visit  9865 NEW track   130.661 MHz +  3.2 dB width 5 kHz 
+  visit  9865 NEW track   130.888 MHz +  3.2 dB width 11 kHz 
+  visit  9865 NEW track   130.954 MHz +  3.2 dB width 5 kHz 
+  visit  9866 NEW track   121.216 MHz +  3.8 dB width 20 kHz 
+  visit  9866 NEW track   121.371 MHz +  4.3 dB width 482 kHz wide
+  visit  9866 NEW track   121.848 MHz +  3.8 dB width 78 kHz wide
+  visit  9866 NEW track   122.454 MHz +  3.2 dB width 11 kHz 
+  visit  9866 NEW track   122.535 MHz +  3.0 dB width 1 kHz narrow
+  visit  9866 NEW track   122.548 MHz +  3.1 dB width 6 kHz 
+  visit  9866 NEW track   122.569 MHz +  3.2 dB width 7 kHz 
+  visit  9866 NEW track   122.630 MHz +  3.2 dB width 5 kHz 
+  visit  9866 NEW track   122.655 MHz +  3.1 dB width 9 kHz 
+  visit  9866 NEW track   122.767 MHz +  3.3 dB width 9 kHz 
+  visit  9866 NEW track   122.779 MHz +  3.1 dB width 2 kHz narrow
+  visit  9866 NEW track   122.959 MHz +  3.1 dB width 5 kHz 
+  visit  9867 NEW track   132.405 MHz +  3.2 dB width 4 kHz 
+  visit  9867 NEW track   132.494 MHz +  3.5 dB width 13 kHz 
+  visit  9867 NEW track   132.535 MHz +  3.7 dB width 47 kHz wide
+  visit  9867 NEW track   132.741 MHz +  3.8 dB width 49 kHz wide
+  visit  9867 NEW track   132.783 MHz +  3.8 dB width 48 kHz wide
+  visit  9867 NEW track   132.912 MHz +  3.8 dB width 48 kHz wide
+  visit  9867 NEW track   132.976 MHz +  3.7 dB width 29 kHz 
+  visit  9867 NEW track   133.041 MHz +  3.9 dB width 87 kHz wide
+  visit  9867 NEW track   133.105 MHz +  3.8 dB width 54 kHz wide
+  visit  9867 NEW track   133.168 MHz +  3.9 dB width 56 kHz wide
+  visit  9867 NEW track   133.232 MHz +  3.7 dB width 55 kHz wide
+  visit  9867 NEW track   133.297 MHz +  3.8 dB width 59 kHz wide
+  visit  9867 NEW track   133.364 MHz +  3.9 dB width 24 kHz 
+  visit  9867 NEW track   133.388 MHz +  4.0 dB width 24 kHz 
+  visit  9867 NEW track   133.420 MHz +  3.7 dB width 19 kHz 
+  visit  9867 NEW track   133.521 MHz +  4.3 dB width 95 kHz wide
+  visit  9867 NEW track   133.617 MHz +  4.1 dB width 157 kHz wide
+  visit  9867 NEW track   134.036 MHz +  4.4 dB width 496 kHz wide
+  visit  9872 NEW track   127.598 MHz +  3.1 dB width 2 kHz narrow
+  visit  9872 NEW track   127.795 MHz +  3.0 dB width 1 kHz narrow
+  visit  9873 NEW track   122.901 MHz +  3.1 dB width 8 kHz 
+  visit  9873 NEW track   123.045 MHz +  3.1 dB width 7 kHz 
+  visit  9873 NEW track   123.141 MHz +  3.5 dB width 8 kHz 
+  visit  9873 NEW track   123.264 MHz +  3.1 dB width 7 kHz 
+  visit  9873 NEW track   123.311 MHz +  3.1 dB width 2 kHz narrow
+  visit  9873 NEW track   123.341 MHz +  3.2 dB width 8 kHz 
+  visit  9873 NEW track   123.356 MHz +  3.0 dB width 1 kHz narrow
+  visit  9873 NEW track   123.394 MHz +  3.0 dB width 1 kHz narrow
+  visit  9873 NEW track   123.419 MHz +  3.1 dB width 5 kHz 
+  visit  9873 NEW track   123.433 MHz +  3.0 dB width 6 kHz 
+  visit  9873 NEW track   123.532 MHz +  3.3 dB width 6 kHz 
+  visit  9873 NEW track   123.553 MHz +  3.4 dB width 12 kHz 
+  visit  9873 NEW track   123.582 MHz +  3.0 dB width 3 kHz 
+  visit  9873 NEW track   123.672 MHz +  3.1 dB width 11 kHz 
+  visit  9873 NEW track   123.678 MHz +  3.0 dB width 1 kHz narrow
+  visit  9873 NEW track   123.768 MHz +  3.1 dB width 2 kHz narrow
+  visit  9873 NEW track   123.883 MHz +  3.2 dB width 3 kHz 
+  visit  9873 NEW track   124.354 MHz +  3.1 dB width 2 kHz narrow
+  visit  9873 NEW track   124.582 MHz +  3.0 dB width 2 kHz narrow
+  visit  9875 NEW track   130.706 MHz +  3.1 dB width 1 kHz narrow
+  visit  9875 NEW track   130.763 MHz +  3.0 dB width 1 kHz narrow
+  visit  9877 NEW track   132.567 MHz +  3.6 dB width 14 kHz 
+  visit  9877 NEW track   132.631 MHz +  3.5 dB width 16 kHz 
+  visit  9877 NEW track   132.691 MHz +  3.7 dB width 23 kHz 
+  visit  9877 NEW track   132.730 MHz +  4.1 dB width 112 kHz wide
+  visit  9877 NEW track   132.921 MHz +  4.0 dB width 17 kHz 
+  visit  9877 NEW track   132.950 MHz +  3.5 dB width 28 kHz 
+  visit  9877 NEW track   133.015 MHz +  3.8 dB width 120 kHz wide
+  visit  9877 NEW track   133.114 MHz +  4.1 dB width 59 kHz wide
+  visit  9877 NEW track   133.239 MHz +  4.1 dB width 280 kHz wide
+  visit  9882 NEW track   126.646 MHz + 12.5 dB width 10 kHz 
+  visit  9882 NEW track   127.411 MHz +  3.0 dB width 1 kHz narrow
+  visit  9884 NEW track   122.870 MHz +  3.1 dB width 1 kHz narrow
+  visit  9884 NEW track   122.968 MHz +  3.0 dB width 2 kHz narrow
+  visit  9884 NEW track   123.103 MHz +  3.3 dB width 9 kHz 
+  visit  9884 NEW track   123.167 MHz +  3.0 dB width 1 kHz narrow
+  visit  9884 NEW track   123.186 MHz +  3.1 dB width 8 kHz 
+  visit  9884 NEW track   123.300 MHz +  3.0 dB width 1 kHz narrow
+  visit  9884 NEW track   123.335 MHz +  3.0 dB width 1 kHz narrow
+  visit  9884 NEW track   123.367 MHz +  3.3 dB width 8 kHz 
+  visit  9884 NEW track   123.461 MHz +  3.1 dB width 1 kHz narrow
+  visit  9884 NEW track   123.565 MHz +  3.0 dB width 1 kHz narrow
+  visit  9884 NEW track   123.665 MHz +  3.2 dB width 4 kHz 
+  visit  9884 NEW track   123.715 MHz +  3.0 dB width 2 kHz narrow
+  visit  9884 NEW track   124.274 MHz +  3.0 dB width 3 kHz 
+  visit  9885 NEW track   128.073 MHz +  3.0 dB width 1 kHz narrow
+  visit  9886 NEW track   130.848 MHz +  3.4 dB width 5 kHz 
+  visit  9888 NEW track   132.544 MHz +  3.6 dB width 47 kHz wide
+  visit  9888 NEW track   132.624 MHz +  3.5 dB width 49 kHz wide
+  visit  9888 NEW track   132.663 MHz +  3.6 dB width 55 kHz wide
+  visit  9888 NEW track   132.757 MHz +  3.7 dB width 64 kHz wide
+  visit  9888 NEW track   132.813 MHz +  3.6 dB width 53 kHz wide
+  visit  9888 NEW track   133.004 MHz +  3.7 dB width 24 kHz 
+  visit  9888 NEW track   133.073 MHz +  3.8 dB width 58 kHz wide
+  visit  9888 NEW track   133.255 MHz +  3.9 dB width 187 kHz wide
+  visit  9888 NEW track   134.102 MHz +  4.3 dB width 912 kHz wide
+  visit  9893 NEW track   122.932 MHz +  3.5 dB width 15 kHz 
+  visit  9893 NEW track   122.961 MHz +  3.1 dB width 8 kHz 
+  visit  9893 NEW track   123.059 MHz +  3.3 dB width 14 kHz 
+  visit  9893 NEW track   123.123 MHz +  3.0 dB width 2 kHz narrow
+  visit  9893 NEW track   123.145 MHz +  3.3 dB width 15 kHz 
+  visit  9893 NEW track   123.251 MHz +  3.0 dB width 1 kHz narrow
+  visit  9893 NEW track   123.272 MHz +  3.1 dB width 1 kHz narrow
+  visit  9893 NEW track   123.373 MHz +  3.0 dB width 1 kHz narrow
+  visit  9893 NEW track   123.406 MHz +  3.2 dB width 8 kHz 
+  visit  9893 NEW track   123.444 MHz +  3.2 dB width 12 kHz 
+  visit  9893 NEW track   123.547 MHz +  3.1 dB width 2 kHz narrow
+  visit  9893 NEW track   123.618 MHz +  3.1 dB width 2 kHz narrow
+  visit  9893 NEW track   123.686 MHz +  3.0 dB width 1 kHz narrow
+  visit  9893 NEW track   123.694 MHz +  3.1 dB width 9 kHz 
+  visit  9893 NEW track   123.782 MHz +  3.0 dB width 1 kHz narrow
+  visit  9893 NEW track   123.857 MHz +  3.1 dB width 4 kHz 
+  visit  9893 NEW track   124.143 MHz +  3.0 dB width 1 kHz narrow
+  visit  9893 NEW track   124.372 MHz +  3.3 dB width 8 kHz 
+  visit  9893 NEW track   124.432 MHz +  3.0 dB width 4 kHz 
+  visit  9894 NEW track   130.171 MHz +  3.1 dB width 4 kHz 
+  visit  9894 NEW track   130.586 MHz +  3.1 dB width 1 kHz narrow
+  visit  9894 NEW track   130.653 MHz +  3.0 dB width 1 kHz narrow
+  visit  9894 NEW track   130.778 MHz +  3.4 dB width 13 kHz 
+  visit  9894 NEW track   130.905 MHz +  3.4 dB width 9 kHz 
+  visit  9894 NEW track   130.970 MHz +  3.5 dB width 11 kHz 
+  visit  9900 NEW track   126.345 MHz +  3.1 dB width 1 kHz narrow
+  visit  9900 NEW track   126.978 MHz +  3.1 dB width 4 kHz 
+  visit  9903 NEW track   122.859 MHz +  3.0 dB width 3 kHz 
+  visit  9903 NEW track   123.015 MHz +  3.1 dB width 2 kHz narrow
+  visit  9903 NEW track   123.048 MHz +  3.1 dB width 3 kHz 
+  visit  9903 NEW track   123.086 MHz +  3.1 dB width 2 kHz narrow
+  visit  9903 NEW track   123.178 MHz +  3.2 dB width 5 kHz 
+  visit  9903 NEW track   123.238 MHz +  3.1 dB width 4 kHz 
+  visit  9903 NEW track   124.012 MHz +  3.0 dB width 1 kHz narrow
+  visit  9903 NEW track   124.337 MHz +  3.0 dB width 3 kHz 
+  visit  9903 NEW track   124.553 MHz +  3.1 dB width 6 kHz 
+  visit  9904 NEW track   130.565 MHz +  3.2 dB width 3 kHz 
+  visit  9904 NEW track   130.705 MHz +  3.2 dB width 5 kHz 
+  visit  9904 NEW track   130.769 MHz +  3.0 dB width 1 kHz narrow
+  visit  9907 NEW track   133.118 MHz + 11.0 dB width 10 kHz 
+  visit  9908 NEW track   127.944 MHz +  3.0 dB width 1 kHz narrow
+  visit  9908 NEW track   129.021 MHz +  8.2 dB width 10 kHz 
+  visit  9912 NEW track   122.830 MHz +  3.3 dB width 8 kHz 
+  visit  9912 NEW track   122.877 MHz +  3.5 dB width 10 kHz 
+  visit  9912 NEW track   123.207 MHz +  3.0 dB width 2 kHz narrow
+  visit  9912 NEW track   123.323 MHz +  3.0 dB width 1 kHz narrow
+  visit  9912 NEW track   123.423 MHz +  3.0 dB width 2 kHz narrow
+  visit  9912 NEW track   123.497 MHz +  3.1 dB width 1 kHz narrow
+  visit  9912 NEW track   123.525 MHz +  3.1 dB width 3 kHz 
+  visit  9912 NEW track   123.738 MHz +  3.2 dB width 8 kHz 
+  visit  9912 NEW track   123.823 MHz +  3.1 dB width 7 kHz 
+  visit  9912 NEW track   123.849 MHz +  3.0 dB width 1 kHz narrow
+  visit  9912 NEW track   123.979 MHz +  3.1 dB width 1 kHz narrow
+  visit  9912 NEW track   124.265 MHz +  3.1 dB width 1 kHz narrow
+  visit  9927 NEW track   126.646 MHz + 12.6 dB width 14 kHz 
+  visit  9930 NEW track   127.860 MHz +  3.0 dB width 3 kHz 
+  visit  9930 NEW track   127.909 MHz +  3.1 dB width 3 kHz 
+  visit  9930 NEW track   128.066 MHz +  3.0 dB width 5 kHz 
+  visit  9930 NEW track   128.357 MHz +  3.2 dB width 3 kHz 
+  visit  9930 NEW track   129.128 MHz +  3.1 dB width 4 kHz 
+  visit  9930 NEW track   129.223 MHz +  3.0 dB width 1 kHz narrow
+  visit  9948 NEW track   127.723 MHz +  3.0 dB width 2 kHz narrow
+  visit  9948 NEW track   127.781 MHz +  3.0 dB width 1 kHz narrow
+  visit  9948 NEW track   127.956 MHz +  3.1 dB width 7 kHz 
+  visit  9948 NEW track   127.975 MHz +  3.1 dB width 2 kHz narrow
+  visit  9948 NEW track   128.001 MHz +  3.1 dB width 2 kHz narrow
+  visit  9956 NEW track   124.923 MHz +  4.4 dB width 9 kHz 
+  visit  9958 NEW track   128.397 MHz +  3.2 dB width 5 kHz 
+  visit  9958 NEW track   128.940 MHz +  3.1 dB width 1 kHz narrow
+  visit  9966 NEW track   128.629 MHz +  3.1 dB width 5 kHz 
+  visit  9966 NEW track   129.200 MHz +  3.0 dB width 2 kHz narrow
+  visit  9974 NEW track   129.164 MHz +  3.0 dB width 1 kHz narrow
+  visit  9989 NEW track   128.855 MHz +  3.0 dB width 2 kHz narrow
+  visit 10021 NEW track   125.909 MHz + 42.5 dB width 16 kHz 
+t  1740 s | visits 10033 | mean visit 173 ms | tracks 2375 | detecting
+  visit 10118 NEW track   131.725 MHz + 21.8 dB width 15 kHz 
+  visit 10139 NEW track   125.909 MHz + 42.2 dB width 16 kHz 
+  visit 10180 NEW track   125.897 MHz + 20.3 dB width 11 kHz 
+  visit 10182 NEW track   131.725 MHz + 21.2 dB width 15 kHz 
+t  1770 s | visits 10207 | mean visit 173 ms | tracks 2379 | detecting
+  visit 10233 NEW track   125.897 MHz + 14.1 dB width 9 kHz 
+  visit 10259 NEW track   125.911 MHz + 42.3 dB width 16 kHz 
+  visit 10285 NEW track   132.348 MHz + 14.6 dB width 10 kHz 
+  visit 10308 NEW track   125.901 MHz +  5.3 dB width 3 kHz 
+  visit 10362 NEW track   124.752 MHz + 36.9 dB width 15 kHz 
+  visit 10366 NEW track   127.521 MHz + 13.0 dB width 11 kHz 
+  visit 10367 NEW track   125.909 MHz + 43.2 dB width 16 kHz 
+t  1800 s | visits 10380 | mean visit 173 ms | tracks 2386 | detecting
+  visit 10411 NEW track   120.827 MHz +  3.2 dB width 8 kHz 
+  visit 10413 NEW track   124.923 MHz +  7.0 dB width 9 kHz 
+  visit 10421 NEW track   129.019 MHz +  8.0 dB width 10 kHz 
+  visit 10424 NEW track   133.115 MHz + 10.7 dB width 10 kHz 
+  visit 10426 NEW track   127.521 MHz + 13.7 dB width 11 kHz 
+  visit 10482 NEW track   126.654 MHz + 11.1 dB width 10 kHz 
+t  1830 s | visits 10555 | mean visit 173 ms | tracks 2392 | detecting
+  visit 10565 NEW track   127.524 MHz + 15.3 dB width 10 kHz 
+  visit 10574 NEW track   133.115 MHz +  9.0 dB width 10 kHz 
+  visit 10576 NEW track   124.929 MHz +  3.2 dB width 8 kHz 
+  visit 10578 NEW track   129.019 MHz +  4.7 dB width 9 kHz 
+  visit 10599 NEW track   125.904 MHz + 42.8 dB width 16 kHz 
+  visit 10645 NEW track   125.904 MHz + 43.1 dB width 16 kHz 
+  visit 10661 NEW track   127.523 MHz +  9.7 dB width 10 kHz 
+  visit 10663 NEW track   125.898 MHz +  7.2 dB width 10 kHz 
+  visit 10677 NEW track   126.655 MHz +  7.5 dB width 1 kHz narrow
+  visit 10691 NEW track   133.116 MHz +  3.2 dB width 8 kHz 
+  visit 10725 NEW track   126.644 MHz +  3.5 dB width 1 kHz narrow
+  visit 10727 NEW track   120.827 MHz +  3.6 dB width 8 kHz 
+t  1860 s | visits 10728 | mean visit 173 ms | tracks 2404 | detecting
+  visit 10828 NEW track   132.349 MHz + 40.8 dB width 16 kHz 
+t  1890 s | visits 10902 | mean visit 173 ms | tracks 2405 | detecting
+  visit 10928 NEW track   125.903 MHz + 23.7 dB width 10 kHz 
+  visit 10937 NEW track   125.896 MHz + 10.6 dB width 10 kHz 
+  visit 10949 NEW track   132.349 MHz + 39.9 dB width 15 kHz 
+  visit 11006 NEW track   131.724 MHz +  9.4 dB width 11 kHz 
+  visit 11070 NEW track   132.350 MHz + 35.2 dB width 11 kHz 
+t  1920 s | visits 11076 | mean visit 173 ms | tracks 2410 | detecting
+  visit 11099 NEW track   132.355 MHz + 39.9 dB width 11 kHz 
+  visit 11118 NEW track   126.655 MHz + 11.5 dB width 1 kHz narrow
+  visit 11130 NEW track   126.644 MHz +  5.2 dB width 2 kHz narrow
+  visit 11180 NEW track   131.724 MHz + 28.4 dB width 15 kHz 
+  visit 11241 NEW track   131.724 MHz + 28.6 dB width 15 kHz 
+t  1950 s | visits 11250 | mean visit 173 ms | tracks 2415 | detecting
+  visit 11270 NEW track   132.349 MHz + 40.4 dB width 16 kHz 
+  visit 11335 NEW track   126.644 MHz +  9.1 dB width 3 kHz 
+t  1980 s | visits 11424 | mean visit 173 ms | tracks 2417 | detecting
+t  2010 s | visits 11596 | mean visit 173 ms | tracks 2417 | detecting
+  visit 11599 NEW track   131.725 MHz + 26.4 dB width 15 kHz 
+  visit 11626 NEW track   127.524 MHz +  4.1 dB width 8 kHz 
+  visit 11637 NEW track   131.725 MHz + 28.8 dB width 15 kHz 
+  visit 11646 NEW track   132.349 MHz + 41.2 dB width 16 kHz 
+  visit 11672 NEW track   127.521 MHz +  4.9 dB width 10 kHz 
+  visit 11678 NEW track   118.074 MHz +  3.1 dB width 6 kHz 
+  visit 11678 NEW track   118.757 MHz +  3.0 dB width 1 kHz narrow
+  visit 11692 NEW track   131.726 MHz + 28.9 dB width 15 kHz 
+  visit 11745 NEW track   125.898 MHz + 15.2 dB width 10 kHz 
+  visit 11751 NEW track   125.910 MHz + 43.5 dB width 16 kHz 
+  visit 11754 NEW track   123.898 MHz +  5.4 dB width 10 kHz 
+  visit 11765 NEW track   126.654 MHz + 11.8 dB width 12 kHz 
+t  2040 s | visits 11768 | mean visit 173 ms | tracks 2429 | detecting
+  visit 11774 NEW track   125.897 MHz + 16.4 dB width 10 kHz 
+  visit 11796 NEW track   123.896 MHz +  7.1 dB width 10 kHz 
+  visit 11838 NEW track   121.283 MHz +  3.1 dB width 3 kHz 
+  visit 11893 NEW track   126.644 MHz +  5.5 dB width 1 kHz narrow
+  visit 11918 NEW track   124.753 MHz + 46.5 dB width 14 kHz 
+t  2070 s | visits 11939 | mean visit 173 ms | tracks 2434 | detecting
+  visit 11942 NEW track   126.644 MHz +  4.5 dB width 1 kHz narrow
+  visit 11995 NEW track   126.644 MHz +  6.0 dB width 1 kHz narrow
+  visit 12074 NEW track   124.753 MHz + 11.5 dB width 10 kHz 
+  visit 12087 NEW track   125.907 MHz + 42.7 dB width 12 kHz 
+t  2100 s | visits 12111 | mean visit 173 ms | tracks 2438 | detecting
+  visit 12120 NEW track   132.349 MHz + 41.0 dB width 11 kHz 
+t  2130 s | visits 12283 | mean visit 173 ms | tracks 2439 | detecting
+  visit 12307 NEW track   132.349 MHz + 39.5 dB width 15 kHz 
+  visit 12353 NEW track   132.349 MHz + 39.0 dB width 16 kHz 
+  visit 12391 NEW track   132.349 MHz + 39.4 dB width 19 kHz 
+  visit 12410 NEW track   126.655 MHz +  5.9 dB width 1 kHz narrow
+t  2160 s | visits 12454 | mean visit 173 ms | tracks 2443 | detecting
+  visit 12463 NEW track   126.644 MHz +  3.9 dB width 1 kHz narrow
+  visit 12504 NEW track   132.350 MHz + 40.2 dB width 11 kHz 
+  visit 12540 NEW track   131.725 MHz +  4.1 dB width 8 kHz 
+  visit 12592 NEW track   126.643 MHz +  4.6 dB width 3 kHz 
+t  2190 s | visits 12627 | mean visit 173 ms | tracks 2447 | detecting
+  visit 12639 NEW track   131.726 MHz + 28.2 dB width 15 kHz 
+  visit 12651 NEW track   126.644 MHz +  5.0 dB width 1 kHz narrow
+  visit 12782 NEW track   125.908 MHz + 42.3 dB width 12 kHz 
+t  2220 s | visits 12799 | mean visit 173 ms | tracks 2450 | detecting
+  visit 12807 NEW track   125.898 MHz + 21.0 dB width 10 kHz 
+  visit 12962 NEW track   123.897 MHz + 13.8 dB width 10 kHz 
+t  2250 s | visits 12971 | mean visit 173 ms | tracks 2452 | detecting
+  visit 12973 NEW track   127.522 MHz +  4.5 dB width 9 kHz 
+  visit 12986 NEW track   131.726 MHz + 25.5 dB width 15 kHz 
+  visit 12986 NEW track   132.252 MHz + 19.8 dB width 10 kHz 
+  visit 13004 NEW track   125.897 MHz + 15.8 dB width 10 kHz 
+  visit 13029 NEW track   125.907 MHz + 42.6 dB width 16 kHz 
+  visit 13031 NEW track   132.251 MHz + 19.1 dB width 10 kHz 
+  visit 13045 NEW track   126.654 MHz + 11.2 dB width 11 kHz 
+  visit 13111 NEW track   125.907 MHz + 42.8 dB width 16 kHz 
+  visit 13137 NEW track   125.897 MHz + 15.5 dB width 11 kHz 
+t  2280 s | visits 13142 | mean visit 173 ms | tracks 2461 | detecting
+  visit 13148 NEW track   126.644 MHz +  3.8 dB width 1 kHz narrow
+  visit 13196 NEW track   126.644 MHz +  5.0 dB width 3 kHz 
+  visit 13238 NEW track   126.644 MHz +  3.9 dB width 1 kHz narrow
+  visit 13290 NEW track   126.644 MHz +  5.5 dB width 1 kHz narrow
+t  2310 s | visits 13314 | mean visit 173 ms | tracks 2465 | detecting
+  visit 13480 NEW track   126.655 MHz +  3.9 dB width 1 kHz narrow
+t  2340 s | visits 13485 | mean visit 173 ms | tracks 2466 | detecting
+  visit 13511 NEW track   125.910 MHz + 43.1 dB width 16 kHz 
+  visit 13553 NEW track   125.897 MHz + 36.5 dB width 11 kHz 
+  visit 13589 NEW track   124.753 MHz + 26.4 dB width 12 kHz 
+  visit 13609 NEW track   133.653 MHz +  8.0 dB width 9 kHz 
+t  2370 s | visits 13657 | mean visit 173 ms | tracks 2470 | detecting
+  visit 13677 NEW track   124.755 MHz + 22.8 dB width 15 kHz 
+  visit 13678 NEW track   131.726 MHz + 11.3 dB width 13 kHz 
+  visit 13682 NEW track   126.654 MHz + 11.3 dB width 10 kHz 
+  visit 13782 NEW track   126.644 MHz +  4.3 dB width 1 kHz narrow
+t  2400 s | visits 13828 | mean visit 173 ms | tracks 2474 | detecting
+  visit 13863 NEW track   132.349 MHz + 40.4 dB width 11 kHz 
+  visit 13870 NEW track   126.643 MHz +  3.3 dB width 1 kHz narrow
+  visit 13879 NEW track   126.655 MHz +  5.0 dB width 1 kHz narrow
+  visit 13902 NEW track   131.824 MHz + 11.2 dB width 13 kHz 
+  visit 13913 NEW track   126.644 MHz +  4.9 dB width 1 kHz narrow
+  visit 13913 NEW track   126.655 MHz +  6.1 dB width 2 kHz narrow
+  visit 13922 NEW track   132.349 MHz + 38.7 dB width 16 kHz 
+  visit 13962 NEW track   132.346 MHz +  9.0 dB width 9 kHz 
+  visit 13990 NEW track   132.355 MHz + 39.9 dB width 16 kHz 
+t  2430 s | visits 14000 | mean visit 173 ms | tracks 2483 | detecting
+t  2460 s | visits 14172 | mean visit 173 ms | tracks 2483 | detecting
+  visit 14188 NEW track   131.724 MHz +  3.1 dB width 3 kHz 
+  visit 14226 NEW track   133.652 MHz + 14.1 dB width 10 kHz 
+  visit 14290 NEW track   125.903 MHz + 15.9 dB width 11 kHz 
+  visit 14326 NEW track   126.655 MHz +  8.6 dB width 13 kHz 
+  visit 14332 NEW track   131.826 MHz +  8.6 dB width 11 kHz 
+  visit 14334 NEW track   125.909 MHz + 43.4 dB width 19 kHz 
+t  2490 s | visits 14344 | mean visit 173 ms | tracks 2489 | detecting
+  visit 14394 NEW track   125.897 MHz + 19.8 dB width 11 kHz 
+  visit 14440 NEW track   125.909 MHz + 42.5 dB width 18 kHz 
+  visit 14443 NEW track   126.644 MHz +  5.6 dB width 1 kHz narrow
+  visit 14465 NEW track   125.896 MHz + 12.5 dB width 5 kHz 
+  visit 14504 NEW track   125.910 MHz + 42.6 dB width 12 kHz 
+t  2520 s | visits 14516 | mean visit 173 ms | tracks 2494 | detecting
+  visit 14538 NEW track   132.349 MHz + 40.0 dB width 16 kHz 
+  visit 14552 NEW track   126.644 MHz +  4.8 dB width 1 kHz narrow
+  visit 14559 NEW track   125.910 MHz + 42.5 dB width 14 kHz 
+  visit 14607 NEW track   125.909 MHz + 37.1 dB width 12 kHz 
+  visit 14675 NEW track   132.349 MHz + 40.1 dB width 19 kHz 
+t  2550 s | visits 14687 | mean visit 173 ms | tracks 2499 | detecting
+  visit 14779 NEW track   132.349 MHz + 39.6 dB width 15 kHz 
+  visit 14803 NEW track   132.356 MHz + 35.0 dB width 11 kHz 
+t  2580 s | visits 14859 | mean visit 173 ms | tracks 2501 | detecting
+  visit 14966 NEW track   126.654 MHz +  5.7 dB width 11 kHz 
+  visit 15029 NEW track   123.898 MHz +  4.6 dB width 9 kHz 
+t  2610 s | visits 15030 | mean visit 173 ms | tracks 2503 | detecting
+  visit 15036 NEW track   126.644 MHz +  4.2 dB width 2 kHz narrow
+  visit 15160 NEW track   132.349 MHz + 39.8 dB width 14 kHz 
+  visit 15177 NEW track   126.644 MHz +  3.7 dB width 1 kHz narrow
+t  2640 s | visits 15201 | mean visit 173 ms | tracks 2506 | detecting
+  visit 15214 NEW track   132.349 MHz + 39.2 dB width 16 kHz 
+  visit 15336 NEW track   132.350 MHz + 40.0 dB width 16 kHz 
+t  2670 s | visits 15373 | mean visit 173 ms | tracks 2508 | detecting
+t  2700 s | visits 15545 | mean visit 173 ms | tracks 2508 | detecting
+  visit 15614 NEW track   126.654 MHz + 11.2 dB width 11 kHz 
+  visit 15665 NEW track   132.349 MHz + 39.3 dB width 16 kHz 
+t  2730 s | visits 15718 | mean visit 173 ms | tracks 2510 | detecting
+  visit 15725 NEW track   126.644 MHz +  3.1 dB width 1 kHz narrow
+  visit 15776 NEW track   131.725 MHz + 27.9 dB width 15 kHz 
+  visit 15799 NEW track   126.655 MHz +  3.8 dB width 1 kHz narrow
+  visit 15833 NEW track   132.349 MHz + 39.0 dB width 14 kHz 
+  visit 15861 NEW track   126.643 MHz +  4.7 dB width 2 kHz narrow
+t  2760 s | visits 15890 | mean visit 173 ms | tracks 2515 | detecting
+  visit 15900 NEW track   132.349 MHz + 40.1 dB width 11 kHz 
+  visit 15944 NEW track   131.726 MHz + 28.0 dB width 15 kHz 
+  visit 16006 NEW track   132.349 MHz + 39.8 dB width 17 kHz 
+t  2790 s | visits 16062 | mean visit 173 ms | tracks 2518 | detecting
+  visit 16134 NEW track   131.726 MHz + 27.4 dB width 15 kHz 
+  visit 16176 NEW track   132.349 MHz + 39.9 dB width 19 kHz 
+  visit 16189 NEW track   131.726 MHz + 27.6 dB width 15 kHz 
+t  2820 s | visits 16233 | mean visit 173 ms | tracks 2521 | detecting
+  visit 16240 NEW track   125.905 MHz + 43.0 dB width 16 kHz 
+  visit 16272 NEW track   126.654 MHz +  5.9 dB width 11 kHz 
+  visit 16326 NEW track   131.725 MHz + 16.1 dB width 15 kHz 
+  visit 16355 NEW track   126.644 MHz +  3.1 dB width 1 kHz narrow
+  visit 16369 NEW track   132.349 MHz + 40.1 dB width 17 kHz 
+t  2850 s | visits 16405 | mean visit 173 ms | tracks 2526 | detecting
+  visit 16499 NEW track   132.349 MHz + 39.3 dB width 16 kHz 
+  visit 16514 NEW track   126.644 MHz +  5.7 dB width 1 kHz narrow
+t  2880 s | visits 16577 | mean visit 173 ms | tracks 2528 | detecting
+  visit 16598 NEW track   126.655 MHz +  3.1 dB width 1 kHz narrow
+t  2910 s | visits 16748 | mean visit 173 ms | tracks 2529 | detecting
+  visit 16830 NEW track   131.726 MHz + 24.6 dB width 15 kHz 
+  visit 16830 NEW track   132.349 MHz + 40.1 dB width 16 kHz 
+  visit 16882 NEW track   132.350 MHz + 40.7 dB width 17 kHz 
+t  2940 s | visits 16920 | mean visit 173 ms | tracks 2532 | detecting
+  visit 16932 NEW track   126.654 MHz + 11.1 dB width 11 kHz 
+  visit 16944 NEW track   132.351 MHz + 40.5 dB width 23 kHz 
+  visit 17021 NEW track   126.644 MHz +  4.7 dB width 1 kHz narrow
+  visit 17062 NEW track   131.726 MHz + 23.8 dB width 15 kHz 
+  visit 17084 NEW track   126.643 MHz +  7.4 dB width 3 kHz 
+t  2970 s | visits 17091 | mean visit 173 ms | tracks 2537 | detecting
+  visit 17127 NEW track   126.644 MHz +  3.5 dB width 1 kHz narrow
+t  3000 s | visits 17263 | mean visit 173 ms | tracks 2538 | detecting
+  visit 17265 NEW track   132.349 MHz + 40.1 dB width 15 kHz 
+  visit 17314 NEW track   131.726 MHz + 28.1 dB width 15 kHz 
+  visit 17385 NEW track   132.349 MHz + 40.5 dB width 16 kHz 
+  visit 17430 NEW track   132.349 MHz + 41.5 dB width 12 kHz 
+t  3030 s | visits 17434 | mean visit 174 ms | tracks 2542 | detecting
+  visit 17530 NEW track   125.910 MHz + 43.2 dB width 12 kHz 
+  visit 17555 NEW track   125.909 MHz + 42.6 dB width 17 kHz 
+  visit 17566 NEW track   125.899 MHz + 24.4 dB width 12 kHz 
+  visit 17605 NEW track   126.654 MHz + 11.4 dB width 11 kHz 
+t  3060 s | visits 17606 | mean visit 174 ms | tracks 2546 | detecting
+  visit 17651 NEW track   124.752 MHz + 29.8 dB width 13 kHz 
+  visit 17721 NEW track   126.644 MHz +  4.8 dB width 1 kHz narrow
+t  3090 s | visits 17777 | mean visit 174 ms | tracks 2548 | detecting
+  visit 17825 NEW track   126.655 MHz +  3.8 dB width 1 kHz narrow
+  visit 17834 NEW track   126.644 MHz +  6.1 dB width 1 kHz narrow
+t  3120 s | visits 17949 | mean visit 174 ms | tracks 2550 | detecting
+  visit 17959 NEW track   126.655 MHz +  3.0 dB width 1 kHz narrow
+  visit 18091 NEW track   131.723 MHz +  3.2 dB width 6 kHz 
+  visit 18109 NEW track   125.910 MHz + 43.0 dB width 16 kHz 
+t  3150 s | visits 18121 | mean visit 174 ms | tracks 2553 | detecting
+  visit 18133 NEW track   125.896 MHz + 25.5 dB width 10 kHz 
+  visit 18162 NEW track   131.724 MHz + 19.0 dB width 15 kHz 
+  visit 18201 NEW track   132.252 MHz + 20.2 dB width 10 kHz 
+  visit 18258 NEW track   126.654 MHz + 12.0 dB width 13 kHz 
+  visit 18279 NEW track   125.909 MHz + 43.5 dB width 18 kHz 
+t  3180 s | visits 18292 | mean visit 174 ms | tracks 2558 | detecting
+  visit 18309 NEW track   125.897 MHz + 34.6 dB width 13 kHz 
+  visit 18357 NEW track   126.644 MHz +  3.8 dB width 1 kHz narrow
+  visit 18416 NEW track   133.653 MHz +  5.5 dB width 9 kHz 
+  visit 18419 NEW track   131.726 MHz + 18.4 dB width 15 kHz 
+t  3210 s | visits 18464 | mean visit 174 ms | tracks 2562 | detecting
+  visit 18465 NEW track   126.644 MHz +  5.7 dB width 1 kHz narrow
+  visit 18487 NEW track   133.653 MHz + 11.1 dB width 9 kHz 
+  visit 18490 NEW track   131.725 MHz + 17.3 dB width 15 kHz 
+  visit 18542 NEW track   124.748 MHz + 43.3 dB width 14 kHz 
+  visit 18603 NEW track   132.349 MHz + 32.3 dB width 11 kHz 
+  visit 18621 NEW track   124.753 MHz + 32.7 dB width 15 kHz 
+t  3240 s | visits 18635 | mean visit 174 ms | tracks 2568 | detecting
+  visit 18665 NEW track   132.349 MHz + 40.7 dB width 15 kHz 
+  visit 18702 NEW track   132.351 MHz + 40.0 dB width 17 kHz 
+  visit 18723 NEW track   124.753 MHz + 29.2 dB width 11 kHz 
+  visit 18756 NEW track   124.746 MHz + 29.4 dB width 13 kHz 
+t  3270 s | visits 18807 | mean visit 174 ms | tracks 2572 | detecting
+  visit 18838 NEW track   125.907 MHz + 43.1 dB width 12 kHz 
+  visit 18855 NEW track   123.899 MHz + 13.3 dB width 10 kHz 
+  visit 18875 NEW track   125.897 MHz + 13.3 dB width 10 kHz 
+  visit 18879 NEW track   132.349 MHz + 34.3 dB width 11 kHz 
+  visit 18940 NEW track   125.908 MHz + 42.8 dB width 19 kHz 
+  visit 18948 NEW track   126.655 MHz +  6.9 dB width 1 kHz narrow
+  visit 18948 NEW track   127.521 MHz +  9.7 dB width 10 kHz 
+  visit 18970 NEW track   125.897 MHz + 16.2 dB width 7 kHz 
+  visit 18978 NEW track   127.522 MHz + 12.3 dB width 10 kHz 
+t  3300 s | visits 18979 | mean visit 174 ms | tracks 2581 | detecting
+  visit 18992 NEW track   124.459 MHz +  3.3 dB width 6 kHz 
+  visit 18992 NEW track   124.479 MHz +  4.2 dB width 10 kHz 
+  visit 18992 NEW track   124.576 MHz +  3.5 dB width 7 kHz 
+  visit 18992 NEW track   124.611 MHz +  3.1 dB width 3 kHz 
+  visit 18992 NEW track   125.345 MHz +  3.0 dB width 1 kHz narrow
+  visit 18994 NEW track   126.644 MHz +  3.9 dB width 1 kHz narrow
+  visit 19026 NEW track   126.644 MHz +  3.4 dB width 1 kHz narrow
+  visit 19113 NEW track   126.644 MHz +  4.4 dB width 1 kHz narrow
+  visit 19117 NEW track   125.908 MHz + 42.8 dB width 12 kHz 
+t  3330 s | visits 19151 | mean visit 174 ms | tracks 2590 | detecting
+  visit 19155 NEW track   126.644 MHz +  4.1 dB width 1 kHz narrow
+  visit 19177 NEW track   125.908 MHz + 41.4 dB width 12 kHz 
+  visit 19224 NEW track   124.753 MHz + 21.2 dB width 10 kHz 
+  visit 19238 NEW track   131.724 MHz + 18.3 dB width 15 kHz 
+  visit 19265 NEW track   125.898 MHz +  5.4 dB width 9 kHz 
+  visit 19279 NEW track   131.724 MHz + 18.8 dB width 15 kHz 
+  visit 19288 NEW track   125.909 MHz + 43.0 dB width 16 kHz 
+  visit 19289 NEW track   127.524 MHz +  8.4 dB width 9 kHz 
+  visit 19313 NEW track   125.897 MHz + 24.7 dB width 10 kHz 
+t  3360 s | visits 19321 | mean visit 174 ms | tracks 2599 | detecting
+  visit 19338 NEW track   132.352 MHz + 40.7 dB width 17 kHz 
+  visit 19348 NEW track   125.898 MHz + 35.5 dB width 11 kHz 
+  visit 19368 NEW track   126.655 MHz +  3.5 dB width 1 kHz narrow
+  visit 19385 NEW track   125.908 MHz + 43.0 dB width 13 kHz 
+  visit 19408 NEW track   125.898 MHz +  8.3 dB width 4 kHz 
+  visit 19426 NEW track   132.251 MHz + 19.3 dB width 10 kHz 
+  visit 19427 NEW track   124.746 MHz + 19.9 dB width 14 kHz 
+  visit 19434 NEW track   125.908 MHz + 43.4 dB width 16 kHz 
+  visit 19447 NEW track   132.350 MHz + 39.9 dB width 17 kHz 
+  visit 19468 NEW track   132.248 MHz + 18.6 dB width 10 kHz 
+  visit 19474 NEW track   124.755 MHz + 23.2 dB width 15 kHz 
+  visit 19477 NEW track   124.745 MHz + 19.5 dB width 13 kHz 
+t  3390 s | visits 19493 | mean visit 174 ms | tracks 2611 | detecting
+  visit 19498 NEW track   125.908 MHz + 43.4 dB width 18 kHz 
+  visit 19499 NEW track   126.655 MHz +  3.5 dB width 1 kHz narrow
+  visit 19521 NEW track   125.897 MHz + 10.9 dB width 7 kHz 
+  visit 19541 NEW track   121.101 MHz + 23.5 dB width 11 kHz 
+  visit 19574 NEW track   126.654 MHz + 11.8 dB width 11 kHz 
+  visit 19596 NEW track   121.099 MHz + 25.0 dB width 11 kHz 
+t  3420 s | visits 19664 | mean visit 174 ms | tracks 2617 | detecting
+  visit 19669 NEW track   126.644 MHz +  3.2 dB width 1 kHz narrow
+  visit 19684 NEW track   121.101 MHz + 26.2 dB width 12 kHz 
+  visit 19726 NEW track   132.253 MHz + 18.6 dB width 10 kHz 
+  visit 19757 NEW track   121.097 MHz + 25.3 dB width 12 kHz 
+  visit 19790 NEW track   132.252 MHz + 18.8 dB width 10 kHz 
+  visit 19808 NEW track   126.643 MHz +  3.2 dB width 2 kHz narrow
+t  3450 s | visits 19835 | mean visit 174 ms | tracks 2623 | detecting
+  visit 19836 NEW track   131.725 MHz + 19.4 dB width 15 kHz 
+  visit 19848 NEW track   124.753 MHz + 27.5 dB width 12 kHz 
+  visit 19851 NEW track   132.349 MHz + 41.0 dB width 17 kHz 
+  visit 19906 NEW track   132.349 MHz + 40.8 dB width 11 kHz 
+  visit 19911 NEW track   127.521 MHz +  5.1 dB width 9 kHz 
+  visit 19927 NEW track   124.752 MHz + 46.4 dB width 14 kHz 
+  visit 19937 NEW track   133.646 MHz +  3.2 dB width 8 kHz 
+t  3480 s | visits 20007 | mean visit 174 ms | tracks 2630 | detecting
+  visit 20015 NEW track   121.103 MHz + 19.1 dB width 10 kHz 
+  visit 20016 NEW track   132.349 MHz + 39.3 dB width 16 kHz 
+  visit 20088 NEW track   124.748 MHz + 17.2 dB width 14 kHz 
+  visit 20095 NEW track   124.755 MHz + 22.0 dB width 15 kHz 
+  visit 20153 NEW track   121.100 MHz + 18.9 dB width 10 kHz 
+t  3510 s | visits 20178 | mean visit 174 ms | tracks 2635 | detecting
+  visit 20179 NEW track   127.521 MHz +  7.6 dB width 10 kHz 
+  visit 20190 NEW track   119.771 MHz +  3.1 dB width 2 kHz narrow
+  visit 20190 NEW track   120.296 MHz +  3.4 dB width 5 kHz 
+  visit 20195 NEW track   124.746 MHz + 17.2 dB width 15 kHz 
+  visit 20206 NEW track   124.755 MHz +  6.5 dB width 2 kHz narrow
+  visit 20208 NEW track   132.253 MHz + 15.6 dB width 10 kHz 
+  visit 20212 NEW track   121.102 MHz + 18.0 dB width 10 kHz 
+  visit 20236 NEW track   126.654 MHz + 12.4 dB width 13 kHz 
+  visit 20309 NEW track   132.252 MHz + 15.3 dB width 10 kHz 
+  visit 20339 NEW track   124.755 MHz + 22.7 dB width 15 kHz 
+  visit 20342 NEW track   131.726 MHz + 25.2 dB width 15 kHz 
+t  3540 s | visits 20350 | mean visit 174 ms | tracks 2646 | detecting
+  visit 20365 NEW track   126.644 MHz +  5.5 dB width 1 kHz narrow
+  visit 20403 NEW track   132.349 MHz + 40.7 dB width 16 kHz 
+  visit 20439 NEW track   124.755 MHz + 28.8 dB width 15 kHz 
+  visit 20477 NEW track   126.655 MHz +  3.1 dB width 1 kHz narrow
+  visit 20517 NEW track   130.805 MHz +  3.5 dB width 28 kHz 
+  visit 20517 NEW track   130.866 MHz +  5.1 dB width 34 kHz wide
+  visit 20517 NEW track   130.904 MHz +  4.3 dB width 23 kHz 
+  visit 20517 NEW track   130.973 MHz +  4.4 dB width 26 kHz 
+  visit 20517 NEW track   131.026 MHz +  3.9 dB width 25 kHz 
+  visit 20517 NEW track   131.082 MHz +  3.7 dB width 31 kHz wide
+  visit 20517 NEW track   131.129 MHz +  3.5 dB width 17 kHz 
+  visit 20517 NEW track   131.210 MHz +  4.2 dB width 17 kHz 
+  visit 20517 NEW track   131.242 MHz +  3.6 dB width 12 kHz 
+  visit 20517 NEW track   131.280 MHz +  3.1 dB width 5 kHz 
+  visit 20517 NEW track   131.302 MHz +  3.1 dB width 4 kHz 
+  visit 20517 NEW track   131.315 MHz +  3.3 dB width 6 kHz 
+  visit 20517 NEW track   131.349 MHz +  4.1 dB width 15 kHz 
+  visit 20517 NEW track   131.369 MHz +  3.3 dB width 7 kHz 
+  visit 20517 NEW track   131.386 MHz +  3.7 dB width 9 kHz 
+  visit 20517 NEW track   131.409 MHz +  3.5 dB width 15 kHz 
+  visit 20517 NEW track   131.440 MHz +  3.9 dB width 12 kHz 
+  visit 20517 NEW track   131.475 MHz +  4.3 dB width 25 kHz 
+  visit 20517 NEW track   131.514 MHz +  3.1 dB width 5 kHz 
+  visit 20517 NEW track   131.598 MHz +  3.3 dB width 5 kHz 
+  visit 20517 NEW track   131.616 MHz +  3.1 dB width 6 kHz 
+  visit 20517 NEW track   131.702 MHz +  3.6 dB width 23 kHz 
+  visit 20517 NEW track   131.738 MHz +  3.4 dB width 6 kHz 
+  visit 20517 NEW track   131.777 MHz +  3.0 dB width 1 kHz narrow
+  visit 20517 NEW track   131.847 MHz +  3.3 dB width 7 kHz 
+  visit 20517 NEW track   131.882 MHz +  3.3 dB width 6 kHz 
+  visit 20517 NEW track   131.921 MHz +  3.1 dB width 5 kHz 
+  visit 20517 NEW track   131.972 MHz +  3.9 dB width 27 kHz 
+  visit 20517 NEW track   131.986 MHz +  3.1 dB width 3 kHz 
+  visit 20517 NEW track   132.077 MHz +  3.4 dB width 9 kHz 
+  visit 20517 NEW track   132.088 MHz +  3.0 dB width 1 kHz narrow
+  visit 20517 NEW track   132.149 MHz +  3.2 dB width 6 kHz 
+  visit 20517 NEW track   132.187 MHz +  3.7 dB width 23 kHz 
+  visit 20517 NEW track   132.228 MHz +  3.0 dB width 1 kHz narrow
+  visit 20517 NEW track   132.351 MHz +  3.4 dB width 8 kHz 
+  visit 20517 NEW track   132.415 MHz +  3.7 dB width 13 kHz 
+  visit 20517 NEW track   132.458 MHz +  3.5 dB width 9 kHz 
+  visit 20517 NEW track   132.542 MHz +  3.4 dB width 23 kHz 
+  visit 20517 NEW track   132.567 MHz +  3.6 dB width 11 kHz 
+  visit 20517 NEW track   132.584 MHz +  3.4 dB width 8 kHz 
+t  3570 s | visits 20521 | mean visit 174 ms | tracks 2690 | detecting
+  visit 20541 NEW track   127.524 MHz +  9.4 dB width 10 kHz 
+  visit 20611 NEW track   132.349 MHz + 40.6 dB width 11 kHz 
+t  3600 s | visits 20693 | mean visit 174 ms | tracks 2692 | detecting
+
+RUN 1 (act, G=32.0): 20693 visits in 3600 s | visit time mean 174 ms, median 173, max 210 | processing median 0.2 ms, max 13 | visits with retune 100 % | short visits 0 | clipped visits 0 | max rms 0.237
+per slice: centre MHz, visits, revisit gap median / p95 / max (s):
+   118.9  1010    3.46 /  5.24 /  5.35
+   120.5  1128    3.13 /  5.22 /  5.34
+   122.1  1009    3.46 /  5.24 /  5.35
+   123.7  1090    3.13 /  5.23 /  5.34
+   125.3  4000    0.53 /  2.61 /  5.28
+   126.9  3018    0.71 /  3.16 /  5.34
+   128.5  1067    3.32 /  5.24 /  5.33
+   130.1   998    3.49 /  5.25 /  5.35
+   131.7  4147    0.69 /  2.24 /  5.19
+   133.3  1230    2.81 /  5.19 /  5.35
+   134.9   998    3.49 /  5.24 /  5.34
+   136.5   998    3.49 /  5.24 /  5.35
+tracks 2692 (44.9 per min), mean visits per track 2.99, share with >= 2 visits 35 %
+
+channels (5 kHz bins): tracks / total visits-with-hit / max excess dB
+    126.655 MHz   54 tracks   979 hits  + 15.5 dB
+    132.350 MHz   72 tracks   567 hits  + 42.2 dB
+    131.725 MHz   63 tracks   469 hits  + 39.4 dB
+    124.755 MHz   38 tracks   451 hits  + 46.9 dB
+    124.745 MHz   39 tracks   450 hits  + 46.2 dB
+    125.910 MHz   39 tracks   370 hits  + 44.5 dB
+    125.905 MHz   25 tracks   227 hits  + 44.8 dB
+    125.895 MHz   27 tracks   197 hits  + 43.1 dB
+    132.355 MHz   22 tracks   170 hits  + 45.3 dB
+    124.750 MHz   16 tracks   154 hits  + 47.1 dB
+    126.645 MHz   43 tracks   146 hits  + 12.6 dB
+    125.900 MHz   25 tracks   143 hits  + 35.5 dB
+    132.345 MHz   14 tracks   124 hits  + 41.6 dB
+    125.915 MHz    6 tracks    83 hits  + 43.3 dB
+    132.255 MHz    7 tracks    44 hits  + 19.3 dB

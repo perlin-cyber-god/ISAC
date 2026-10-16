@@ -765,10 +765,40 @@ fprintf('directly explains why a hopping emitter defeats a single re-tuning rece
 %    3. reactive adaptive
 %    4. time-aware predictive adaptive
 %
-%  IMPORTANT DIFFERENCE FROM THE PREVIOUS VERSION:
-%  The predictive scheduler does NOT simply say
-%       "CH3 was detected -> immediately go to CH8".
-%  It predicts the emitter state at the TIME of the next sensing action.
+%  SESSION AUDIT FIXES APPLIED IN THIS VERSION (see chat for full report):
+%   FIX#1  Transition-matrix learning no longer fires on every pair of
+%          consecutive detections -- only when exactly one hop is
+%          estimated to have occurred between them (q==1), preventing
+%          missed-hop pairs from contaminating the learned Markov model.
+%   FIX#2  Cooldown state is now set uniformly for every scheduler kind
+%          (previously only 'reactive' ever wrote it, leaving the
+%          predictive branch's cooldown check permanently dead).
+%   FIX#3/4 Belief is now a continuously-maintained Bayes filter
+%          (predict every action via the transition model, update every
+%          action -- hit or miss -- via an explicit Pd/Pfa likelihood),
+%          replacing the old "freeze belief on miss, hard-collapse to
+%          one-hot on hit" logic.
+%   FIX#6  predictionAccuracy (channel-selection correctness) is now
+%          reported separately from predictionToDetectionRate (did that
+%          correct selection also yield an actual detection).
+%   FIX#7  Added falseAlarmRatePerAction, retuningOverhead,
+%          usefulSensingFraction, maxRevisitInterval (previously
+%          missing against the project's own metric spec).
+%
+%  STILL UNCHANGED / STILL OPEN (not attempted this pass):
+%   - Experiment 2 exploration mechanisms (revisit urgency / uncertainty
+%     / coverage constraint) -- current exploration is still just the
+%     flat 0.08 uniform-blend weight.
+%   - dwell-estimation rounding (round(dt/dwellEstimate)) is structurally
+%     lower-risk now (predict runs every ~0.33ms action instead of only
+%     between detections), but not yet stress-tested -- that is
+%     Experiment 6.
+%   - Experiments 1, 4-8 (baseline validation, Pd/Pfa sweeps, 4-scenario
+%     statistical runs with confidence intervals, ablation study) are
+%     not run. NO MATLAB/OCTAVE WAS AVAILABLE TO EXECUTE THIS CODE --
+%     every number this script prints is unverified by me. Run it and
+%     check against the two hand-worked belief-update cases in chat
+%     before trusting anything downstream of scheduler_update_v2.
 %
 %  The receiver only uses its own observations:
 %       sensed channel, sensing time, detection/no-detection.
@@ -850,7 +880,7 @@ for si=1:numel(scenarioNames6)
             retuneTime6,rxDwell6,pDetectGivenTuned6,falseAlarmProb6,nCh6);
         logs6.(scenarioNames6{si}).(schedulers6{ki}) = log6;
         results6.(scenarioNames6{si}).(schedulers6{ki}) = ...
-            compute_metrics_v2(log6,hopSeq,hopDwell6,nCh6,hopDwell6);
+            compute_metrics_v2(log6,hopSeq,hopDwell6,nCh6,retuneTime6,rxDwell6);
     end
 end
 fprintf('Done.\n\n');
@@ -885,24 +915,31 @@ for mi=1:numel(metricNames6)
 end
 sgtitle('Four sensing policies under an identical receiver timing budget');
 
-%% ---- P2: prediction quality ----
+%% ---- P2: prediction quality (now shows the split metrics from FIX#6) ----
 predAcc = zeros(numel(scenarioNames6),1);
 predFrac = zeros(numel(scenarioNames6),1);
+predToDet = zeros(numel(scenarioNames6),1);
 for si=1:numel(scenarioNames6)
     m=results6.(scenarioNames6{si}).predictive;
     predAcc(si)=m.predictionAccuracy;
     predFrac(si)=m.predictionFraction;
+    predToDet(si)=m.predictionToDetectionRate;
 end
 
 figure('Name','Part P2: predictive scheduler diagnostics');
-subplot(1,2,1);
+subplot(1,3,1);
 bar(categorical(strrep(scenarioNames6,'_',' ')),predAcc*100);
-ylabel('Prediction accuracy (%)'); ylim([0 100]); grid on;
-title('Time-aware prediction accuracy');
-subplot(1,2,2);
+ylabel('Channel-selection accuracy (%)'); ylim([0 100]); grid on;
+title('Did the scheduler pick the right channel?');
+subplot(1,3,2);
+bar(categorical(strrep(scenarioNames6,'_',' ')),predToDet*100);
+ylabel('Prediction\rightarrowdetection rate (%)'); ylim([0 100]); grid on;
+title('Given correct pick, did sensing actually succeed? (depends on Pd)');
+subplot(1,3,3);
 bar(categorical(strrep(scenarioNames6,'_',' ')),predFrac*100);
 ylabel('Decisions using prediction (%)'); ylim([0 100]); grid on;
 title('Fraction of decisions using predictive mode');
+sgtitle('FIX#6: selection correctness and detection success are no longer conflated into one number');
 
 %% ---- P3: learned transition matrices ----
 figure('Name','Part P3: learned transition models');
@@ -944,27 +981,29 @@ sgtitle('Same hidden Markov emitter, same sensing budget');
 
 %% ---- PART Q: complete metrics table ----
 fprintf('=== Part Q: full metrics table ===\n');
-fprintf('%-16s %-12s %8s %8s %8s %9s %9s %8s %8s %9s %9s\n', ...
+fprintf('%-16s %-12s %8s %8s %8s %9s %9s %8s %8s %9s %9s %9s %9s\n', ...
     'Scenario','Scheduler','Cont.%','MissHop','FalseDet','SensEff%','ReacqMs', ...
-    'ChCov%','Actions','Retunes','RevisitMs');
+    'ChCov%','Actions','Retunes','RevisitMs','MaxRvstMs','FARate');
 
 for si=1:numel(scenarioNames6)
     for ki=1:numel(schedulers6)
         m=results6.(scenarioNames6{si}).(schedulers6{ki});
-        fprintf('%-16s %-12s %8.1f %8d %8d %9.1f %9.3f %8.1f %8d %9d %9.3f\n', ...
+        fprintf('%-16s %-12s %8.1f %8d %8d %9.1f %9.3f %8.1f %8d %9d %9.3f %9.3f %9.4f\n', ...
             strrep(scenarioNames6{si},'_',' '),schedulers6{ki}, ...
             m.continuity*100,m.missedHops,m.falseDetections, ...
             m.sensingEfficiency*100,m.avgReacqTime*1e3, ...
-            m.channelCoverage*100,m.nActions,m.nRetunes,m.revisitInterval*1e3);
+            m.channelCoverage*100,m.nActions,m.nRetunes,m.revisitInterval*1e3, ...
+            m.maxRevisitInterval*1e3,m.falseAlarmRatePerAction);
     end
 end
 
 fprintf('\n=== Part Q: predictive diagnostics ===\n');
 for si=1:numel(scenarioNames6)
     m=results6.(scenarioNames6{si}).predictive;
-    fprintf('%-16s prediction accuracy = %6.2f%% | predictive decisions = %6.2f%% | dwell estimate = %.3f ms\n', ...
+    fprintf('%-16s selectAcc=%6.2f%% | pred->det=%6.2f%% | predDecisions=%6.2f%% | dwell est=%.3fms | retuneOH=%5.1f%% | usefulFrac=%5.1f%%\n', ...
         strrep(scenarioNames6{si},'_',' '),m.predictionAccuracy*100, ...
-        m.predictionFraction*100,m.finalDwellEstimate*1e3);
+        m.predictionToDetectionRate*100,m.predictionFraction*100,m.finalDwellEstimate*1e3, ...
+        m.retuningOverhead*100,m.usefulSensingFraction*100);
 end
 
 fprintf('\n=== Part Q: scientific interpretation ===\n');
@@ -978,9 +1017,10 @@ fprintf('\n=== Part Q: model assumptions ===\n');
 fprintf('- Fixed emitter dwell is used for the hidden simulation only; the predictive receiver estimates dwell from observations.\n');
 fprintf('- The receiver never accesses hopSeq, the hidden transition matrix, or true hop timing.\n');
 fprintf('- Detection is represented by Pd/Pfa probabilities rather than rerunning the full CFAR chain inside this resource-allocation experiment.\n');
-fprintf('- Predictive learning is observation-driven; missed intermediate hops can make learning difficult.\n');
-fprintf('- The predictor propagates its belief forward by the estimated number of elapsed emitter transitions before choosing the next sensing channel.\n');
-fprintf('- Round-robin/random are O(1) per decision; reactive/predictive score O(nCh) channels; predictive stores O(nCh^2) transition state.\n');
+fprintf('- Predictive learning is observation-driven; missed intermediate hops can make learning difficult -- as of this version, pairs spanning more than one estimated hop are excluded from transition learning rather than silently contaminating it (FIX#1).\n');
+fprintf('- Belief is now a continuous Bayes filter: predicted via the transition model and updated via an explicit Pd/Pfa likelihood on every action, not only at detections (FIX#3/4).\n');
+fprintf('- Every sensing action pays the full retuneTime unconditionally, even when the policy repeats its previous channel -- applied identically across all four schedulers, so it does not bias the comparison, but there is currently no cost advantage modeled for staying tuned.\n');
+fprintf('- Round-robin/random are O(1) per decision; reactive scores O(nCh) channels; predictive scores O(nCh) channels plus an O(nCh^2) transition-matrix-vector product per action.\n');
 
 %% ========================================================================
 %  LOCAL FUNCTIONS FOR PHASE 6
@@ -1023,7 +1063,7 @@ function ch=true_channel_at_v2(t,hopSeq,hopDwell)
     ch=hopSeq(idx);
 end
 
-function st=scheduler_init_v2(kind,nCh)
+function st=scheduler_init_v2(kind,nCh,pDet,pFA)
     st.kind=kind;
     st.nCh=nCh;
     st.rrIndex=0;
@@ -1031,16 +1071,40 @@ function st=scheduler_init_v2(kind,nCh)
     % Observation history only.
     st.lastSensedTime=-inf(1,nCh);
     st.lastDetectedTime=-inf(1,nCh);
+
+    % FIX#2: cooldown is now tracked uniformly for every scheduler kind.
+    % Previously only 'reactive' ever wrote cooldownCh/cooldownUntil
+    % (inside the old scheduler_update_v2), which left the predictive
+    % branch's own cooldown check in scheduler_choose_v2 permanently
+    % unreachable -- it looked like a working anti-repeat mechanism but
+    % never actually fired. Harmless for roundrobin/random (they never
+    % read it), but now consistent and actually functional everywhere
+    % that checks it.
     st.cooldownCh=0;
     st.cooldownUntil=-inf;
+    st.cooldownDuration=1.5e-3;
 
     % Predictive state.
-    % Small pseudocount avoids zero-probability dead ends.
     st.transitionCounts=0.25*ones(nCh,nCh);
     st.transitionProb=normalize_rows_v2(st.transitionCounts);
+
+    % FIX#3/4: belief is now a continuously-maintained Bayes filter
+    % (predict every action via scheduler_choose_v2, update every action
+    % -- hit or miss -- via scheduler_update_v2), anchored by beliefTime,
+    % not just a value that only changes at detection events.
     st.belief=ones(1,nCh)/nCh;
+    st.beliefTime=0;
+
     st.lastDetCh=NaN;
     st.lastDetTime=-inf;
+
+    % Sensor model parameters the belief filter needs. Passed in
+    % explicitly (rather than hardcoded) so a future experiment can give
+    % the scheduler a MISMATCHED Pd/Pfa vs the simulation's true values,
+    % to study robustness to sensor-model error -- out of scope for this
+    % pass, but the plumbing is now in place for it.
+    st.pDet=pDet;
+    st.pFA=pFA;
 
     % The receiver does NOT know the true 1 ms dwell.
     % Start with a deliberately imperfect generic prior and learn from data.
@@ -1053,6 +1117,26 @@ function st=scheduler_init_v2(kind,nCh)
     st.predictionCorrect=0;
     st.lastPrediction=NaN;
     st.lastPredictionTime=-inf;
+end
+
+function predBelief=propagate_belief_v2(belief,transitionProb,dt,dwellEstimate)
+    % PREDICT step of the Bayes filter. nSteps is now usually 0 or 1,
+    % because this runs every ~0.33ms sensing action instead of only
+    % between detections (which could be many ms apart in the old code)
+    % -- this is what keeps round(dt/dwellEstimate)'s rounding risk low
+    % in practice, without needing a phase-aware model (per the project
+    % spec's instruction not to add complexity without justifying it).
+    nSteps=max(0,round(dt/dwellEstimate));
+    predBelief=belief;
+    for kk=1:nSteps
+        predBelief=predBelief*transitionProb;
+    end
+    % Defensive renormalization against floating-point drift after
+    % repeated multiplication by a row-stochastic matrix; not required
+    % by the math (which preserves sum=1 exactly in exact arithmetic),
+    % purely numerical hygiene per the project's own validation spec.
+    s=sum(predBelief);
+    if s>0, predBelief=predBelief/s; end
 end
 
 function [ch,isPred,st]=scheduler_choose_v2(st,tNow,retuneTime,rxDwell)
@@ -1092,35 +1176,14 @@ function [ch,isPred,st]=scheduler_choose_v2(st,tNow,retuneTime,rxDwell)
 
         case 'predictive'
             % ------------------------------------------------------------
-            % TIME-AWARE PREDICTION
+            % TIME-AWARE PREDICTION -- now a proper PREDICT step of a
+            % Bayes filter (FIX#3/4), not a one-off propagation anchored
+            % to the last detection.
             % ------------------------------------------------------------
-            % Start from the current belief. Propagate it to the time at
-            % which the receiver will actually observe the channel.
-            % ------------------------------------------------------------
-            if isnan(st.lastDetCh)
-                % No information yet: explore the least recently sensed
-                % channel. This avoids pretending we can predict without
-                % an observation.
-                [~,ch]=min(st.lastSensedTime);
-                isPred=false;
-                st.lastPrediction=ch;
-                st.lastPredictionTime=nextSenseTime;
-                return;
-            end
-
-            dt=max(0,nextSenseTime-st.lastDetTime);
-            nSteps=max(0,round(dt/st.dwellEstimate));
-
-            % Do not blindly transition when the emitter is probably still
-            % inside the same dwell interval.
-            if nSteps==0
-                predBelief=st.belief;
-            else
-                predBelief=st.belief;
-                for kk=1:nSteps
-                    predBelief=predBelief*st.transitionProb;
-                end
-            end
+            dt=max(0,nextSenseTime-st.beliefTime);
+            predBelief=propagate_belief_v2(st.belief,st.transitionProb,dt,st.dwellEstimate);
+            st.belief=predBelief;
+            st.beliefTime=nextSenseTime;
 
             % Mild exploration prevents permanent lock-in to one learned
             % transition, especially while the model is still immature.
@@ -1131,11 +1194,14 @@ function [ch,isPred,st]=scheduler_choose_v2(st,tNow,retuneTime,rxDwell)
 
             % If the predicted channel is still inside a short cooldown,
             % choose the next-best channel rather than immediately
-            % hammering the same channel.
+            % hammering the same channel. This check is now actually
+            % reachable (FIX#2 -- cooldown is set for every scheduler
+            % kind in scheduler_update_v2, not only 'reactive').
             [~,order]=sort(decisionBelief,'descend');
             ch=order(1);
             if st.cooldownCh>0 && tNow<st.cooldownUntil && ch==st.cooldownCh
-                ch=order(find(order~=st.cooldownCh,1,'first'));
+                nextIdx=find(order~=st.cooldownCh,1,'first');
+                if ~isempty(nextIdx), ch=order(nextIdx); end
             end
 
             isPred=true;
@@ -1148,33 +1214,63 @@ end
 function st=scheduler_update_v2(st,ch,tSense,trueDetection)
     st.lastSensedTime(ch)=tSense;
 
+    % ------------------------------------------------------------------
+    % FIX#3/4: UPDATE step of the Bayes filter. Runs for the predictive
+    % scheduler on EVERY action -- detection or not -- using an explicit
+    % Pd/Pfa observation-likelihood model. This replaces the old logic,
+    % which did nothing at all on a miss and hard-collapsed belief to a
+    % one-hot vector on a hit (vulnerable to false alarms teleporting
+    % full confidence onto the wrong channel).
+    % ------------------------------------------------------------------
+    if strcmp(st.kind,'predictive')
+        nCh=st.nCh;
+        % Belief should already be predicted to tSense by
+        % scheduler_choose_v2 (beliefTime==nextSenseTime==tSense in the
+        % normal call sequence). Guard in case of an unusual call order.
+        if st.beliefTime~=tSense
+            dt=max(0,tSense-st.beliefTime);
+            st.belief=propagate_belief_v2(st.belief,st.transitionProb,dt,st.dwellEstimate);
+            st.beliefTime=tSense;
+        end
+
+        L=st.pFA*ones(1,nCh);
+        if trueDetection
+            L(ch)=st.pDet;
+        else
+            L=1-L;             % 1-Pfa everywhere...
+            L(ch)=1-st.pDet;   % ...except 1-Pd on the inspected channel
+        end
+        post=st.belief.*L;
+        s=sum(post);
+        if s>0
+            st.belief=post/s;
+        end
+        % If s==0 (degenerate, shouldn't occur with Pd,Pfa strictly
+        % inside (0,1)), leave belief as-is rather than divide by zero.
+    end
+
     if ~trueDetection
-        % No positive information. Keep the current belief rather than
-        % falsely asserting that the emitter is somewhere else.
-        return;
+        return;  % no further transition/dwell learning from a non-detection
     end
 
     st.lastDetectedTime(ch)=tSense;
 
-    % Prediction diagnostic: did the channel chosen by predictive mode
-    % actually contain the emitter at the sensing instant?
-    if strcmp(st.kind,'predictive') && isfinite(st.lastPredictionTime)
-        % Correctness is evaluated externally in the log because the
-        % scheduler itself must not receive trueCh.
-    end
+    % FIX#2: cooldown now set uniformly for every scheduler kind that
+    % reads it (reactive and predictive both check cooldownCh in
+    % scheduler_choose_v2; roundrobin/random never read it, so setting
+    % it here for them is harmless).
+    st.cooldownCh=ch;
+    st.cooldownUntil=tSense+st.cooldownDuration;
 
     if ~isnan(st.lastDetCh)
         dt=tSense-st.lastDetTime;
         if dt>0
-            % Robust dwell evidence. The gap between two detections is not
-            % automatically a dwell time: use it only when it is near an
-            % integer multiple of the current dwell estimate. The residual
-            % distance to the nearest multiple gives a simple consistency
-            % test and avoids wildly corrupting the estimate after misses.
             q=max(1,round(dt/st.dwellEstimate));
             candidate=dt/q;
             residual=abs(dt-q*st.dwellEstimate);
-            if candidate>=st.dwellMin && candidate<=st.dwellMax && residual<0.35*st.dwellEstimate
+            dwellConsistent = candidate>=st.dwellMin && candidate<=st.dwellMax && residual<0.35*st.dwellEstimate;
+
+            if dwellConsistent
                 st.dwellEvidence(end+1)=candidate;
                 if numel(st.dwellEvidence)>30
                     st.dwellEvidence=st.dwellEvidence(end-29:end);
@@ -1183,31 +1279,33 @@ function st=scheduler_update_v2(st,ch,tSense,trueDetection)
                 st.dwellEstimate=0.85*st.dwellEstimate+0.15*med;
                 st.dwellEstimate=min(max(st.dwellEstimate,st.dwellMin),st.dwellMax);
             end
-        end
 
-        % Learn a transition only from the channels the receiver actually
-        % detected. This remains an observation-driven approximation, not
-        % privileged access to the hidden true sequence.
-        st.transitionCounts(st.lastDetCh,ch)=st.transitionCounts(st.lastDetCh,ch)+1;
-        st.transitionProb=normalize_rows_v2(st.transitionCounts);
+            % --------------------------------------------------------
+            % FIX#1: only attribute this pair of detections to a
+            % single-hop transition when there is reasonable confidence
+            % that EXACTLY ONE hop occurred between them (q==1 AND the
+            % dwell-consistency check passed). The old code updated
+            % transitionCounts(lastDetCh,ch) unconditionally on every
+            % pair of consecutive detections, regardless of q -- so a
+            % pair separated by several missed hops (q>1, common given
+            % realistic Pd and sensing budget) was silently logged as a
+            % direct single-hop transition, contaminating the learned
+            % Markov model. If q>1, we skip learning rather than guess.
+            % --------------------------------------------------------
+            if q==1 && dwellConsistent
+                st.transitionCounts(st.lastDetCh,ch)=st.transitionCounts(st.lastDetCh,ch)+1;
+                st.transitionProb=normalize_rows_v2(st.transitionCounts);
+            end
+        end
     end
 
-    % The new positive detection collapses the receiver's current belief
-    % onto the channel it actually observed.
-    st.belief=zeros(1,st.nCh);
-    st.belief(ch)=1;
     st.lastDetCh=ch;
     st.lastDetTime=tSense;
-
-    if strcmp(st.kind,'reactive')
-        st.cooldownCh=ch;
-        st.cooldownUntil=tSense+1.5e-3;
-    end
 end
 
 function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,pDet,pFA,nCh)
     Ttotal=numel(hopSeq)*hopDwell;
-    st=scheduler_init_v2(schedKind,nCh);
+    st=scheduler_init_v2(schedKind,nCh,pDet,pFA);
     cursor=0;
     k=0;
 
@@ -1252,16 +1350,15 @@ function P=normalize_rows_v2(C)
     P=C./sum(C,2);
 end
 
-function m=compute_metrics_v2(log,hopSeq,hopDwell,nCh,trueDwell)
+function m=compute_metrics_v2(log,hopSeq,hopDwell,nCh,retuneTime,rxDwell)
+    % NOTE: signature now takes retuneTime,rxDwell explicitly (the old
+    % version's trailing 'trueDwell' argument was never actually used in
+    % the function body -- replaced here with the two parameters FIX#7's
+    % new time-based metrics genuinely need).
 
     nHops=numel(hopSeq);
     nActions=numel(log);
 
-    % ---------------------------------------------------------------
-    % Convert all logged quantities to COLUMN vectors.
-    % This is important because MATLAB otherwise performs implicit
-    % expansion between row and column vectors.
-    % ---------------------------------------------------------------
     tAll=[log.t].';
     chAll=[log.ch].';
     trueChAll=[log.trueCh].';
@@ -1270,35 +1367,20 @@ function m=compute_metrics_v2(log,hopSeq,hopDwell,nCh,trueDwell)
     falseAlarmAll=[log.isFalseAlarm].';
     predAll=[log.isPred].';
 
-    % ---------------------------------------------------------------
-    % TRUE detections
-    % ---------------------------------------------------------------
-    trueDet = detectedAll & ...
-              ~falseAlarmAll & ...
-              (chAll==trueChAll);
-
+    trueDet = detectedAll & ~falseAlarmAll & (chAll==trueChAll);
     falseDet = falseAlarmAll;
 
     % ---------------------------------------------------------------
     % Hop coverage
     % ---------------------------------------------------------------
     hopCovered=false(nHops,1);
-
     for i=1:nActions
-
         if trueDet(i)
-
             idx=floor(tAll(i)/hopDwell)+1;
-
-            % Protect against numerical edge cases at the end
             idx=min(max(idx,1),nHops);
-
             hopCovered(idx)=true;
-
         end
-
     end
-
     m.continuity=mean(hopCovered);
     m.missedHops=sum(~hopCovered);
 
@@ -1306,11 +1388,11 @@ function m=compute_metrics_v2(log,hopSeq,hopDwell,nCh,trueDwell)
     % Detection / sensing metrics
     % ---------------------------------------------------------------
     m.falseDetections=sum(falseDet);
-
-    m.sensingEfficiency= ...
-        sum(trueDet)/max(nActions,1);
-
+    m.sensingEfficiency=sum(trueDet)/max(nActions,1);
     m.nActions=nActions;
+
+    % FIX#7: false-alarm RATE (the old code only reported a raw count).
+    m.falseAlarmRatePerAction = m.falseDetections/max(nActions,1);
 
     % ---------------------------------------------------------------
     % Retunes
@@ -1320,6 +1402,14 @@ function m=compute_metrics_v2(log,hopSeq,hopDwell,nCh,trueDwell)
     else
         m.nRetunes=0;
     end
+
+    % FIX#7: time-based retuning overhead and useful-sensing-fraction,
+    % distinct from the action-count-based sensingEfficiency above (the
+    % project spec explicitly wants both as separate metrics with
+    % explicit denominators).
+    totalElapsed = nActions*(retuneTime+rxDwell);
+    m.retuningOverhead = (nActions*retuneTime)/max(totalElapsed,eps);
+    m.usefulSensingFraction = (sum(trueDet)*rxDwell)/max(totalElapsed,eps);
 
     % ---------------------------------------------------------------
     % Channel coverage
@@ -1332,110 +1422,73 @@ function m=compute_metrics_v2(log,hopSeq,hopDwell,nCh,trueDwell)
 
     % ===============================================================
     % TRUE REACQUISITION TIME
-    %
-    % For every emitter hop:
-    %
-    %       hop starts
-    %           |
-    %           |---- receiver eventually detects it
-    %           |
-    %
-    % reacquisition time = first successful detection - hop start
-    %
-    % If the hop is never detected, its value remains NaN.
     % ===============================================================
-
     reacq=NaN(nHops,1);
-
     for h=1:nHops
-
         hopStart=(h-1)*hopDwell;
         hopEnd=h*hopDwell;
-
-        % IMPORTANT:
-        % tAll is a COLUMN vector, so this operation remains
-        % nActions x 1 instead of becoming nActions x nActions.
-        idx=find( ...
-            trueDet & ...
-            tAll>=hopStart & ...
-            tAll<hopEnd, ...
-            1, ...
-            'first');
-
+        idx=find(trueDet & tAll>=hopStart & tAll<hopEnd, 1, 'first');
         if ~isempty(idx)
-
             reacq(h)=tAll(idx)-hopStart;
-
         end
-
     end
-
     if any(~isnan(reacq))
-
         m.avgReacqTime=mean(reacq,'omitnan');
-
     else
-
         m.avgReacqTime=NaN;
-
     end
-
-    % Store the complete reacquisition vector as well.
-    % This is useful for debugging and future plots.
     m.reacqPerHop=reacq;
 
     % ===============================================================
-    % CHANNEL REVISIT INTERVAL
+    % CHANNEL REVISIT INTERVAL -- mean AND max (FIX#7 adds max)
     % ===============================================================
-
     revisit=[];
-
     for ch=1:nCh
-
         channelMask=(chAll==ch);
-
         channelTimes=tAll(channelMask);
-
         if numel(channelTimes)>1
-
             revisit=[revisit; diff(channelTimes)]; %#ok<AGROW>
-
         end
-
     end
-
     if isempty(revisit)
-
         m.revisitInterval=NaN;
-
+        m.maxRevisitInterval=NaN;
     else
-
         m.revisitInterval=mean(revisit);
-
+        m.maxRevisitInterval=max(revisit);
     end
 
     % ===============================================================
-    % PREDICTION ACCURACY
-    %
-    % Only evaluate decisions that were explicitly marked as
-    % predictive decisions.
+    % FIX#6: prediction metrics split into two distinct questions --
+    % (a) did the scheduler SELECT the channel the emitter was truly on
+    %     at sensing time ("predictionAccuracy", selection-only), vs
+    % (b) given that correct selection, did sensing actually SUCCEED
+    %     there ("predictionToDetectionRate", which also depends on Pd
+    %     and is NOT automatically 100% even for a perfect prediction).
+    % The old code only computed (a) and called it "predictionAccuracy"
+    % without ever separating out (b), which the project spec flagged
+    % explicitly as a metric-definition problem.
     % ===============================================================
-
     if any(predAll)
-
         predCh=chAll(predAll);
         predTrue=trueChAll(predAll);
+        predDetected=trueDet(predAll);
 
-        m.predictionAccuracy=mean(predCh==predTrue);
+        correctSelection = (predCh==predTrue);
+        m.predictionAccuracy = mean(correctSelection);
+        m.predictionFraction = mean(predAll);
 
-        m.predictionFraction=mean(predAll);
-
+        if any(correctSelection)
+            m.predictionToDetectionRate = mean(predDetected(correctSelection));
+        else
+            m.predictionToDetectionRate = NaN;
+        end
     else
-
         m.predictionAccuracy=NaN;
         m.predictionFraction=0;
-
+        m.predictionToDetectionRate=NaN;
     end
+
     if nActions > 0
         m.finalDwellEstimate = log(end).finalDwellEstimate;
     else

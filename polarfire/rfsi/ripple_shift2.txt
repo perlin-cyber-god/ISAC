@@ -1,3 +1,0 @@
-scan_rp0_136-138MHz_g40.2.npz                 centre 136.500 MHz  sweeps 60  amp 1.053 dB | phase vs centre 0.799 cyc | phase vs absolute RF 0.986 cyc
-scan_rp1_136-138MHz_g40.2.npz                 centre 136.516 MHz  sweeps 60  amp 0.975 dB | phase vs centre 0.049 cyc | phase vs absolute RF 0.986 cyc
-scan_rp2_136-138MHz_g40.2.npz                 centre 136.532 MHz  sweeps 60  amp 1.019 dB | phase vs centre 0.338 cyc | phase vs absolute RF 0.026 cyc

@@ -1,0 +1,3 @@
+[submodule "OpenSourceRIS"]
+	path = OpenSourceRIS
+	url = https://github.com/mheinri/OpenSourceRIS.git

@@ -1,91 +1,220 @@
-function st=scheduler_update_v2(st,ch,tSense,trueDetection)
-    st.lastSensedTime(ch)=tSense;
+function st = scheduler_update_v2(st, ch, tSense, trueDetection)
+
+    % Record the last sensing time for this channel.
+    st.lastSensedTime(ch) = tSense;
 
     % ------------------------------------------------------------------
-    % FIX#3/4: UPDATE step of the Bayes filter. Runs for the predictive
-    % scheduler on EVERY action -- detection or not -- using an explicit
-    % Pd/Pfa observation-likelihood model. This replaces the old logic,
-    % which did nothing at all on a miss and hard-collapsed belief to a
-    % one-hot vector on a hit (vulnerable to false alarms teleporting
-    % full confidence onto the wrong channel).
+    % FIX #3/#4: BAYESIAN BELIEF UPDATE
+    %
+    % Update the predictive scheduler's belief after EVERY observation,
+    % including detections and misses.
+    %
+    % trueDetection is the observable detection flag supplied by the
+    % simulator. It must NOT use hidden ground-truth information to
+    % distinguish true hits from false alarms.
     % ------------------------------------------------------------------
-    if strcmp(st.kind,'predictive')
-        nCh=st.nCh;
-        % Belief should already be predicted to tSense by
-        % scheduler_choose_v2 (beliefTime==nextSenseTime==tSense in the
-        % normal call sequence). Guard in case of an unusual call order.
-        if st.beliefTime~=tSense
-            dt=max(0,tSense-st.beliefTime);
-            st.belief=propagate_belief_v2(st.belief,st.transitionProb,dt,st.dwellEstimate);
-            st.beliefTime=tSense;
+
+    if strcmp(st.kind, 'predictive')
+
+        nCh = st.nCh;
+
+        % Normally scheduler_choose_v2 has already propagated belief
+        % to tSense. Handle unusual call order defensively.
+        if abs(st.beliefTime - tSense) > 1e-12
+
+            dtBelief = max(0, tSense - st.beliefTime);
+
+            st.belief = propagate_belief_v2( ...
+                st.belief, ...
+                st.transitionProb, ...
+                dtBelief, ...
+                st.dwellEstimate);
+
+            st.beliefTime = tSense;
         end
 
-        L=st.pFA*ones(1,nCh);
+        % Observation likelihood for each channel.
+        L = st.pFA * ones(1, nCh);
+
         if trueDetection
-            L(ch)=st.pDet;
+
+            % A detection was observed on channel ch.
+            L(ch) = st.pDet;
+
         else
-            L=1-L;             % 1-Pfa everywhere...
-            L(ch)=1-st.pDet;   % ...except 1-Pd on the inspected channel
+
+            % No detection was observed.
+            L = 1 - L;
+            L(ch) = 1 - st.pDet;
+
         end
-        post=st.belief.*L;
-        s=sum(post);
-        if s>0
-            st.belief=post/s;
+
+        % Bayesian correction step.
+        post = st.belief .* L;
+        s = sum(post);
+
+        if s > 0
+            st.belief = post / s;
         end
-        % If s==0 (degenerate, shouldn't occur with Pd,Pfa strictly
-        % inside (0,1)), leave belief as-is rather than divide by zero.
+
     end
+
+    % ------------------------------------------------------------------
+    % NO DETECTION
+    %
+    % A miss still updates the Bayesian belief above, but does not
+    % provide a detected-channel timestamp for transition learning.
+    % ------------------------------------------------------------------
 
     if ~trueDetection
-        return;  % no further transition/dwell learning from a non-detection
+        return;
     end
 
-    st.lastDetectedTime(ch)=tSense;
+    % Record detection time.
+    st.lastDetectedTime(ch) = tSense;
 
-    % FIX#2: cooldown now set uniformly for every scheduler kind that
-    % reads it (reactive and predictive both check cooldownCh in
-    % scheduler_choose_v2; roundrobin/random never read it, so setting
-    % it here for them is harmless).
-    st.cooldownCh=ch;
-    st.cooldownUntil=tSense+st.cooldownDuration;
+    % ------------------------------------------------------------------
+    % COOLDOWN UPDATE
+    % ------------------------------------------------------------------
+
+    st.cooldownCh = ch;
+    st.cooldownUntil = tSense + st.cooldownDuration;
+
+    % ------------------------------------------------------------------
+    % DWELL ESTIMATION AND TRANSITION LEARNING
+    %
+    % Compare this detected channel against the previous detected
+    % channel. Same-channel detections are not channel transitions.
+    % ------------------------------------------------------------------
 
     if ~isnan(st.lastDetCh)
-        dt=tSense-st.lastDetTime;
-        if dt>0
-            q=max(1,round(dt/st.dwellEstimate));
-            candidate=dt/q;
-            residual=abs(dt-q*st.dwellEstimate);
-            dwellConsistent = candidate>=st.dwellMin && candidate<=st.dwellMax && residual<0.35*st.dwellEstimate;
 
-            if dwellConsistent
-                st.dwellEvidence(end+1)=candidate;
-                if numel(st.dwellEvidence)>30
-                    st.dwellEvidence=st.dwellEvidence(end-29:end);
+        dt = tSense - st.lastDetTime;
+
+        if dt > 0
+
+            if ch == st.lastDetCh
+
+                % ------------------------------------------------------
+                % SAME-CHANNEL RE-DETECTION
+                %
+                % Store the observation interval for diagnostics.
+                % Do not treat this interval as a confirmed hop duration.
+                % ------------------------------------------------------
+
+                st.sameChannelIntervals(end + 1) = dt;
+
+                if numel(st.sameChannelIntervals) > 30
+                    st.sameChannelIntervals = ...
+                        st.sameChannelIntervals(end-29:end);
                 end
-                med=median(st.dwellEvidence);
-                st.dwellEstimate=0.85*st.dwellEstimate+0.15*med;
-                st.dwellEstimate=min(max(st.dwellEstimate,st.dwellMin),st.dwellMax);
+
+            else
+
+                % ------------------------------------------------------
+                % DIFFERENT-CHANNEL DETECTION
+                %
+                % Estimate how many dwell intervals may have elapsed.
+                % This is an estimate, not ground-truth hop information.
+                % ------------------------------------------------------
+
+                oldDwellEstimate = st.dwellEstimate;
+
+                q = max(1, round(dt / oldDwellEstimate));
+
+                candidate = dt / q;
+
+                residual = abs(dt - q * oldDwellEstimate);
+
+                dwellConsistent = ...
+                    candidate >= st.dwellMin && ...
+                    candidate <= st.dwellMax && ...
+                    residual < 0.35 * oldDwellEstimate;
+
+                % ------------------------------------------------------
+                % DIAGNOSTIC TRACE
+                %
+                % Prints evidence used by the dwell estimator.
+                % ------------------------------------------------------
+
+                fprintf( ...
+                    ['DWELL TRACE | oldCh=%2d newCh=%2d | ' ...
+                     'dt=%.3f ms | estimate=%.3f ms | ' ...
+                     'q=%d | candidate=%.3f ms | ' ...
+                     'residual=%.3f ms | consistent=%d\n'], ...
+                    st.lastDetCh, ...
+                    ch, ...
+                    1e3 * dt, ...
+                    1e3 * oldDwellEstimate, ...
+                    q, ...
+                    1e3 * candidate, ...
+                    1e3 * residual, ...
+                    dwellConsistent);
+
+                % ------------------------------------------------------
+                % DWELL ESTIMATE UPDATE
+                %
+                % Only retain intervals passing the current consistency
+                % test. The median reduces sensitivity to outliers.
+                % ------------------------------------------------------
+
+                %comment karde mc 
+                if dwellConsistent
+                 
+                    st.dwellEvidence(end + 1) = candidate;
+                
+                    if numel(st.dwellEvidence) > 30
+                        st.dwellEvidence = ...
+                            st.dwellEvidence(end-29:end);
+                    end
+                
+                    med = median(st.dwellEvidence);
+                
+                    st.dwellEstimate = ...
+                        0.85 * oldDwellEstimate + 0.15 * med;
+                
+                    st.dwellEstimate = min( ...
+                        max(st.dwellEstimate, st.dwellMin), ...
+                        st.dwellMax);
+                
+                end
+
+                % ------------------------------------------------------
+                % TRANSITION LEARNING
+                %
+                % Only learn a transition if the interval is consistent
+                % with exactly one estimated dwell interval.
+                %
+                % Do not infer a direct transition when multiple hops
+                % may have occurred between observed detections.
+                % ------------------------------------------------------
+
+                if q == 1 && dwellConsistent
+
+                    st.transitionCounts( ...
+                        st.lastDetCh, ch) = ...
+                        st.transitionCounts( ...
+                        st.lastDetCh, ch) + 1;
+
+                    st.transitionProb = ...
+                        normalize_rows_v2(st.transitionCounts);
+
+                end
+
             end
 
-            % --------------------------------------------------------
-            % FIX#1: only attribute this pair of detections to a
-            % single-hop transition when there is reasonable confidence
-            % that EXACTLY ONE hop occurred between them (q==1 AND the
-            % dwell-consistency check passed). The old code updated
-            % transitionCounts(lastDetCh,ch) unconditionally on every
-            % pair of consecutive detections, regardless of q -- so a
-            % pair separated by several missed hops (q>1, common given
-            % realistic Pd and sensing budget) was silently logged as a
-            % direct single-hop transition, contaminating the learned
-            % Markov model. If q>1, we skip learning rather than guess.
-            % --------------------------------------------------------
-            if q==1 && dwellConsistent
-                st.transitionCounts(st.lastDetCh,ch)=st.transitionCounts(st.lastDetCh,ch)+1;
-                st.transitionProb=normalize_rows_v2(st.transitionCounts);
-            end
         end
+
     end
 
-    st.lastDetCh=ch;
-    st.lastDetTime=tSense;
+    % ------------------------------------------------------------------
+    % UPDATE LAST DETECTED STATE
+    %
+    % Do this after processing the interval so that dt uses the previous
+    % detection's timestamp.
+    % ------------------------------------------------------------------
+
+    st.lastDetCh = ch;
+    st.lastDetTime = tSense;
+
 end

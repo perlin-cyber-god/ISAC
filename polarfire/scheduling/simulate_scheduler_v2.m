@@ -1,4 +1,45 @@
-function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,pDet,pFA,nCh)
+function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,pDet,pFA,nCh,detStream,verboseTrace)
+    % ------------------------------------------------------------------
+    % FIX (pairing): hit/fa used to be computed as
+    %   hit = (ch==trueCh) && (rand<pDet);
+    %   fa  = (~hit) && (rand<pFA);
+    % MATLAB's && short-circuits, so rand() was only CALLED when the
+    % left side was true. That means the number of random draws consumed
+    % per action depended on which channel the scheduler picked -- so
+    % two schedulers given the "same seed" would silently diverge onto
+    % different points in the random stream within a handful of actions,
+    % because they don't hit/miss at the same rate. Seeding rng()
+    % identically before each scheduler call (as the multi-seed harness
+    % does) therefore did NOT guarantee paired detection outcomes.
+    %
+    % Fix: draw r1, r2 UNCONDITIONALLY every action, before either is
+    % used, and draw them from a dedicated RandStream (detStream) that
+    % is entirely separate from the scheduler's own policy randomness
+    % (e.g. 'random' kind's channel pick, 'reactive' kind's explore
+    % flag -- both of those still use the ordinary global rand/randi,
+    % since they're part of the POLICY being evaluated and should be
+    % free to differ between schedulers). Every scheduler now consumes
+    % exactly 2 draws from detStream per action, always, regardless of
+    % its own channel choice -- so resetting detStream to the same seed
+    % before each scheduler call gives TRUE lockstep pairing: identical
+    % "did this sensing action succeed" outcomes action-by-action across
+    % all 4 schedulers, for a given trial+scenario.
+    %
+    % detStream is optional for backward compatibility: if omitted, this
+    % falls back to the global rand() exactly as before (unconditional
+    % draws, so still an improvement, just not independently seedable
+    % from the scheduler's own policy randomness).
+    % ------------------------------------------------------------------
+    if nargin < 9 || isempty(detStream)
+        detStream = [];   % fall back to global stream below
+    end
+    if nargin < 10 || isempty(verboseTrace)
+        verboseTrace = false;   % TRACE prints off by default -- turn on
+                                 % only for single-run debugging, not
+                                 % multi-seed harness runs (where it
+                                 % would print thousands of lines).
+    end
+
     Ttotal=numel(hopSeq)*hopDwell;
     st=scheduler_init_v2(schedKind,nCh,pDet,pFA);
     cursor=0;
@@ -13,8 +54,16 @@ function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,
         tSense=cursor+retuneTime+rxDwell/2;
         trueCh=true_channel_at_v2(tSense,hopSeq,hopDwell);
 
-        hit=(ch==trueCh) && (rand<pDet);
-        fa=(~hit) && (rand<pFA);
+        % Unconditional draws -- see FIX note above. r1 is always spent
+        % on the Pd test, r2 is always spent on the Pfa test, regardless
+        % of whether hit turns out true or false.
+        if isempty(detStream)
+            r1 = rand; r2 = rand;
+        else
+            r1 = rand(detStream); r2 = rand(detStream);
+        end
+        hit = (ch==trueCh) && (r1<pDet);
+        fa  = (~hit) && (r2<pFA);
         detected=hit || fa;
 
         k=k+1;
@@ -28,9 +77,18 @@ function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,
         log(k).dwellEstimate=st.dwellEstimate;
         log(k).belief=st.belief;
 
+        if verboseTrace && strcmp(schedKind, 'predictive') && k <= 15
+            [peakBelief, beliefCh] = max(st.belief);
+            fprintf(['TRACE k=%02d | t=%.3f ms | chosen=%2d | true=%2d | ' ...
+                     'detected=%d | beliefPeakCh=%2d | peak=%.3f | ' ...
+                     'beliefAtChosen=%.3f\n'], ...
+                k, 1e3*tSense, ch, trueCh, detected, ...
+                beliefCh, peakBelief, st.belief(ch));
+        end
+
         % The scheduler receives only its actual observation. trueCh is
         % retained in the simulation log strictly for offline evaluation.
-        st=scheduler_update_v2(st,ch,tSense,detected && ~fa);
+        st = scheduler_update_v2(st, ch, tSense, detected);
 
         cursor=cursor+retuneTime+rxDwell;
     end

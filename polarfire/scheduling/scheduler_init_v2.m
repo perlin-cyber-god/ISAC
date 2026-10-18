@@ -17,7 +17,7 @@ function st=scheduler_init_v2(kind,nCh,pDet,pFA)
     % that checks it.
     st.cooldownCh=0;
     st.cooldownUntil=-inf;
-    st.cooldownDuration=1.5e-3;
+    st.cooldownDuration=0;
 
     % Predictive state.
     st.transitionCounts=0.25*ones(nCh,nCh);
@@ -47,6 +47,7 @@ function st=scheduler_init_v2(kind,nCh,pDet,pFA)
     st.dwellMin=0.40e-3;
     st.dwellMax=2.00e-3;
     st.dwellEvidence=[];
+    st.sameChannelIntervals=[];
 
     st.predictionCount=0;
     st.predictionCorrect=0;

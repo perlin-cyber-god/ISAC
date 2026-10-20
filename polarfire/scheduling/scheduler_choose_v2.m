@@ -46,10 +46,34 @@ function [ch,isPred,st]=scheduler_choose_v2(st,tNow,retuneTime,rxDwell)
 
             % Mild exploration prevents permanent lock-in to one learned
             % transition, especially while the model is still immature.
-            explorationWeight=0.08;
-            uniformBelief=ones(1,nCh)/nCh;
+            %
+            % ROW-COVERAGE-AWARE EXPLORATION (2026-10-18):
+            % The event-purity diagnostic showed only ~2.6-4.0 of 16
+            % channel "rows" (as a transition FROM-state) ever collect
+            % rows>=3 real observations, regardless of estimator choice
+            % (EM ~= simple admitted-count gate on both the learned and
+            % the near-pure oracle stream). A flat uniform exploration
+            % blend spends sensing actions on already-well-covered
+            % channels just as often as starved ones, so it does nothing
+            % to fix that. 'uncertainty' mode instead biases exploration
+            % toward channels with the LEAST real transition evidence.
+            if isfield(st,'explorationMode') && strcmp(st.explorationMode,'uncertainty')
+                % Real (non-pseudocount) observation mass per FROM-row.
+                % Every cell starts at transPseudo, so subtracting
+                % transPseudo*nCh from each row sum leaves just the
+                % genuine admitted transition counts for that row.
+                rowReal=max(0, sum(st.transitionCounts,2).' - st.transPseudo*nCh);
+                % Inverse-coverage weighting: starved rows (rowReal~0) get
+                % the most exploration mass; well-covered rows decay
+                % toward ~0 so exploration stops wasting actions there.
+                explBelief=1./(1+rowReal);
+                explBelief=explBelief/sum(explBelief);
+            else
+                explBelief=ones(1,nCh)/nCh;
+            end
+            explorationWeight=st.explorationWeight;
             decisionBelief=(1-explorationWeight)*predBelief + ...
-                           explorationWeight*uniformBelief;
+                           explorationWeight*explBelief;
 
             % If the predicted channel is still inside a short cooldown,
             % choose the next-best channel rather than immediately

@@ -8,30 +8,50 @@
 %  generate a fresh, randomized, labeled dataset here (never touching
 %  the scene above) and train on that alone.
 
-nPerClass = 100;
 classNames = {'WiFi-like','Hopping-tone','Drone-ctrl-like'};
-Xtr = zeros(nPerClass*3,5); Ytr = cell(nPerClass*3,1); r=1;
-fprintf('=== Part G: generating training data (%d/class) ===\n', nPerClass);
-for k=1:3
-    for n=1:nPerClass
-        snr = 6+10*rand;
-        switch k
-            case 1, s = make_wifi_like(Fs,(0.5+rand)*1e-3,(200+300*rand)*1e3,snr,sigma2);
-            case 2, s = make_hopping_tone(Fs,(0.5+rand)*1e-3,(rand-0.5)*400e3,snr,sigma2);
-            case 3, s = make_drone_ctrl_like(Fs,(2+2*rand)*1e-3,(rand-0.5)*300e3,(3+4*rand)*1e3,snr,sigma2);
+useMatchedTraining = true;   % false = legacy noise-free isolated-signal training (kept for comparison)
+if useMatchedTraining
+    % 2026-10-18 FIX: train on bursts that went through the SAME STFT->CFAR->grouping->feature
+    % chain as the scene (noisy, padded, CFAR-shaped), instead of clean isolated signals.
+    nTrainScenes = 150;
+    fprintf('=== Part G: generating PIPELINE-MATCHED training data (%d random scenes, no chirp) ===\n', nTrainScenes);
+    [Xall,Yall] = generate_pipeline_training_set(nTrainScenes, 101, [6 16], false, ...
+        Fs, sigma2, Nguard, Nref, Pfa_design, minBurstCells);
+    keepTr = ~strcmp(Yall,'(no overlap)');
+    Xtr = Xall(keepTr,:); Ytr = categorical(Yall(keepTr));
+    fprintf('Training bursts per class: '); disp(countcats(Ytr).');
+else
+    nPerClass = 100;
+    Xtr = zeros(nPerClass*3,5); Ytr = cell(nPerClass*3,1); r=1;
+    fprintf('=== Part G: generating LEGACY clean training data (%d/class) ===\n', nPerClass);
+    for k=1:3
+        for n=1:nPerClass
+            snr = 6+10*rand;
+            switch k
+                case 1, s = make_wifi_like(Fs,(0.5+rand)*1e-3,(200+300*rand)*1e3,snr,sigma2);
+                case 2, s = make_hopping_tone(Fs,(0.5+rand)*1e-3,(rand-0.5)*400e3,snr,sigma2);
+                case 3, s = make_drone_ctrl_like(Fs,(2+2*rand)*1e-3,(rand-0.5)*300e3,(3+4*rand)*1e3,snr,sigma2);
+            end
+            Xtr(r,:) = extract_features_from_burst(s, Fs, segLenF, winF, UF);
+            Ytr{r} = classNames{k}; r=r+1;
         end
-        Xtr(r,:) = extract_features_from_burst(s, Fs, segLenF, winF, UF);
-        Ytr{r} = classNames{k}; r=r+1;
     end
+    Ytr = categorical(Ytr);
 end
-Ytr = categorical(Ytr);
 
 cv = cvpartition(Ytr,'HoldOut',0.3);
-treeModel = fitctree(Xtr(training(cv),:), Ytr(training(cv)), 'PredictorNames', ...
+treeModel = fitctree(Xtr(training(cv),:), Ytr(training(cv)), 'MaxNumSplits', 7, 'PredictorNames', ...
     {'centerFreq_kHz','BW_kHz','duration_ms','instBW_kHz','cyclicStrength'});
 YpredHoldout = predict(treeModel, Xtr(test(cv),:));
 accHoldout = mean(YpredHoldout==Ytr(test(cv)));
 fprintf('Classifier trained. Held-out validation accuracy on FRESH synthetic data: %.1f%%\n\n', accHoldout*100);
+
+% --- Novelty/OOD rejection: nearest-neighbour distance in standardised feature space ---
+% Threshold = 99th percentile of leave-one-out nearest-neighbour distances within the training set.
+oodMu = mean(Xtr,1); oodSd = std(Xtr,0,1)+1e-9; Ztr = (Xtr-oodMu)./oodSd;
+Dtt = pdist2(Ztr,Ztr); Dtt(1:size(Dtt,1)+1:end) = Inf;
+oodThr = prctile(min(Dtt,[],2), 99);
+fprintf('OOD rejection threshold (std. feature units, 99th pct LOO NN distance): %.3f\n\n', oodThr);
 
 figure('Name','Part G: classifier validation (on synthetic held-out data, NOT the scene)');
 confusionchart(Ytr(test(cv)), YpredHoldout);

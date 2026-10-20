@@ -1,3 +1,6 @@
 [submodule "OpenSourceRIS"]
 	path = OpenSourceRIS
 	url = https://github.com/mheinri/OpenSourceRIS.git
+[submodule "nand2tetris"]
+	path = nand2tetris
+	url = https://github.com/perlin-cyber-god/perlops.git

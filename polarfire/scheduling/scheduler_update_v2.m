@@ -137,6 +137,7 @@ function st = scheduler_update_v2(st, ch, tSense, trueDetection)
                 % Prints evidence used by the dwell estimator.
                 % ------------------------------------------------------
 
+                if st.traceDwell
                 fprintf( ...
                     ['DWELL TRACE | oldCh=%2d newCh=%2d | ' ...
                      'dt=%.3f ms | estimate=%.3f ms | ' ...
@@ -150,6 +151,7 @@ function st = scheduler_update_v2(st, ch, tSense, trueDetection)
                     1e3 * candidate, ...
                     1e3 * residual, ...
                     dwellConsistent);
+                end
 
                 % ------------------------------------------------------
                 % DWELL ESTIMATE UPDATE
@@ -158,8 +160,7 @@ function st = scheduler_update_v2(st, ch, tSense, trueDetection)
                 % test. The median reduces sensitivity to outliers.
                 % ------------------------------------------------------
 
-                %comment karde mc 
-                if dwellConsistent
+                if st.adaptDwell && dwellConsistent
                  
                     st.dwellEvidence(end + 1) = candidate;
                 
@@ -189,7 +190,7 @@ function st = scheduler_update_v2(st, ch, tSense, trueDetection)
                 % may have occurred between observed detections.
                 % ------------------------------------------------------
 
-                if q == 1 && dwellConsistent
+                if st.learnTransitions && q == 1 && dwellConsistent
 
                     st.transitionCounts( ...
                         st.lastDetCh, ch) = ...

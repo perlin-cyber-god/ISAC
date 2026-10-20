@@ -1,4 +1,4 @@
-function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,pDet,pFA,nCh,detStream,verboseTrace)
+function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,pDet,pFA,nCh,detStream,verboseTrace,schedOpts)
     % ------------------------------------------------------------------
     % FIX (pairing): hit/fa used to be computed as
     %   hit = (ch==trueCh) && (rand<pDet);
@@ -40,8 +40,35 @@ function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,
                                  % would print thousands of lines).
     end
 
+    % schedOpts (optional struct): fields dwellPrior (s), adaptDwell (logical).
+    dwellPrior = []; adaptDwell = []; learnTransitions = []; oracleTransition = []; transPseudo = [];
+    % explorationMode/explorationWeight (2026-10-18 exploration patch):
+    %   explorationMode   - 'fixed' (default, reproduces all earlier runs)
+    %                       or 'uncertainty' (row-coverage-aware explore).
+    %   explorationWeight - blend weight, default 0.08 either way.
+    explorationMode = []; explorationWeight = [];
+    % priorMatrix/priorStrength (2026-10-18, shrinkage sweep): learning starts from
+    % counts = priorStrength*rownormalise(priorMatrix) (row mass = priorStrength pseudo-obs)
+    % instead of flat transPseudo counts. Defaults ([]) reproduce all earlier runs exactly.
+    priorMatrix = []; priorStrength = [];
+    if nargin >= 11 && isstruct(schedOpts)
+        if isfield(schedOpts,'dwellPrior'), dwellPrior = schedOpts.dwellPrior; end
+        if isfield(schedOpts,'adaptDwell'), adaptDwell = schedOpts.adaptDwell; end
+        if isfield(schedOpts,'learnTransitions'), learnTransitions = schedOpts.learnTransitions; end
+        if isfield(schedOpts,'oracleTransition'), oracleTransition = schedOpts.oracleTransition; end
+        if isfield(schedOpts,'transPseudo'), transPseudo = schedOpts.transPseudo; end
+        if isfield(schedOpts,'explorationMode'), explorationMode = schedOpts.explorationMode; end
+        if isfield(schedOpts,'explorationWeight'), explorationWeight = schedOpts.explorationWeight; end
+        if isfield(schedOpts,'priorMatrix'), priorMatrix = schedOpts.priorMatrix; end
+        if isfield(schedOpts,'priorStrength'), priorStrength = schedOpts.priorStrength; end
+    end
+
     Ttotal=numel(hopSeq)*hopDwell;
-    st=scheduler_init_v2(schedKind,nCh,pDet,pFA);
+    st=scheduler_init_v2(schedKind,nCh,pDet,pFA,dwellPrior,adaptDwell,learnTransitions,oracleTransition,transPseudo,explorationMode,explorationWeight);
+    if ~isempty(priorMatrix) && ~isempty(priorStrength) && priorStrength > 0
+        st.transitionCounts = priorStrength*normalize_rows_v2(priorMatrix);
+        st.transitionProb = normalize_rows_v2(st.transitionCounts);
+    end
     cursor=0;
     k=0;
 
@@ -95,6 +122,7 @@ function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,
 
     for ii=1:numel(log)
         log(ii).finalTransition=st.transitionProb;
+        log(ii).finalTransitionCounts=st.transitionCounts;
         log(ii).finalDwellEstimate=st.dwellEstimate;
     end
 end

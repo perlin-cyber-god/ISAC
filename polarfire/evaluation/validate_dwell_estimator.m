@@ -1,3 +1,10 @@
+%% !!! DEPRECATED / INVALID TEST (2026-10-18) !!!
+%  This script's simulated emitter never hops: trueDwell only sets the run
+%  length, and the receiver detects ~95% of actions, so the estimator locks
+%  onto 2x the sensing cadence (0.66ms) for EVERY true dwell. Its output says
+%  nothing about the estimator. Kept only for history. Use
+%  run_dwell_sensitivity.m instead. See PROGRESS_LOG.md.
+%% ------------------------------------------------------------------------
 %% ========================================================================
 %  STANDALONE DWELL ESTIMATOR VALIDATION
 %  ========================================================================

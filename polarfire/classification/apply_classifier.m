@@ -12,12 +12,14 @@ fprintf('%-6s %-22s %-18s %-18s %-10s\n','Burst','Time span (ms)','True class','
 predClasses = strings(numel(detectedBursts),1);
 for bi = 1:numel(detectedBursts)
     pred = predict(treeModel, detectedBursts(bi).feat);
+    dNN = min(vecnorm(Ztr - (detectedBursts(bi).feat-oodMu)./oodSd, 2, 2));
+    if dNN > oodThr, pred = categorical({'UNKNOWN'}); end   % novelty rejection
     predClasses(bi) = string(pred);
     isMatch = strcmp(string(detectedBursts(bi).trueClass), string(pred));
     matchStr = '--';
     if ~strcmp(detectedBursts(bi).trueClass, '(no ground-truth overlap)')
         if strcmp(detectedBursts(bi).trueClass, '(none - OOD)')
-            matchStr = 'N/A (unseen class)';
+            if strcmp(char(pred),'UNKNOWN'), matchStr = 'correct (rejected)'; else, matchStr = 'MISSED OOD'; end
         elseif isMatch
             matchStr = 'correct';
         else

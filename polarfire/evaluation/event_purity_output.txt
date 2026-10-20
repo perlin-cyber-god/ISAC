@@ -1,0 +1,37 @@
+=== Event purity diagnostic: 25 trials, true dwell 1.00ms ===
+  completed trial 5/25
+  completed trial 10/25
+  completed trial 15/25
+  completed trial 20/25
+  completed trial 25/25
+
+Done.
+
+=== C Markov | 800 hops ===
+stream           detect  events |  %pure %multi    %FA | rows>=3 | TVoff: sched / admitted / pure-only / EM / uniform
+learned-stream      363    48.1 |    57%    18%    25% |     2.6 |  0.726  0.726  0.717  0.722  0.767 
+oracle-stream       933   440.6 |    96%     1%     2% |    11.2 |  0.000  0.306  0.302  0.296  0.767 
+   sanity: scheduler own admitted events (learned run) = 48.1 vs replica = 48.1
+
+=== C Markov | 3200 hops ===
+stream           detect  events |  %pure %multi    %FA | rows>=3 | TVoff: sched / admitted / pure-only / EM / uniform
+learned-stream     1542   185.6 |    56%    18%    26% |     3.5 |  0.736  0.736  0.724  0.734  0.767 
+oracle-stream      3775  1791.8 |    97%     1%     2% |    12.2 |  0.000  0.267  0.266  0.271  0.767 
+   sanity: scheduler own admitted events (learned run) = 185.6 vs replica = 185.6
+
+=== D Persistent | 800 hops ===
+stream           detect  events |  %pure %multi    %FA | rows>=3 | TVoff: sched / admitted / pure-only / EM / uniform
+learned-stream      626    42.4 |    73%    12%    15% |     3.2 |  0.695  0.695  0.696  0.668  0.767 
+oracle-stream      1347   249.5 |    97%     1%     2% |    11.8 |  0.000  0.298  0.302  0.273  0.767 
+   sanity: scheduler own admitted events (learned run) = 42.4 vs replica = 42.4
+
+=== D Persistent | 3200 hops ===
+stream           detect  events |  %pure %multi    %FA | rows>=3 | TVoff: sched / admitted / pure-only / EM / uniform
+learned-stream     2053   114.3 |    65%    14%    21% |     4.0 |  0.713  0.713  0.709  0.689  0.767 
+oracle-stream      5402   992.3 |    97%     1%     2% |    12.6 |  0.000  0.234  0.238  0.239  0.767 
+   sanity: scheduler own admitted events (learned run) = 114.3 vs replica = 114.3
+
+Reading guide: (1) replica events must match scheduler events. (2) If %multi+%FA is
+large the gate is feeding the learner contaminated samples. (3) rows>=3 far below 16 =>
+most of the matrix is never observed (scheduler only looks where it already sees
+the emitter). (4) EM << admitted on the learned stream => replace the live gate.

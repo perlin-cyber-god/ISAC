@@ -10,7 +10,7 @@ Open this folder in MATLAB and run `main.m`. It adds project subfolders to the p
 - `features/`: burst feature extraction.
 - `classification/`: training, validation, and classification.
 - `scheduling/`: receiver continuity, TDOA demonstration, adaptive scheduler experiments.
-- `evaluation/`: metrics wrapper.
+- `evaluation/`: metrics wrapper, multi-seed validation (`run_multiseed_validation.m`), dwell-sensitivity study (`run_dwell_sensitivity.m`). `validate_dwell_estimator.m` is deprecated/invalid (see `PROGRESS_LOG.md`).
 - `utils/`: transition-model and shared helper functions.
 - `visualization/`: plotting entry point notes; plots remain beside the relevant processing block to preserve ordering.
 - `blocks/`: reserved for future extraction into smaller pure functions.
@@ -24,3 +24,41 @@ Open this folder in MATLAB and run `main.m`. It adds project subfolders to the p
 6. The original source explicitly states that its phase-6 numbers were not executed/verified during the prior revision. Re-run and validate in MATLAB.
 
 This is a structural refactor of the supplied source, not a scientific validation or algorithm redesign.
+
+## Update 2026-10-18: dwell handling
+- `scheduler_init_v2(kind,nCh,pDet,pFA,dwellPrior,adaptDwell)`: dwell is now **frozen by default** at `dwellPrior` (0.75 ms); online dwell learning only runs when `adaptDwell=true`. The `DWELL TRACE` print is off unless `st.traceDwell=true`.
+- `simulate_scheduler_v2(...,detStream,verboseTrace,schedOpts)`: optional `schedOpts.dwellPrior` / `.adaptDwell`. Old calls behave as before (frozen 0.75 ms).
+- `run_dwell_sensitivity.m`: sweeps the assumed dwell (0.4-2.0 ms, true = 1.0 ms) plus an adaptive variant, paired against round-robin. Its 0.75 ms row must reproduce the main harness headline; writes `dwell_sensitivity_output.txt`.
+- Not executed in the authoring environment (no MATLAB/Octave) -- run it and send back the output file.
+
+## Update 2026-10-18 (later): dwell-effect ablation
+- `scheduler_init_v2(...,learnTransitions,oracleTransition)` and matching `schedOpts` fields: `learnTransitions=false` freezes the transition matrix; `oracleTransition` seeds it (e.g. with the true matrix). Defaults reproduce old behaviour.
+- `run_dwell_ablation.m` (flag `runDwellAblation` in `main.m`): C and D scenarios, dwell 0.4-3.0 ms x {uniform, learned, oracle} transitions, paired vs round-robin. Its `learned` column must reproduce `run_dwell_sensitivity.m`'s frozen rows. Writes `dwell_ablation_output.txt`.
+
+## Update 2026-10-18 (late): learning diagnostic
+- New option `transPseudo` (transition-count pseudocount, default 0.25) via `schedOpts`/`scheduler_init_v2`; `simulate_scheduler_v2` now also logs `finalTransitionCounts`.
+- `run_learning_diagnostic.m` (flag `runLearningDiagnostic`): C/D at true dwell 1.0 ms, pseudocount {0.25,0.05,0.01} x {800,3200} hops, reporting gain vs round-robin, TV distance learned-vs-true matrix, and admitted transition events. Writes `learning_diagnostic_output.txt`.
+
+## Update 2026-10-18 (evening): event-purity diagnostic
+- New utils: `extract_transition_events_v2.m` (offline replica of the live transition gate + ground-truth purity labels, diagnosis only), `em_transition_estimate_v2.m` (hop-count-aware EM estimator, offline only, NOT in the scheduler), `tv_offdiag_v2.m` (off-diagonal TV distance to a true matrix).
+- `run_event_purity.m` (flag `runEventPurity`): for C/D at true dwell, 800/3200 hops, reports purity of admitted events, row coverage, and TV distance of scheduler-own / admitted / pure-only / EM / uniform estimates on the learned-mode and oracle-mode detection streams. Writes `event_purity_output.txt`.
+
+## Update 2026-10-18 (night): CFAR alpha fix + classifier retrain + OOD rejection
+- `detection/run_cfar_detection.m`: alpha now uses N = 2*Nref total reference cells (old formula was a factor of 2 low; Pfa 6.4e-3 -> ~1e-4).
+- `classification/generate_pipeline_training_set.m` (new): random scenes pushed through STFT -> CA-CFAR -> grouping -> features; labels by ground-truth overlap. Also returns per-class detection recall.
+- `classification/train_classifier.m`: trains on pipeline-matched bursts (flag `useMatchedTraining`; `false` = old clean-signal training), tree capped at 7 splits, plus a nearest-neighbour novelty threshold (`oodThr`, `Ztr`, `oodMu`, `oodSd`).
+- `classification/apply_classifier.m`: bursts beyond `oodThr` are labelled UNKNOWN.
+- `evaluation/run_classifier_multiscene.m` (called from `main.m`): 100 fresh scenes with the chirp as OOD; prints detection recall, confusion matrix, rejection rates.
+- Side effect: training no longer consumes the global RNG, so Part M's single-run table will differ slightly from earlier printouts (multi-seed harnesses are unaffected).
+- NOT executed in the authoring environment (no MATLAB); behaviour was prototyped in a Python replica only.
+
+## Update 2026-10-18 (night, later): persistence-only baseline
+- `evaluation/run_persistence_baseline.m` (flag `runPersistenceBaseline`, default false): predictive scheduler with learned / frozen-uniform / frozen persistence-prior (0.50, 0.25) / frozen true transition matrix, vs round-robin, on C and D with paired CIs. Motivated by the exploration ablation (row coverage fell, continuity unchanged). Not executed (no MATLAB).
+
+## Update 2026-10-18 (night, later still): shrinkage sweep
+- `simulate_scheduler_v2` `schedOpts.priorMatrix` / `.priorStrength`: learning starts from counts = priorStrength*rownormalise(priorMatrix). Defaults reproduce old behaviour.
+- `evaluation/run_shrinkage_sweep.m` (flag `runShrinkageSweep`): learned with flat prior row-mass {4,16,64} and with a persistence prior {4,16,64}, vs frozen-uniform and round-robin, on C and D. Not executed (no MATLAB).
+
+## Update 2026-10-18 (night, final): shrinkage result + held-out confirmation
+- Shrinkage sweep (user-run): learned with flat prior row-mass 64 beat frozen-uniform on both C (+4.3 pp) and D (+2.4 pp) and round-robin on both (+2.7, +14.7). Persistence priors did not help.
+- `evaluation/run_shrinkage_confirm.m` (flag `runShrinkageConfirm`): fresh seeds, 40 trials, all 4 scenarios, rm in {4,64,128,256}. Primary test declared in advance: rm=64 minus frozen-uniform on C and D. Not executed.

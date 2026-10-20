@@ -5,7 +5,12 @@
 %  false-alarm bug -- see the detailed explanation in the previous script)
 %  ====================================================================
 Nguard = 10; Nref = 12; Pfa_design = 1e-4;
-alpha_cfar = Nref*(Pfa_design^(-1/(2*Nref))-1);
+% FIX (2026-10-18): CA-CFAR scale factor for N reference cells is
+%   alpha = N*(Pfa^(-1/N) - 1), with N = TOTAL reference cells = 2*Nref
+% (leading + lagging). The previous line used Nref as the prefactor, which
+% halves alpha and gave empirical Pfa ~6.4e-3 vs the 1e-4 design target.
+NrefTotal = 2*Nref;
+alpha_cfar = NrefTotal*(Pfa_design^(-1/NrefTotal)-1);
 
 
 detMask = false(segLen, nCols);

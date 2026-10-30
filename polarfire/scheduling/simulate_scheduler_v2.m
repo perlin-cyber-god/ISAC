@@ -51,6 +51,8 @@ function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,
     % counts = priorStrength*rownormalise(priorMatrix) (row mass = priorStrength pseudo-obs)
     % instead of flat transPseudo counts. Defaults ([]) reproduce all earlier runs exactly.
     priorMatrix = []; priorStrength = [];
+    % learnMode/emEvery/emIters: 'em' (default) or explicit legacy 'gate'.
+    learnMode = []; emEvery = []; emIters = [];
     if nargin >= 11 && isstruct(schedOpts)
         if isfield(schedOpts,'dwellPrior'), dwellPrior = schedOpts.dwellPrior; end
         if isfield(schedOpts,'adaptDwell'), adaptDwell = schedOpts.adaptDwell; end
@@ -61,6 +63,9 @@ function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,
         if isfield(schedOpts,'explorationWeight'), explorationWeight = schedOpts.explorationWeight; end
         if isfield(schedOpts,'priorMatrix'), priorMatrix = schedOpts.priorMatrix; end
         if isfield(schedOpts,'priorStrength'), priorStrength = schedOpts.priorStrength; end
+        if isfield(schedOpts,'learnMode'), learnMode = schedOpts.learnMode; end
+        if isfield(schedOpts,'emEvery'), emEvery = schedOpts.emEvery; end
+        if isfield(schedOpts,'emIters'), emIters = schedOpts.emIters; end
     end
 
     Ttotal=numel(hopSeq)*hopDwell;
@@ -69,6 +74,11 @@ function log=simulate_scheduler_v2(hopSeq,hopDwell,schedKind,retuneTime,rxDwell,
         st.transitionCounts = priorStrength*normalize_rows_v2(priorMatrix);
         st.transitionProb = normalize_rows_v2(st.transitionCounts);
     end
+    % The EM learner's prior is whatever the counts are after any prior override.
+    st.priorCounts = st.transitionCounts;
+    if ~isempty(learnMode), st.learnMode = learnMode; end
+    if ~isempty(emEvery),   st.emEvery   = emEvery;   end
+    if ~isempty(emIters),   st.emIters   = emIters;   end
     cursor=0;
     k=0;
 

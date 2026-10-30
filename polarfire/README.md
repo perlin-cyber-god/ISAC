@@ -62,3 +62,32 @@ This is a structural refactor of the supplied source, not a scientific validatio
 ## Update 2026-10-18 (night, final): shrinkage result + held-out confirmation
 - Shrinkage sweep (user-run): learned with flat prior row-mass 64 beat frozen-uniform on both C (+4.3 pp) and D (+2.4 pp) and round-robin on both (+2.7, +14.7). Persistence priors did not help.
 - `evaluation/run_shrinkage_confirm.m` (flag `runShrinkageConfirm`): fresh seeds, 40 trials, all 4 scenarios, rm in {4,64,128,256}. Primary test declared in advance: rm=64 minus frozen-uniform on C and D. Not executed.
+
+
+## 2026-10-22 fresh EM headline re-baseline (pending MATLAB run)
+
+The default predictive learner is now stream EM, with uniform prior row mass 64
+(`transPseudo = 64/nCh`), refit every 100 actions for 2 EM iterations.
+The original gate algorithm remains available by setting `learnMode='gate'`.
+The historical 25-trial `run_multiseed_validation.m` explicitly pins gate
+and row mass 4 so prior headline results can be reproduced.
+
+Run `main.m` (at the end: `runHeadlineRebaseline=true`, `headlineTrials=40`).
+The experiment is `evaluation/run_headline_em_rebaseline.m`, using fresh
+seeds for emitter sequences and detection draws, all four schedulers over
+A/B/C/D. Primary comparisons were declared in advance: predictive EM64
+minus round-robin in C and D, paired Student-t 95% CIs. A and B are
+secondary, and all CIs are unadjusted. The script saves raw per-trial data
+and protocol metadata to `evaluation/headline_em_rebaseline_results.mat`.
+These results have NOT been run in MATLAB or verified by this package.
+
+
+## Oct 23 diagnostic follow-up
+
+See `NEXT_EXPERIMENT_2026_10_23.md` for the corrected OFDM sweep reporting
+and the experimental frequency-aware merger comparison. These scripts are
+standalone and do not change the default end-to-end pipeline or scheduler.
+
+
+## Dual-branch detector ablation
+See `DUAL_BRANCH_EXPERIMENT.md` and run `evaluation/run_dual_branch_detector_ablation.m`. Independent noise calibration, paired signal evaluation, held-out noise controls.

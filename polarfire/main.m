@@ -39,7 +39,7 @@ end
 
 %% Optional: multi-seed scheduler validation
 
-runMultiSeedValidation = true;
+runMultiSeedValidation = false;  % historical gate-based 25-trial harness
 
 if runMultiSeedValidation
     run(fullfile(projectRoot, 'evaluation', ...
@@ -49,7 +49,7 @@ end
 fprintf('\nModular pipeline finished. Review warnings and validation metrics before trusting results.\n');
 %% Optional: event-purity diagnostic (what is the transition learner fed?)
 
-runEventPurity = true;
+runEventPurity = false;
 
 if runEventPurity
     run(fullfile(projectRoot, 'evaluation', ...
@@ -112,9 +112,33 @@ end
 
 %% Optional: held-out confirmation of the shrinkage result (fresh seeds, all 4 scenarios)
 
-runShrinkageConfirm = true;
+runShrinkageConfirm = false;   % already run; results in README section 4.7
 
 if runShrinkageConfirm
     run(fullfile(projectRoot, 'evaluation', ...
         'run_shrinkage_confirm.m'));
+end
+
+%% Optional: stream-EM learner confirmation (fresh seeds 90000+/80000+, all 4 scenarios)
+% Smoke test first: emConfirmTrials = 3 (a few minutes). Full run: 30.
+
+runEmConfirm = false;  % original 2026-10-22 confirm, do not rerun on these seeds
+emConfirmTrials = 30;
+
+if runEmConfirm
+    run(fullfile(projectRoot, 'evaluation', ...
+        'run_em_confirm.m'));
+end
+
+%% Fresh headline re-baseline: EM default, 40 paired held-out trials
+runHeadlineRebaseline = false;
+headlineTrials = 40;
+if runHeadlineRebaseline
+    run(fullfile(projectRoot, 'evaluation', 'run_headline_em_rebaseline.m'));
+end
+
+%% WiFi detection ablation: CA-CFAR vs calibrated OS-CFAR (diagnostic)
+runWifiCfarAblation = true;
+if runWifiCfarAblation
+    run(fullfile(projectRoot, 'evaluation', 'run_wifi_cfar_ablation.m'));
 end

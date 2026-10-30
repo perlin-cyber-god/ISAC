@@ -60,6 +60,28 @@ function st = scheduler_update_v2(st, ch, tSense, trueDetection)
     end
 
     % ------------------------------------------------------------------
+    % STREAM-EM TRANSITION LEARNING (learnMode 'em')
+    %
+    % Uses every action (hits AND misses), not just detection pairs.
+    % Only the observable flag trueDetection is stored -- no ground truth.
+    % ------------------------------------------------------------------
+    if strcmp(st.kind, 'predictive') && st.learnTransitions && strcmp(st.learnMode, 'em')
+        n = st.histN + 1;
+        st.histN = n;
+        st.histCh(n) = ch;
+        st.histDet(n) = logical(trueDetection);
+        st.histT(n) = tSense;
+        if mod(n, st.emEvery) == 0
+            [Tnew, ec] = em_stream_transition_v2( ...
+                st.histCh(1:n), st.histDet(1:n), st.histT(1:n), ...
+                st.transitionProb, st.priorCounts, st.dwellEstimate, ...
+                st.pDet, st.pFA, st.emIters);
+            st.transitionProb = Tnew;
+            st.transitionCounts = st.priorCounts + ec;
+        end
+    end
+
+    % ------------------------------------------------------------------
     % NO DETECTION
     %
     % A miss still updates the Bayesian belief above, but does not
@@ -190,7 +212,7 @@ function st = scheduler_update_v2(st, ch, tSense, trueDetection)
                 % may have occurred between observed detections.
                 % ------------------------------------------------------
 
-                if st.learnTransitions && q == 1 && dwellConsistent
+                if st.learnTransitions && strcmp(st.learnMode, 'gate') && q == 1 && dwellConsistent
 
                     st.transitionCounts( ...
                         st.lastDetCh, ch) = ...

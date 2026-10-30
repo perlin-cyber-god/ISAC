@@ -93,7 +93,7 @@ for trial = 1:nTrials
             detStream = RandStream('mt19937ar', 'Seed', baseSeed);
             log6 = simulate_scheduler_v2(hopSeq, hopDwell6, schedulers6{ki}, ...
                 retuneTime6, rxDwell6, pDetectGivenTuned6, falseAlarmProb6, ...
-                nCh6, detStream, false);
+                nCh6, detStream, false, struct('learnMode','gate','transPseudo',4/nCh6));
             m = compute_metrics_v2(log6, hopSeq, hopDwell6, nCh6, retuneTime6, rxDwell6);
 
             contAll(si, ki, trial) = m.continuity;

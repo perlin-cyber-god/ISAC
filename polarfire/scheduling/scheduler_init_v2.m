@@ -13,9 +13,9 @@ function st=scheduler_init_v2(kind,nCh,pDet,pFA,dwellPrior,adaptDwell,learnTrans
     if nargin < 7 || isempty(learnTransitions), learnTransitions = true; end
     if nargin < 8, oracleTransition = []; end
     % transPseudo - Dirichlet pseudocount added to EVERY transition-count cell.
-    % Default 0.25 (all earlier runs). With nCh=16 that is 4 pseudo-observations
+    % Default 64/nCh (row mass 64). Historically 0.25 gave 4 pseudo-observations
     % per row, which can swamp the ~3 real observations per row a run collects.
-    if nargin < 9 || isempty(transPseudo), transPseudo = 0.25; end
+    if nargin < 9 || isempty(transPseudo), transPseudo = 64/nCh; end
     % explorationMode/explorationWeight (added 2026-10-18 for the
     % row-coverage-aware exploration patch -- direct response to the
     % event-purity diagnostic showing only ~2.6-4.0 of 16 channel rows
@@ -93,6 +93,18 @@ function st=scheduler_init_v2(kind,nCh,pDet,pFA,dwellPrior,adaptDwell,learnTrans
     st.dwellMax=2.00e-3;
     st.dwellEvidence=[];
     st.sameChannelIntervals=[];
+
+    % ---- stream-EM learner options (added 2026-10-22) ----
+    % Default is 'em' with row mass 64 at 16 channels. The historical
+    % 'gate' learner is still selectable using schedOpts.learnMode='gate'.
+    st.learnMode='em';
+    st.emEvery=100;                 % refit every emEvery actions
+    st.emIters=2;                   % EM iterations per refit (warm start)
+    st.priorCounts=st.transitionCounts;   % overwritten in simulate_scheduler_v2 after any prior override
+    st.histN=0;
+    st.histCh=zeros(1,4096);
+    st.histDet=false(1,4096);
+    st.histT=zeros(1,4096);
 
     st.predictionCount=0;
     st.predictionCorrect=0;

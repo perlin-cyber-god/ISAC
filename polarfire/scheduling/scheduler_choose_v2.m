@@ -82,6 +82,14 @@ function [ch,isPred,st]=scheduler_choose_v2(st,tNow,retuneTime,rxDwell)
             % kind in scheduler_update_v2, not only 'reactive').
             [~,order]=sort(decisionBelief,'descend');
             ch=order(1);
+            % Actual epsilon-greedy exploration: unlike blending with a
+            % uniform vector, this changes the action with probability eps.
+            % Only enabled explicitly; historical 'fixed' mode is unchanged.
+            if isfield(st,'explorationMode') && strcmp(st.explorationMode,'epsilon')
+                if rand < st.explorationWeight
+                    ch=randi(nCh);
+                end
+            end
             if st.cooldownCh>0 && tNow<st.cooldownUntil && ch==st.cooldownCh
                 nextIdx=find(order~=st.cooldownCh,1,'first');
                 if ~isempty(nextIdx), ch=order(nextIdx); end

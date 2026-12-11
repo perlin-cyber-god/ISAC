@@ -389,25 +389,28 @@ For example, a restored $1\,\mathrm{mW}$ signal with $1\,\mathrm{\mu W}$ added p
 
 Digital transmission represents information by a finite symbol alphabet. A receiver can decide which symbol was sent and generate a fresh waveform rather than amplify every analog imperfection.
 
-```mermaid
-flowchart LR
-    A[Analog waveform] --> B[Loss and noise]
-    B --> C[Amplifier and equalizer]
-    C --> D[Signal plus accumulated noise]
-    E[Digital symbols] --> F[Loss and noise]
-    F --> G[Equalizer and decision]
-    G --> H[Clock recovery and new pulses]
-```
+Both chains start with a degraded signal. The digital chain adds a symbol decision and uses recovered timing to transmit a fresh pulse.
 
 ```mermaid
-flowchart LR
-    I[Distorted pulses] --> A[Re-amplify and equalize]
-    A --> S[Re-shape with symbol decisions]
-    S --> T[Re-time using recovered clock]
-    T --> O[Regenerated pulses]
+flowchart TB
+    subgraph Analog["Analog repeater"]
+        direction LR
+        A["Degraded waveform"] --> G["Amplify and equalize"] --> W["Waveform still carries noise"]
+    end
+    subgraph Digital["Digital regenerator"]
+        direction LR
+        P["Distorted pulses"] --> E["Re-amplify and equalize"]
+        E --> D["Re-shape by deciding symbols"]
+        E --> T["Recover symbol timing"]
+        T -->|Sampling instants| D
+        D --> O["Re-time and transmit fresh pulses"]
+        T -->|Transmit timing| O
+    end
 ```
 
 **Re-amplification** restores levels; **re-shaping** restores standard pulse shapes through decisions; **re-timing** aligns decisions and outgoing symbols to recovered timing. A wrong decision is regenerated as a wrong symbol. Therefore digital links still require adequate SNR, timing margin, line coding, and sometimes error correction. For independent low per-span bit error probability $p$, the chance of at least one error across $K$ spans is approximately $Kp$ when $Kp\ll1$; exact end-to-end bit error depends on coding and possible repeated flips.
+
+**Worked decision example.** Assume ideal levels of 0 and 1 V, a 0.5 V threshold, and a recovered sampling instant at the center of each symbol. Samples of 0.18, 0.82, and 0.44 V give decisions 0, 1, and 0. The regenerator sends fresh 0, 1, and 0 V pulses. If noise raises the final sample to 0.56 V, the last decision becomes 1 and the regenerator sends a full-height pulse for that wrong bit.
 
 ### 1.5 Multiplexing, PCM, and Milestones
 
@@ -536,6 +539,8 @@ $$Z_0\approx\sqrt{L/C},\qquad \alpha\approx\frac R2\sqrt{C/L}+\frac G2\sqrt{L/C}
 Do not apply this approximation blindly to a low-frequency RC-dominated subscriber cable. Mismatches cause reflections with $\Gamma=(Z_L-Z_0)/(Z_L+Z_0)$.
 
 If $\alpha=0.01$ Np/km over 20 km, voltage ratio is $e^{-0.2}=0.819$ and matched power ratio is $e^{-0.4}=0.670$. Loss is $8.686\alpha\ell=1.737$ dB. Length units must match those used for $\alpha$.
+
+**Worked reflection example.** A line with $Z_0=100\,\Omega$ terminates in $Z_L=150\,\Omega$. The voltage reflection coefficient is $(150-100)/(150+100)=0.20$. A 1 V incident step at the load produces a 0.20 V reflected step of the same polarity, so the initial load voltage is 1.20 V. With $Z_L=50\,\Omega$, the coefficient is $-1/3$ and the initial load voltage is about 0.67 V. These are first arrivals at the load before any subsequent reflections return.
 
 ### 2.4 Noise, Distortion, SNR, and Decibels
 
@@ -8747,6 +8752,7 @@ Codex instructions in [AGENTS.md](AGENTS.md) and project instructions in [CLAUDE
 
 | Date | Topic added or modified | Description |
 |---|---|---|
+| 2026-12-06 | Diagrams and worked examples | Combined the analog repeater and digital regenerator comparisons into one flowchart and added worked symbol-decision and transmission-line reflection examples. |
 | 2026-11-07 | Initial communication-systems knowledge base | Added eight chapters, mathematical derivations, physical ADC operation, sampling and quantization examples, SAR bit trials, MATLAB snippets, Mermaid architectures, telephony rates, references, and a pending-study tracker. Added persistent project maintenance instructions in CLAUDE.md. |
 
 | 2026-11-07 | Quantization lesson expansion | Expanded Chapter 5 in place with ADC resolution examples, explicit error-sign convention, SQNR comparisons, quantizer diagrams, Lloyd–Max derivations, dither, distortion, fixed-point/FFT/FIR precision, and INT8/INT4/QAT connections. Linked existing companding equations; added experiments/quantization_demo.m and Codex AGENTS.md; updated navigation and pending-study entries. MATLAB batch startup failed; no successful MATLAB simulation claimed. |
